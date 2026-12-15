@@ -1,0 +1,25 @@
+id: riverain-clearread-xray
+name: Riverain ClearRead Xray
+vendor: 리버레인 테크놀로지스
+vendor_en: Riverain Technologies
+country: 미국
+categories: [응급 트리아지, 튜브·라인 위치]
+findings: [기흉, 튜브·라인 가시성]
+summary: 기흉 트리아지(ClearRead Xray Pneumothorax)와 튜브·라인 확인용 보조 영상 생성(ClearRead +Confirm) 등 흉부 X선 소프트웨어 제품군.
+intended_use:
+  text: "ClearRead +Confirm: 튜브·라인 확인을 돕는 보조 흉부 영상 생성(원본 영상의 대체 아님, 소아 미적용)"
+  basis: FDA K123526 Indications for Use
+  source: "https://www.accessdata.fda.gov/cdrh_docs/pdf12/K123526.pdf"
+users: 의사, 영상의학과 전문의, 방사선사
+population: 성인 (소아 미적용, K123526)
+key_features: [기흉 트리아지, 튜브·라인 가시성 향상 영상]
+website: https://www.riveraintech.com
+technical: {input: AP/PA 흉부 X선, output: 트리아지 알림 / 보조 영상, integration: PACS, deployment: "@확인필요", processing_time: "@미확인", requirements: "@미공개", limitations: 보조 영상은 원본을 대체하지 않음}
+versions: [{label: "ClearRead Xray Pneumothorax", status: current, note: "FDA K213566 (2022-03-10)"}, {label: "ClearRead +Confirm", status: current, note: "FDA K123526 (2012-12-27)"}]
+market: {launch: "@확인필요", adoption: "@확인필요", business_model: "@미공개", differentiators: 영상 처리(보조 영상) 계열 장기 이력, competitors: [ge-critical-care-suite, annalise-enterprise-cxr]}
+strengths: ["기흉 트리아지 FDA 시험 600건 AUC 0.974"]
+limitations: [다중소견 검출 제품이 아님, 공개 독립 연구 미확인]
+verify_todo: [뼈 억제(bone suppression) 영상 품목의 허가 이력]
+sources: ["https://www.accessdata.fda.gov/cdrh_docs/pdf21/K213566.pdf"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 부분검증}
+history: [{date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K213566.pdf"}]

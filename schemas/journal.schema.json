@@ -1,0 +1,7 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Journal",
+  "type": "object",
+  "required": ["id", "name"],
+  "properties": {"id": {"type": "string"}, "name": {"type": "string"}, "jif_2024": {"type": "number"}, "jif_2025": {"type": "number"}, "quartile": {"enum": ["Q1", "Q2", "Q3", "Q4"]}, "jif_source": {"type": "array"}}
+}

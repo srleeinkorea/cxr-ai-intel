@@ -1,0 +1,26 @@
+id: jf-cxr
+name: JF CXR-1 / CXR-2
+vendor: JF 헬스케어
+vendor_en: JF Healthcare
+country: 중국
+categories: [결핵 선별]
+findings: [결핵]
+summary: 결핵 선별용 흉부 X선 AI. 독립 비교 연구(Qin 2021, Qin 2024)와 메타분석에 포함됨.
+intended_use: {text: "@확인필요", basis: 공개 IFU 미확인}
+users: "@확인필요"
+population: "@확인필요"
+key_features: [결핵 이상 점수]
+website: "@확인필요"
+technical: {input: 디지털 흉부 X선, output: 결핵 점수, integration: "@확인필요", deployment: "@확인필요", processing_time: "@미확인", requirements: "@미공개", limitations: "@확인필요"}
+versions:
+  - {label: "JF CXR-1 v2", status: previous, note: "Qin 2021 평가 버전"}
+  - {label: "JF CXR-2", status: evaluated, note: "Qin 2024 평가 명칭"}
+market: {launch: "@확인필요", adoption: "@확인필요", business_model: "@미공개", differentiators: "@확인필요", competitors: [infervision-inferread-dr-chest, qure-qxr]}
+strengths: ["메타분석(Han 2025)에서 특이도 80%로 비교 제품 중 가장 높게 보고"]
+limitations: ["WHO 2025 정책 평가 대상 8종에 포함되지 않음", "Qin 2021에서 AUC 84.89%로 5종 중 가장 낮음"]
+claims:
+  - {text: "2022년 말 NMPA 3등급 허가, 2023년 9월 CE 인증", type: 제조사 발표, source: "https://stoptb.org/partners/partner_profile2.asp?PID=142659"}
+verify_todo: [NMPA·CE 인증서 원문]
+sources: ["https://stoptb.org/partners/partner_profile2.asp?PID=142659"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 미검증}
+history: [{date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://pubmed.ncbi.nlm.nih.gov/34446265/"}]

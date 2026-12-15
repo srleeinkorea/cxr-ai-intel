@@ -1,0 +1,22 @@
+id: deeptek-genki
+name: DeepTek Genki / CXR Analyzer
+vendor: 딥텍
+vendor_en: DeepTek Medical Imaging
+country: 인도
+categories: [결핵 선별, 다중소견 검출]
+findings: [결핵, 폐, 흉막, 심장, 기구]
+summary: 흉부 X선 결핵 선별(Genki)과 관심영역 표시 CADe(CXR Analyzer). WHO 2025 정책 평가에서 Genki Edge v3.4.2가 기준을 충족함.
+intended_use: {text: "의심 관심영역을 폐, 흉막, 심장, 기구 범주로 표시하는 동시판독 보조 CADe. 성인과 18~22세 미만 전환기 청소년", basis: "FDA K231001 Indications for Use", source: "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231001.pdf"}
+users: "영상의학과 전문의"
+population: "성인, 18~22세 미만 전환기 청소년"
+key_features: [결핵 선별, 4개 범주 관심영역]
+website: "@확인필요"
+technical: {input: "흉부 X선", output: "관심영역·범주 / 결핵 점수", integration: "하드웨어·PACS 비종속 (Global Fund 목록 기재)", deployment: "@확인필요", processing_time: "@미확인", requirements: "@미공개", limitations: "@확인필요"}
+versions: [{label: "Genki Edge v3.4.2", status: evaluated, note: "WHO 2025 정책 평가 버전"}, {label: "CXR Analyzer v1.0", status: current, note: "FDA K231001 (2023-10-05)"}]
+market: {launch: "@확인필요", adoption: "@확인필요", business_model: "@미공개", differentiators: "결핵 선별과 FDA CADe 동시 보유", competitors: [qure-qxr, delft-cad4tb, vinbrain-draid]}
+strengths: ["WHO 2025 기준 충족", "Global Fund 목록 v8 기재", "FDA 시험 3,000건 공개"]
+limitations: ["결핵 선별 독립 연구는 Codlin 2021 등 제한적"]
+verify_todo: ["Genki와 CXR Analyzer의 관계(동일 엔진 여부)"]
+sources: ["https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231001.pdf"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 부분검증}
+history: [{date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231001.pdf"}]

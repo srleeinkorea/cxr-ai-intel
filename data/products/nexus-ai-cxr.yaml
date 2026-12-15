@@ -1,0 +1,22 @@
+id: nexus-ai-cxr
+name: Nexus AI CXR
+vendor: 넥서스 인텔리전스
+vendor_en: Nexus Intelligence
+country: 남아프리카공화국
+categories: [결핵 선별]
+findings: [결핵]
+summary: Global Fund 결핵 CAD 조달 목록 v8에 기재된 흉부 X선 AI. Qin 2024 남아공 유병률 조사 평가에서 AUC 약 0.9.
+intended_use: {text: "@확인필요", basis: "공개 IFU 미확인", source: "https://www.theglobalfund.org/media/cmvnnpol/psm_xray-cad-tb-screening_list_en.pdf"}
+users: "@확인필요"
+population: "@확인필요"
+key_features: [결핵 점수]
+website: "@확인필요"
+technical: {input: "DICOM 흉부 X선", output: "결핵 점수", integration: "DICOM 표준 호환 (Global Fund 목록)", deployment: "@확인필요", processing_time: "@미확인", requirements: "@미공개", limitations: "@확인필요"}
+versions: [{label: "Nexus AI CXR 1.0", status: current, note: "Global Fund 목록 v8"}]
+market: {launch: "@확인필요", adoption: "@확인필요", business_model: "@미공개", differentiators: "@확인필요", competitors: [qure-qxr, envisionit-radify]}
+strengths: ["Qin 2024에서 Lunit과 함께 AUC 0.9 근접"]
+limitations: ["WHO 2025 정책 평가 8종에 포함되지 않음"]
+verify_todo: ["규제 인증 현황"]
+sources: ["https://www.theglobalfund.org/media/cmvnnpol/psm_xray-cad-tb-screening_list_en.pdf"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 미검증}
+history: [{date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://www.theglobalfund.org/media/cmvnnpol/psm_xray-cad-tb-screening_list_en.pdf"}]

@@ -1,0 +1,81 @@
+/* Design tokens — docs/design-system.md 참조. 색은 의미(role)로만 사용하고 컴포넌트에서 hex를 직접 쓰지 않음 */
+:root {
+  /* type */
+  --font-sans: "Pretendard Variable", Pretendard, Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --fs-xs: 12px; --fs-sm: 13px; --fs-md: 14px; --fs-lg: 16px; --fs-xl: 20px; --fs-2xl: 24px; --fs-3xl: 32px;
+  --lh-tight: 1.25; --lh: 1.55;
+  --fw-regular: 400; --fw-medium: 500; --fw-semibold: 600; --fw-bold: 700;
+
+  /* spacing — 8px grid (4 = half step) */
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px; --sp-7: 48px; --sp-8: 64px;
+
+  /* radius / shadow / motion */
+  --r-sm: 6px; --r-md: 8px; --r-lg: 12px; --r-full: 999px;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, .05);
+  --shadow-md: 0 4px 16px -4px rgba(15, 23, 42, .10), 0 1px 3px rgba(15, 23, 42, .06);
+  --shadow-lg: 0 16px 48px -12px rgba(15, 23, 42, .25);
+  --ease: cubic-bezier(.2, .7, .3, 1); --dur: 160ms;
+
+  /* layout */
+  --sidebar-w: 232px; --topbar-h: 56px; --content-max: 1280px;
+
+  /* color — light */
+  --bg: #fafaf9;
+  --bg-elev: #ffffff;
+  --bg-sunken: #f4f4f2;
+  --bg-hover: #f1f2f4;
+  --bg-selected: #eef2fb;
+  --border: #e6e6e3;
+  --border-strong: #d4d4d0;
+  --text: #0f172a;
+  --text-2: #475569;
+  --text-3: #64748b;
+  --text-inverse: #ffffff;
+  --accent: #1e3a8a;          /* navy */
+  --accent-hover: #172e6e;
+  --accent-soft: #e8edf8;
+  --accent-text: #1e3a8a;
+  --focus: #3b5bdb;
+
+  --pos: #166534;  --pos-soft: #e7f4ec;
+  --warn: #92400e; --warn-soft: #fbf1e3;
+  --neg: #991b1b;  --neg-soft: #fbeaea;
+  --info: #1e40af; --info-soft: #e9effc;
+  --muted-soft: #f1f1ef;
+
+  /* evidence grade scale (자체 기준) */
+  --g-a: #1e3a8a; --g-b: #3b5bdb; --g-c: #64748b; --g-d: #a8a29e; --g-e: #d6d3d1; --g-n: #e7e5e4;
+
+  /* chart */
+  --chart-1: #1e3a8a; --chart-2: #3b82f6; --chart-3: #94a3b8; --chart-grid: #ececea;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #0b0d12;
+  --bg-elev: #12151c;
+  --bg-sunken: #0e1117;
+  --bg-hover: #1a1e27;
+  --bg-selected: #18213a;
+  --border: #232833;
+  --border-strong: #2f3644;
+  --text: #e8eaef;
+  --text-2: #a8b0bf;
+  --text-3: #8790a0;
+  --accent: #7c9cf5;
+  --accent-hover: #9bb4f8;
+  --accent-soft: #1a2442;
+  --accent-text: #a5bbf8;
+  --focus: #8aa6ff;
+  --pos: #6fcf97;  --pos-soft: #13261c;
+  --warn: #f0b862; --warn-soft: #2a2114;
+  --neg: #f28b82;  --neg-soft: #2c1717;
+  --info: #93b4ff; --info-soft: #172241;
+  --muted-soft: #1a1d24;
+  --g-a: #7c9cf5; --g-b: #5876d6; --g-c: #7b8494; --g-d: #59606c; --g-e: #3a3f49; --g-n: #2a2e36;
+  --chart-1: #7c9cf5; --chart-2: #4f7ae0; --chart-3: #4b5363; --chart-grid: #20252e;
+  --shadow-md: 0 4px 16px -4px rgba(0, 0, 0, .5);
+  --shadow-lg: 0 16px 48px -12px rgba(0, 0, 0, .7);
+  color-scheme: dark;
+}

@@ -1,0 +1,22 @@
+id: vinbrain-draid
+name: DrAid for TB screening
+vendor: 빈브레인
+vendor_en: VinBrain
+country: 베트남
+categories: [결핵 선별]
+findings: [결핵]
+summary: 결핵 선별용 흉부 X선 CAD. WHO 2025 정책 평가에서 v2.4.4-6이 기준을 충족함.
+intended_use: {text: "@확인필요", basis: "공개 IFU 미확인", source: "https://www.who.int/publications/i/item/9789240110373"}
+users: "@확인필요"
+population: "15세 이상 (WHO 평가 대상 연령)"
+key_features: [결핵 점수]
+website: "@확인필요"
+technical: {input: "디지털 흉부 X선", output: "결핵 점수", integration: "@확인필요", deployment: "@확인필요", processing_time: "@미확인", requirements: "@미공개", limitations: "@확인필요"}
+versions: [{label: "v2.4.4-6", status: evaluated, note: "WHO 2025 정책 평가 버전"}]
+market: {launch: "@확인필요", adoption: "@확인필요", business_model: "@미공개", differentiators: "WHO 2025 기준 충족", competitors: [qure-qxr, deeptek-genki]}
+strengths: ["WHO 2025 기준 충족"]
+limitations: ["공개 학술 근거 미확인"]
+verify_todo: ["규제 인증 현황", "제조사 공식 페이지"]
+sources: ["https://www.who.int/publications/i/item/9789240110373"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 미검증}
+history: [{date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://www.who.int/publications/i/item/9789240110373"}]

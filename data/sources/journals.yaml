@@ -1,0 +1,47 @@
+# 학술지. IF는 공개 출처로 확인한 값만 기재 (Clarivate JCR 원자료 아님).
+# jif_2024: JCR 2025년판(2025-06 발행) 값, 출처 jcr-2025-list(2차 배포 목록)
+# jif_2025: JCR 2026년판(2026-06-17 발행) 값, 학술지·학회 공식 발표로 확인된 경우만
+journals:
+  - {id: radiology, name: Radiology, abbr: Radiology, publisher: RSNA, jif_2024: 15.2, jif_2025: 17.6, quartile: Q1, jif_source: [jcr-2025-list, rsna-jif-2025]}
+  - {id: radiol-ai, name: "Radiology: Artificial Intelligence", abbr: Radiol Artif Intell, publisher: RSNA, jif_2024: 13.2, jif_2025: 20.1, quartile: Q1, jif_source: [jcr-2025-list, rsna-jif-2025]}
+  - {id: lancet-dh, name: The Lancet Digital Health, abbr: Lancet Digit Health, publisher: Elsevier, jif_2024: 24.1, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: jama-netw-open, name: JAMA Network Open, abbr: JAMA Netw Open, publisher: AMA, jif_2024: 9.7, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: sci-rep, name: Scientific Reports, abbr: Sci Rep, publisher: Nature Portfolio, jif_2024: 3.9, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: kjr, name: Korean Journal of Radiology, abbr: Korean J Radiol, publisher: 대한영상의학회, jif_2024: 5.3, quartile: Q1, jif_source: [jcr-2025-list], note: "학술지 사설(2026)도 5.3 기재. 2차 사이트의 6.1(2026년판 추정)은 공식 확인 전이라 미기재"}
+  - {id: eur-radiol, name: European Radiology, abbr: Eur Radiol, publisher: Springer, jif_2024: 4.7, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: clin-radiol, name: Clinical Radiology, abbr: Clin Radiol, publisher: Elsevier, jif_2024: 1.9, quartile: Q3, jif_source: [jcr-2025-list]}
+  - {id: cid, name: Clinical Infectious Diseases, abbr: Clin Infect Dis, publisher: Oxford University Press, jif_2024: 7.3, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: plos-dh, name: PLOS Digital Health, abbr: PLOS Digit Health, publisher: PLOS, jif_2024: 7.7, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: plos-one, name: PLOS ONE, abbr: PLoS One, publisher: PLOS, jif_2024: 2.6, quartile: Q2, jif_source: [jcr-2025-list]}
+  - {id: plos-gph, name: PLOS Global Public Health, abbr: PLOS Glob Public Health, publisher: PLOS, jif_2024: 2.5, quartile: Q2, jif_source: [jcr-2025-list]}
+  - {id: diagnostics, name: Diagnostics, abbr: Diagnostics (Basel), publisher: MDPI, jif_2024: 3.3, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: j-thorac-dis, name: Journal of Thoracic Disease, abbr: J Thorac Dis, publisher: AME, jif_2024: 1.9, quartile: Q3, jif_source: [jcr-2025-list]}
+  - {id: bjr, name: British Journal of Radiology, abbr: Br J Radiol, publisher: Oxford University Press, jif_2024: 3.4, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: erj-open, name: ERJ Open Research, abbr: ERJ Open Res, publisher: European Respiratory Society, jif_2024: 4.0, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: dii, name: Diagnostic and Interventional Imaging, abbr: Diagn Interv Imaging, publisher: Elsevier Masson, jif_2024: 8.1, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: insights-imaging, name: Insights into Imaging, abbr: Insights Imaging, publisher: Springer, jif_2024: 4.5, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: j-digit-imaging, name: Journal of Digital Imaging, abbr: J Digit Imaging, publisher: Springer, jif_2024: 3.8, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: tsaco, name: Trauma Surgery & Acute Care Open, abbr: Trauma Surg Acute Care Open, publisher: BMJ, jif_2024: 2.2, quartile: Q2, jif_source: [jcr-2025-list]}
+  - {id: bmj-open, name: BMJ Open, abbr: BMJ Open, publisher: BMJ}
+  - {id: bmj-ph, name: BMJ Public Health, abbr: BMJ Public Health, publisher: BMJ}
+  - {id: jacr, name: Journal of the American College of Radiology, abbr: J Am Coll Radiol, publisher: Elsevier}
+  - {id: ajr, name: American Journal of Roentgenology, abbr: AJR Am J Roentgenol, publisher: ARRS, jif_2024: 6.1, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: eur-j-radiol, name: European Journal of Radiology, abbr: Eur J Radiol, publisher: Elsevier, jif_2024: 3.3, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: j-clin-med, name: Journal of Clinical Medicine, abbr: J Clin Med, publisher: MDPI, jif_2024: 2.9, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: bmc-pulm, name: BMC Pulmonary Medicine, abbr: BMC Pulm Med, publisher: BMC, jif_2024: 2.8, quartile: Q2, jif_source: [jcr-2025-list]}
+  - {id: j-thorac-imaging, name: Journal of Thoracic Imaging, abbr: J Thorac Imaging, publisher: Lippincott, jif_2024: 1.9, quartile: Q3, jif_source: [jcr-2025-list]}
+  - {id: soc-sci-med, name: Social Science & Medicine, abbr: Soc Sci Med, publisher: Elsevier, jif_2024: 5.0, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: npj-dm, name: npj Digital Medicine, abbr: NPJ Digit Med, publisher: Nature Portfolio, jif_2024: 15.1, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: bmc-mi, name: BMC Medical Informatics and Decision Making, abbr: BMC Med Inform Decis Mak, publisher: BMC, jif_2024: 3.8, quartile: Q2, jif_source: [jcr-2025-list]}
+  - {id: lancet-rh-am, name: "The Lancet Regional Health - Americas", abbr: Lancet Reg Health Am, publisher: Elsevier, jif_2024: 7.6, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: erj, name: European Respiratory Journal, abbr: Eur Respir J, publisher: European Respiratory Society, jif_2024: 21.0, quartile: Q1, jif_source: [jcr-2025-list]}
+  - {id: ijtld, name: The International Journal of Tuberculosis and Lung Disease, abbr: Int J Tuberc Lung Dis, publisher: The Union, note: "2차 목록 텍스트 판독 불가 — IF 확인 필요"}
+  - {id: acad-radiol, name: Academic Radiology, abbr: Acad Radiol, publisher: Elsevier}
+  - {id: radiography, name: Radiography, abbr: Radiography (Lond), publisher: Elsevier}
+  - {id: ijid, name: International Journal of Infectious Diseases, abbr: Int J Infect Dis, publisher: Elsevier}
+  - {id: jmiro, name: Journal of Medical Imaging and Radiation Oncology, abbr: J Med Imaging Radiat Oncol, publisher: Wiley}
+  - {id: radiol-ct, name: "Radiology: Cardiothoracic Imaging", abbr: Radiol Cardiothorac Imaging, publisher: RSNA}
+  - {id: ijtld-open, name: IJTLD Open, abbr: IJTLD Open, publisher: The Union}
+  - {id: medicine, name: Medicine (Baltimore), abbr: Medicine (Baltimore), publisher: Wolters Kluwer}
+  - {id: frontiers-med, name: Frontiers in Medicine, abbr: Front Med, publisher: Frontiers}
+  - {id: radiologia, name: Radiología, abbr: Radiologia, publisher: Elsevier}

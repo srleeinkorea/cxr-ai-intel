@@ -1,0 +1,22 @@
+id: zebra-health-cxr
+name: Zebra HealthCXR / HealthPNX
+vendor: 제브라 메디컬 비전
+vendor_en: Zebra Medical Vision
+country: 이스라엘
+categories: [응급 트리아지]
+findings: [흉수, 기흉]
+summary: 성인 흉부 X선 흉수(HealthCXR)·기흉(HealthPNX) 트리아지 소프트웨어. 초기 흉부 X선 트리아지 FDA 허가 사례.
+intended_use: {text: "성인 흉부 X선의 흉수 의심 소견을 분석해 PACS 워크리스트 우선순위화. 특정 부위 표시나 흉수 배제 용도 아님", basis: "FDA K192320 Indications for Use", source: "https://www.accessdata.fda.gov/cdrh_docs/pdf19/K192320.pdf"}
+users: "의료진"
+population: "성인"
+key_features: [흉수 트리아지, 기흉 트리아지]
+website: "@확인필요"
+technical: {input: "성인 흉부 X선", output: "증례 단위 출력", integration: "PACS/워크스테이션", deployment: "@확인필요", processing_time: "평균 27.76초(균형 운영점)·20.18초(고특이도) (FDA K192320)", requirements: "@미공개", limitations: "특정 부위 표시 없음"}
+versions: [{label: "HealthCXR", status: current, note: "FDA K192320 (2019-11-26)"}, {label: "HealthPNX", status: current, note: "FDA K190362 (2019-05-06)"}]
+market: {launch: "@확인필요", adoption: "@확인필요", business_model: "@미공개", differentiators: "초기 FDA 트리아지 허가", competitors: [ge-critical-care-suite, behold-red-dot]}
+strengths: ["HealthCXR FDA 시험 AUC 0.9885"]
+limitations: ["현재 사업 주체·판매 여부 확인 필요"]
+verify_todo: ["현 소유사(인수 여부)와 제품 지속 여부"]
+sources: ["https://www.accessdata.fda.gov/cdrh_docs/pdf19/K192320.pdf"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 미검증}
+history: [{date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://www.accessdata.fda.gov/cdrh_docs/pdf19/K192320.pdf"}]

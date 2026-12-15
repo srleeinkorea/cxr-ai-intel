@@ -1,0 +1,29 @@
+id: ge-critical-care-suite
+name: GE Critical Care Suite
+vendor: GE 헬스케어
+vendor_en: GE Medical Systems
+country: 미국
+categories: [응급 트리아지, 튜브·라인 위치]
+findings: [기흉, 기관내관 위치, 위장관 튜브 위치]
+summary: 디지털 X선 장비에서 획득한 정면 흉부 X선을 분석하는 AI 모음. 기흉 트리아지·검출, 기관내관과 위장관 튜브 위치 표시 기능이 각각 FDA 510(k)를 받음.
+intended_use:
+  text: 기관내관을 검출해 끝 위치와 기관분기부(carina)를 표시하고 둘 사이 수직 거리를 자동 계산해 화면에 표시. 영상의학과 전문의에게도 전송
+  basis: FDA K211161 Indications for Use
+  source: "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211161.pdf"
+users: 튜브 삽입·평가 교육을 받은 의료인, 영상의학과 전문의
+population: 성인 체격 환자 (K183182)
+key_features: [기흉 트리아지·검출, 기관내관 끝-분기부 거리 계산, 위장관 튜브 끝·측공 위치 표시]
+website: https://www.gehealthcare.com
+technical: {input: 디지털 X선 장비 획득 정면 흉부 X선, output: 화면 오버레이·알림, integration: X선 장비·PACS 전송, deployment: "@확인필요", processing_time: "@미확인", requirements: "@확인필요", limitations: 전체 환자 평가를 대체하지 않음 (FDA)}
+versions:
+  - {label: "Critical Care Suite (기흉 트리아지)", status: current, note: "FDA K183182 (2019-08-12)"}
+  - {label: "기관내관 위치", status: current, note: "FDA K211161 (2021-10-29)"}
+  - {label: "기흉 검출", status: current, note: "FDA K223491 (2023-05-25)"}
+  - {label: "위장관 튜브 위치", status: current, note: "FDA K253502 (2026-04-14)"}
+market: {launch: "@확인필요", adoption: "@확인필요", business_model: "@미공개", differentiators: X선 장비 제조사의 중환자 영상 특화 AI, competitors: [riverain-clearread-xray, qure-qxr]}
+strengths: ["기흉 검출 FDA 판독자 시험에서 판독자 평균 AUC 76.8%→91.3%"]
+limitations: [공개 독립 연구 미확인, 다중소견 판독 보조 제품이 아님]
+verify_todo: [장비 탑재(on-device) 여부와 대상 장비 모델, CE 인증]
+sources: ["https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223491.pdf"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 부분검증}
+history: [{date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://api.fda.gov/device/510k.json"}]

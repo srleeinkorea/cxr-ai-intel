@@ -1,0 +1,22 @@
+id: envisionit-radify
+name: Radify (Triage / Chest)
+vendor: 엔비전잇
+vendor_en: Envisionit Deep AI
+country: 남아프리카공화국
+categories: [응급 트리아지, 결핵 선별]
+findings: [흉수, 기흉, 결핵]
+summary: 흉수·기흉 트리아지(RADIFY Triage, FDA)와 결핵 선별(Radify Chest) 제품. WHO 2025 정책 평가에서 Radify Chest v3.8.0은 기준에 미달함.
+intended_use: {text: "성인 흉부 X선의 흉수·기흉 의심을 분석해 PACS 워크리스트 우선순위화. 수동 알림", basis: "FDA K231871 Indications for Use", source: "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231871.pdf"}
+users: "의료진"
+population: "성인"
+key_features: [흉수·기흉 트리아지, 결핵 점수]
+website: "@확인필요"
+technical: {input: "성인 흉부 X선", output: "증례 단위 알림 / 결핵 점수", integration: "PACS", deployment: "@확인필요", processing_time: "@미확인", requirements: "@미공개", limitations: "수동 알림"}
+versions: [{label: "RADIFY Triage", status: current, note: "FDA K231871 (2024-01-17)"}, {label: "Radify Chest v3.8.0", status: evaluated, note: "WHO 2025 기준 미달"}]
+market: {launch: "@확인필요", adoption: "@확인필요", business_model: "@미공개", differentiators: "@확인필요", competitors: [qure-qxr, nexus-ai-cxr]}
+strengths: ["FDA 시험 1,229건 공개"]
+limitations: ["WHO 2025 평가에서 90% 민감도 시 특이도 26%(지역사회)로 기준 미달", "Qin 2024에서 AUC 0.8 미만"]
+verify_todo: ["결핵 제품 후속 버전 평가"]
+sources: ["https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231871.pdf"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 부분검증}
+history: [{date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K231871.pdf"}]

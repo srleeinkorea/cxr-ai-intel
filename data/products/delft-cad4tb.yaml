@@ -1,0 +1,50 @@
+id: delft-cad4tb
+name: CAD4TB
+vendor: 델프트 이미징
+vendor_en: Delft Imaging Systems
+country: 네덜란드
+categories: [결핵 선별]
+findings: [결핵]
+summary: 흉부 X선의 결핵 관련 이상 정도를 점수로 산출하는 결핵 선별 전용 CAD. WHO 2021·2025 평가 대상.
+intended_use:
+  text: "@확인필요"
+  basis: 공개 IFU 미확인
+users: 결핵 검진 프로그램 운영자, 판독 인력이 부족한 검진 현장
+population: 4세 이상 (EU 기기 등록 정보, 2차 자료)
+key_features:
+  - 결핵 이상 점수(abnormality score) 산출
+  - 온라인·오프라인 사용 (EU 기기 등록 정보, 2차 자료)
+website: https://www.delft.care
+technical:
+  input: 디지털 흉부 X선 (DICOM)
+  output: 결핵 이상 점수
+  integration: "@확인필요"
+  deployment: 온라인·오프라인 (2차 자료)
+  processing_time: "@미확인"
+  requirements: "@미공개"
+  limitations: 임계값(threshold)을 대상 집단에 맞춰 보정해야 함 (Qin 2019, Tavaziva 2022)
+versions:
+  - {label: "CAD4TB v7", status: evaluated, note: "WHO 2025 정책 평가 버전"}
+  - {label: "CAD4TB v6", status: previous, note: "WHO 2021 평가, Murphy 2020"}
+  - {label: "CAD4TB+", status: current, note: "Global Fund 목록 v8 기재 명칭"}
+market:
+  launch: "@확인필요"
+  adoption: 제조사는 자사 제품이 65개국에 도입됐다고 밝힘 (CAD4TB 단독 수치 아님)
+  business_model: "@미공개"
+  differentiators: 결핵 선별 전용, 휴대형 X선 장비(Delft Light)와 결합 공급
+  competitors: [qure-qxr, lunit-insight-cxr, infervision-inferread-dr-chest]
+strengths:
+  - 버전별 독립 평가가 꾸준히 공개됨 (v6·v7)
+  - Global Fund 결핵 CAD 조달 목록 v8 기재
+limitations:
+  - 결핵 외 다른 흉부 질환 검출 용도가 아님
+  - 결핵 과거력이 있는 사람에서 성능 저하 보고 (Codlin 2021)
+claims:
+  - {text: "EU MDR Class IIb, 시판 중", type: 2차 자료, source: "https://beudamed.com/devices/4d6efd3d-4109-4f1c-aae2-8a50d7e9b8ee"}
+verify_todo:
+  - EUDAMED 원문에서 CE 등급·인증서 확인
+  - FDA 510(k)는 openFDA 검색에서 확인되지 않음 (2026-12-15)
+sources: ["https://www.delft.care"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 부분검증}
+history:
+  - {date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://www.who.int/publications/i/item/9789240110373"}

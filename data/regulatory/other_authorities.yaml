@@ -1,0 +1,46 @@
+# FDA 외 인허가·정책 평가·조달 목록. basis: 원문 확인 / 2차 자료 / 제조사 발표 / 이관(원출처 재확인 필요)
+records:
+  # ---- WHO 결핵 CAD 정책 평가 (원문: WHO policy statement 2025, ISBN 978-92-4-011037-3)
+  - {id: WHO2025-qxr, product: qure-qxr, authority: WHO, pathway: "TB CAD 정책 평가", listed_name: "qXR v4.0", version: "v4.0", date: 2025-06-10, status: 기준 충족, scope: "15세 이상 지역사회·시설 기반 폐결핵 선별", basis: 원문 확인, source: who-cad-2025,
+     performance: {metrics: [{finding: "결핵(지역사회)", AUC: 0.83, pAUC: 0.92, spec_at_90sens: 56}, {finding: "결핵(시설)", AUC: 0.85, pAUC: 0.89, spec_at_90sens: 47}]}}
+  - {id: WHO2025-lunit, product: lunit-insight-cxr, authority: WHO, pathway: "TB CAD 정책 평가", listed_name: "Insight CXR v3.1 (v3.1.5.3)", version: "v3.1.5.3", date: 2025-06-10, status: 기준 충족, scope: "15세 이상 지역사회·시설 기반 폐결핵 선별", basis: 원문 확인, source: who-cad-2025,
+     performance: {metrics: [{finding: "결핵(지역사회)", AUC: 0.84, pAUC: 0.92, spec_at_90sens: 53}, {finding: "결핵(시설)", AUC: 0.86, pAUC: 0.90, spec_at_90sens: 49}]}}
+  - {id: WHO2025-inferread, product: infervision-inferread-dr-chest, authority: WHO, pathway: "TB CAD 정책 평가", listed_name: "InferRead DR Chest v1.0.1.1", version: "v1.0.1.1", date: 2025-06-10, status: 기준 충족, scope: "15세 이상 폐결핵 선별", basis: 원문 확인, source: who-cad-2025,
+     performance: {metrics: [{finding: "결핵(지역사회)", AUC: 0.81, pAUC: 0.91, spec_at_90sens: 53}, {finding: "결핵(시설)", AUC: 0.81, pAUC: 0.88, spec_at_90sens: 43}]}}
+  - {id: WHO2025-draid, product: vinbrain-draid, authority: WHO, pathway: "TB CAD 정책 평가", listed_name: "DrAid for TB screening v2.4.4-6", version: "v2.4.4-6", date: 2025-06-10, status: 기준 충족, scope: "15세 이상 폐결핵 선별", basis: 원문 확인, source: who-cad-2025,
+     performance: {metrics: [{finding: "결핵(지역사회)", AUC: 0.80, pAUC: 0.90, spec_at_90sens: 49}, {finding: "결핵(시설)", AUC: 0.82, pAUC: 0.88, spec_at_90sens: 43}]}}
+  - {id: WHO2025-genki, product: deeptek-genki, authority: WHO, pathway: "TB CAD 정책 평가", listed_name: "Genki Edge v3.4.2", version: "v3.4.2", date: 2025-06-10, status: 기준 충족, scope: "15세 이상 폐결핵 선별", basis: 원문 확인, source: who-cad-2025,
+     performance: {metrics: [{finding: "결핵(지역사회)", AUC: 0.79, pAUC: 0.89, spec_at_90sens: 48}, {finding: "결핵(시설)", AUC: 0.81, pAUC: 0.89, spec_at_90sens: 45}]}}
+  - {id: WHO2025-cad4tb, product: delft-cad4tb, authority: WHO, pathway: "TB CAD 정책 평가", listed_name: "CAD4TB v7", version: "v7", date: 2025-06-10, status: 기준 충족, scope: "15세 이상 폐결핵 선별", basis: 원문 확인, source: who-cad-2025,
+     performance: {metrics: [{finding: "결핵(지역사회)", AUC: 0.81, pAUC: 0.88, spec_at_90sens: 45}, {finding: "결핵(시설)", AUC: 0.84, pAUC: 0.89, spec_at_90sens: 44}]}}
+  - {id: WHO2025-jviewer, product: jlk-jviewer-x, authority: WHO, pathway: "TB CAD 정책 평가", listed_name: "JVIEWER-X v5.0.0", version: "v5.0.0", date: 2025-06-10, status: 기준 미달, scope: "15세 이상 폐결핵 선별", basis: 원문 확인, source: who-cad-2025,
+     performance: {metrics: [{finding: "결핵(지역사회)", AUC: 0.77, pAUC: 0.86, spec_at_90sens: 41}, {finding: "결핵(시설)", AUC: 0.79, pAUC: 0.85, spec_at_90sens: 34}], note: "pAUC 95% CI 상한이 0.9에 미달"}}
+  - {id: WHO2025-radify, product: envisionit-radify, authority: WHO, pathway: "TB CAD 정책 평가", listed_name: "Radify Chest v3.8.0", version: "v3.8.0", date: 2025-06-10, status: 기준 미달, scope: "15세 이상 폐결핵 선별", basis: 원문 확인, source: who-cad-2025,
+     performance: {metrics: [{finding: "결핵(지역사회)", AUC: 0.72, pAUC: 0.78, spec_at_90sens: 26}, {finding: "결핵(시설)", AUC: 0.77, pAUC: 0.83, spec_at_90sens: 30}], note: "시설 기반 민감도는 90%에 가장 가까운 91%"}}
+  - {id: WHO2021-cad4tb, product: delft-cad4tb, authority: WHO, pathway: "TB CAD 권고 근거 평가", listed_name: "CAD4TB v6", version: v6, date: 2021-03-22, status: 권고 근거 포함, scope: "15세 이상 결핵 선별·분류에서 판독자 대체 가능 (조건부 권고, 근거 확실성 낮음)", basis: 원문 확인, source: who-cad-2025}
+  - {id: WHO2021-lunit, product: lunit-insight-cxr, authority: WHO, pathway: "TB CAD 권고 근거 평가", listed_name: "Insight CXR v1", version: v1, date: 2021-03-22, status: 권고 근거 포함, scope: "15세 이상 결핵 선별·분류 (조건부 권고)", basis: 원문 확인, source: who-cad-2025}
+  - {id: WHO2021-qxr, product: qure-qxr, authority: WHO, pathway: "TB CAD 권고 근거 평가", listed_name: "qXR v2", version: v2, date: 2021-03-22, status: 권고 근거 포함, scope: "15세 이상 결핵 선별·분류 (조건부 권고)", basis: 원문 확인, source: who-cad-2025}
+  # ---- Global Fund 조달 적격 목록 v8 (2026-09-30)
+  - {id: GF8-qxr, product: qure-qxr, authority: Global Fund, pathway: "TB 선별 CAD 조달 적격 목록", listed_name: qXR, date: 2026-09-30, status: 목록 기재, scope: "GF 품질보증 기준 조달 적격", basis: 원문 확인, source: gf-list-v8}
+  - {id: GF8-cad4tb, product: delft-cad4tb, authority: Global Fund, pathway: "TB 선별 CAD 조달 적격 목록", listed_name: "CAD4TB+", date: 2026-09-30, status: 목록 기재, scope: "GF 품질보증 기준 조달 적격", basis: 원문 확인, source: gf-list-v8}
+  - {id: GF8-inferread, product: infervision-inferread-dr-chest, authority: Global Fund, pathway: "TB 선별 CAD 조달 적격 목록", listed_name: InferRead DR Chest, date: 2026-09-30, status: 목록 기재, scope: "GF 품질보증 기준 조달 적격", basis: 원문 확인, source: gf-list-v8}
+  - {id: GF8-deeptek, product: deeptek-genki, authority: Global Fund, pathway: "TB 선별 CAD 조달 적격 목록", listed_name: DeepTek CXR AI, date: 2026-09-30, status: 목록 기재, scope: "GF 품질보증 기준 조달 적격", basis: 원문 확인, source: gf-list-v8}
+  - {id: GF8-nexus, product: nexus-ai-cxr, authority: Global Fund, pathway: "TB 선별 CAD 조달 적격 목록", listed_name: "Nexus AI CXR (1.0)", date: 2026-09-30, status: 목록 기재, scope: "GF 품질보증 기준 조달 적격", basis: 원문 확인, source: gf-list-v8}
+  # ---- 식약처 (이관 자료: mailink-ai-spec mfds.yaml, 출처 식약처 의료기기 대장)
+  - {id: MFDS-20-896, product: lunit-insight-cxr, authority: MFDS, pathway: "2등급 허가", number: "제허 20-896호", listed_name: "Lunit INSIGHT CXR 외 1건", date: 2020-10-19, status: 허가, scope: "흉부 X선 이상부위 검출 판독 보조", basis: 이관, source: mailink-import}
+  - {id: MFDS-20-24, product: lunit-insight-cxr, authority: MFDS, pathway: "2등급 허가", number: "제허 20-24호", listed_name: "Lunit INSIGHT CXR EXT", date: 2020-01-13, status: 허가, basis: 이관, source: mailink-import}
+  - {id: MFDS-22-4113, product: lunit-insight-cxr, authority: MFDS, pathway: "2등급 인증", number: "제인 22-4113호", listed_name: "Lunit INSIGHT CXR Triage", date: 2022-02-16, status: 인증, basis: 이관, source: mailink-import}
+  - {id: MFDS-19-551, product: vuno-med-chest-xray, authority: MFDS, pathway: "2등급 허가", number: "제허 19-551호", listed_name: VUNO Med-Chest X-ray, date: 2019-08-20, status: 허가, scope: "흉부 X선 비정상 부위 검출 판독 보조", basis: 이관, source: mailink-import}
+  # ---- 국내 신의료기술평가 계열 (인허가와 별도 관리)
+  - {id: KR-HTA-lunit, product: lunit-insight-cxr, authority: 신의료기술평가, pathway: 혁신의료기술, listed_name: Lunit INSIGHT CXR, status: 고시 확인(이관), scope: "@확인필요", basis: 이관, source: mailink-import, note: "고시 번호·일자 원문 확인 필요"}
+  # ---- CE / 기타 (2차 자료·제조사 발표)
+  - {id: CE-qxr-mdr, product: qure-qxr, authority: CE, pathway: "EU MDR Class IIb", listed_name: qXR, date: 2023-02-22, status: 인증(발표), basis: 제조사 발표, source: "https://www.businesswire.com/news/home/20230222005474/en"}
+  - {id: CE-qxr-peds, product: qure-qxr, authority: CE, pathway: "EU MDR (적용 범위 확대)", listed_name: "qXR 0~3세 소아 결핵", date: 2025-10-29, status: 인증(보도), basis: 2차 자료, source: "https://www.mobihealthnews.com/news/asia/ce-mark-india-made-ai-screening-tb-toddlers"}
+  - {id: CE-cad4tb, product: delft-cad4tb, authority: CE, pathway: "EU MDR Class IIb", listed_name: CAD4TB, status: 시판(2차 DB), basis: 2차 자료, source: "https://beudamed.com/devices/4d6efd3d-4109-4f1c-aae2-8a50d7e9b8ee"}
+  - {id: CE-annalise, product: annalise-enterprise-cxr, authority: CE, pathway: "EU MDR Class IIb", listed_name: Annalise Enterprise CXR, status: 인증(레지스트리), basis: 2차 자료, source: "https://rcr.ac.uk/our-services/artificial-intelligence-ai/ai-registry/annalise-enterprise-cxr"}
+  - {id: CE-chestlink, product: oxipit-chesteye, authority: CE, pathway: "CE Class IIb (자율 판독)", listed_name: ChestLink, date: 2022-03-29, status: 인증(보도), basis: 2차 자료, source: "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/article/15630635/oxipit-secures-ce-mark-for-autonomous-imaging-ai"}
+  - {id: CE-inferread, product: infervision-inferread-dr-chest, authority: CE, pathway: "EU MDD Class IIa", listed_name: InferRead DR Chest, status: 시판(2차 DB), basis: 2차 자료, source: "https://beudamed.com/devices/f1ebce3e-5894-4791-86a9-ddf8656fc755"}
+  - {id: CE-lunit-mdr, product: lunit-insight-cxr, authority: CE, pathway: "EU MDR", listed_name: "Lunit INSIGHT (MDR CE·UKCA)", date: "2022-11", status: 인증(보도), basis: 2차 자료, source: "https://healthexec.com/node/155936", note: "일자는 2022년 11월(일 미상)"}
+  - {id: CE-lunit-cxr4, product: lunit-insight-cxr, authority: CE, pathway: "EU MDR", listed_name: Lunit INSIGHT CXR4, date: 2025-05-28, status: 인증(보도), basis: 2차 자료, source: "https://www.asiae.co.kr/en/article/2025052808125947984"}
+  - {id: CE-jf, product: jf-cxr, authority: CE, pathway: CE, listed_name: JF CXR, date: "2023-09", status: 인증(제조사), basis: 제조사 발표, source: "https://stoptb.org/partners/partner_profile2.asp?PID=142659", note: "2023년 9월(일 미상)"}
+  - {id: NMPA-jf, product: jf-cxr, authority: NMPA, pathway: "3등급", listed_name: "JF 결핵 AI", date: "2022", status: 허가(제조사), basis: 제조사 발표, source: "https://stoptb.org/partners/partner_profile2.asp?PID=142659", note: "2022년 말(월일 미상)"}

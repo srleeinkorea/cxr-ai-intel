@@ -1,0 +1,55 @@
+id: qure-qxr
+name: qXR
+vendor: 큐어닷에이아이
+vendor_en: Qure.ai Technologies
+country: 인도
+categories: [다중소견 검출, 결핵 선별, 응급 트리아지, 폐결절 검출, 정량 측정, 튜브·라인 위치]
+findings: [흉수, 기흉, 폐결절, 경화, 심비대, 무기폐, 섬유화, 결핵, 늑골 골절, 기관 튜브 위치]
+summary: 흉부 X선 이상소견 검출, 결핵 선별, 트리아지, 폐결절 검출, 심흉비 측정 등을 모듈별로 제공하는 제품군. FDA에 기능별 5개 510(k)가 확인됨.
+intended_use:
+  text: 기능별 별도 품목. 예) qXR-Detect는 흉부 X선의 의심 관심영역을 6개 범주(폐, 흉막, 뼈, 종격동·폐문·심장, 기구, 기타)로 표시하는 동시판독 보조 CADe (성인)
+  basis: FDA K251934 Indications for Use
+  source: "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K251934.pdf"
+users: 영상의학과 전문의, 의료기관 판독의
+population: 성인 (qXR-Detect·qXR-LN·qXR-CTR 등 FDA 품목 기준)
+key_features:
+  - 흉수·기흉 트리아지 (qXR-PTX-PE)
+  - 6~30mm 폐결절 검출 (qXR-LN)
+  - 심흉비(CTR) 자동 측정 (qXR-CTR)
+  - 기관 튜브 위치 확인 보조 영상 (qXR-BT)
+  - 결핵 선별 (WHO 2025 정책 평가에서 qXR v4.0 기준 충족)
+website: https://www.qure.ai
+technical:
+  input: DICOM 흉부 X선 (정면 AP/PA, 품목별 상이)
+  output: 관심영역 표시·범주, 트리아지 알림, CTR 수치 등 품목별 상이
+  integration: DICOM 뷰어·PACS 연동 (FDA 품목별 기재)
+  deployment: "@확인필요"
+  processing_time: "@미확인"
+  requirements: "@미공개"
+  limitations: qXR-LN은 우연 발견 성인 집단 대상, 원본 영상의 대체가 아닌 보조 정보 (FDA K231805)
+versions:
+  - {label: "qXR v4.0", status: evaluated, note: "WHO 2025 정책 평가 버전"}
+  - {label: "qXR-Detect", status: current, note: "FDA K251934 (2026-01-16)"}
+  - {label: "qXR v2 / v3", status: previous, note: "WHO 2021 평가(v2), Qin 2021(v3)"}
+market:
+  launch: "@확인필요"
+  adoption: "@확인필요"
+  business_model: "@미공개"
+  differentiators: 결핵 선별부터 미국 트리아지·CADe까지 기능별 규제 허가를 다수 확보
+  competitors: [lunit-insight-cxr, delft-cad4tb, annalise-enterprise-cxr, deeptek-genki]
+strengths:
+  - WHO 2021·2025 결핵 CAD 평가 모두 포함, Global Fund 조달 목록 v8 기재
+  - 독립 결핵 CAD 비교 연구(Qin 2019·2021·2024, Codlin 2021 등) 다수
+limitations:
+  - 기능별 허가 범위가 달라 '제품 전체'의 허가 상태로 일반화할 수 없음
+  - 대규모 전향 다기관 연구(Govindarajan 2022)는 제조사 연계 여부 원문 확인 필요
+claims:
+  - {text: "EU MDR CE Class IIb 인증 (2023)", type: 제조사 발표, source: "https://qure.ai/news_press_coverages/qure-ai-awarded-eu-mdr-certification-for-its-ai-solutions"}
+  - {text: "0~3세 소아 결핵 선별 CE MDR 확대 (2025-10)", type: 언론 보도, source: "https://www.mobihealthnews.com/news/asia/ce-mark-india-made-ai-screening-tb-toddlers"}
+verify_todo:
+  - CE MDR 인증서 번호와 품목별 적용 범위
+  - 국내 식약처 허가 여부
+sources: ["https://www.qure.ai", "https://rcr.ac.uk/our-services/artificial-intelligence-ai/ai-registry/qxr"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 부분검증}
+history:
+  - {date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://api.fda.gov/device/510k.json"}

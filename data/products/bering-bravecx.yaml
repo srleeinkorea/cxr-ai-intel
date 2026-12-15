@@ -1,0 +1,22 @@
+id: bering-bravecx
+name: BraveCX
+vendor: 베링
+vendor_en: Bering Ltd
+country: 영국
+categories: [응급 트리아지]
+findings: [흉수, 기흉]
+summary: 18세 이상 흉부 X선의 흉수·기흉 의심을 알리는 트리아지 소프트웨어.
+intended_use: {text: "18세 이상 흉부 X선의 흉수·기흉 의심 소견을 분석해 PACS 워크리스트 우선순위화. 수동 알림", basis: "FDA K223754 Indications for Use", source: "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223754.pdf"}
+users: "의료진"
+population: "18세 이상"
+key_features: [흉수·기흉 트리아지]
+website: "@확인필요"
+technical: {input: "성인 흉부 X선", output: "증례 단위 알림", integration: "PACS/워크스테이션", deployment: "@확인필요", processing_time: "@미확인", requirements: "@미공개", limitations: "수동 알림"}
+versions: [{label: "BraveCX", status: current, note: "FDA K223754 (2023-11-09)"}]
+market: {launch: "@확인필요", adoption: "@확인필요", business_model: "@미공개", differentiators: "@확인필요", competitors: [qure-qxr, vuno-med-chest-xray]}
+strengths: ["FDA 요약서에 흉수 2,509건·기흉 3,245건 시험 기재"]
+limitations: ["공개 독립 연구 미확인"]
+verify_todo: ["CE·UKCA 상태"]
+sources: ["https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223754.pdf"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 미검증}
+history: [{date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223754.pdf"}]

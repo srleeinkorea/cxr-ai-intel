@@ -1,0 +1,22 @@
+id: jlk-jviewer-x
+name: JVIEWER-X
+vendor: 제이엘케이
+vendor_en: JLK Group
+country: 대한민국
+categories: [결핵 선별]
+findings: [결핵]
+summary: 결핵 선별 용도로 WHO 2025 정책 평가에 제출된 국내 흉부 X선 CAD. v5.0.0은 WHO 성능 기준에 미달함.
+intended_use: {text: "@확인필요", basis: "공개 IFU 미확인", source: "https://www.who.int/publications/i/item/9789240110373"}
+users: "@확인필요"
+population: "15세 이상 (WHO 평가 대상 연령)"
+key_features: [결핵 점수]
+website: "@확인필요"
+technical: {input: "디지털 흉부 X선", output: "결핵 점수", integration: "@확인필요", deployment: "@확인필요", processing_time: "@미확인", requirements: "@미공개", limitations: "@확인필요"}
+versions: [{label: "v5.0.0", status: evaluated, note: "WHO 2025 기준 미달"}]
+market: {launch: "@확인필요", adoption: "@확인필요", business_model: "@미공개", differentiators: "@확인필요", competitors: [lunit-insight-cxr, vuno-med-chest-xray]}
+strengths: ["WHO 독립 평가 대상 포함"]
+limitations: ["WHO 2025 평가에서 pAUC 상한 0.9 미달, 시설 기반 특이도 34%"]
+verify_todo: ["식약처 허가 여부", "후속 버전"]
+sources: ["https://www.who.int/publications/i/item/9789240110373"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 미검증}
+history: [{date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://www.who.int/publications/i/item/9789240110373"}]

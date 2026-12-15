@@ -1,0 +1,47 @@
+id: vuno-med-chest-xray
+name: VUNO Med-Chest X-ray
+vendor: 뷰노
+vendor_en: VUNO Inc.
+country: 대한민국
+categories: [다중소견 검출, 응급 트리아지]
+findings: [결절/종괴, 경화, 간질성 음영, 흉수, 기흉]
+summary: 흉부 X선에서 정상이 아닌 부위를 검출해 윤곽선과 색상으로 표시하는 판독 보조 소프트웨어. 흉수·기흉 트리아지 품목은 FDA 510(k)를 받음.
+intended_use:
+  text: 흉부 X-ray 영상에서 정상이 아닌 부위를 검출(윤곽선 및 색상 등으로 표시)하여 영상을 판독하는 의사의 진단 결정을 보조하기 위한 목적의 소프트웨어
+  basis: 식약처 의료기기 대장 기재 사용목적 (제허19-551호)
+  source: mailink-import
+users: 흉부 X선 판독 의사
+population: 성인 (FDA K241439 트리아지 품목 기준 22세 이상 시험)
+key_features:
+  - 이상 부위 윤곽선·색상 표시
+  - 흉수·기흉 트리아지 알림 (Triage/CXR Link Triage 품목)
+website: https://www.vuno.co/en
+technical:
+  input: 성인 흉부 X선 (PA·AP, FDA K241439 시험 기준)
+  output: 이상 부위 윤곽선·색상 표시 / 트리아지 품목은 증례 단위 알림
+  integration: PACS/워크스테이션 워크리스트 우선순위 (FDA K241439)
+  deployment: "@확인필요"
+  processing_time: "@미확인"
+  requirements: "@미공개"
+  limitations: 트리아지 품목은 수동 알림(passive notification)이며 진단 정보를 제공하지 않음 (FDA K241439)
+versions:
+  - {label: "VUNO Med-Chest X-ray Triage / CXR Link Triage", status: current, note: "FDA K241439 (2024-11-15)"}
+market:
+  launch: "@확인필요"
+  adoption: "@확인필요"
+  business_model: "@미공개"
+  differentiators: 국내 허가(2019) 이후 FDA 트리아지 허가(2024) 확보
+  competitors: [lunit-insight-cxr, qure-qxr, annalise-enterprise-cxr]
+strengths:
+  - FDA 510(k) 요약서에 미국 다지역·다제조사 시험 결과가 공개됨 (기흉 716건, 흉수 1,200건)
+  - 무작위 교차 판독자 연구(Radiology 2021)가 공개됨
+limitations:
+  - 공개 연구 다수가 제조사 논문 목록 기반이며 독립 외부 검증 근거는 제한적임
+  - 결핵 선별 용도의 WHO 평가 대상이 아님
+verify_todo:
+  - Park 2020(Eur Radiol)·Sung 2021(Radiology)에 사용된 시스템과 현재 허가 품목의 버전 일치 여부
+  - CE 인증 여부
+sources: ["https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241439.pdf"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 부분검증}
+history:
+  - {date: 2026-12-15, change: "최초 등록 (mailink-ai-spec 이관 + FDA 원문 대조)", reason: 신규 구축, source: "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K241439.pdf"}

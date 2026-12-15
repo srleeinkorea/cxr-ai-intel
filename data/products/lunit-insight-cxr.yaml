@@ -1,0 +1,56 @@
+id: lunit-insight-cxr
+name: Lunit INSIGHT CXR
+vendor: 루닛
+vendor_en: Lunit Inc.
+country: 대한민국
+categories: [다중소견 검출, 결핵 선별, 응급 트리아지, 정상 판별·자율 판독]
+findings: [폐결절, 경화, 기흉, 흉수, 무기폐, 섬유화, 석회화, 심비대, 종격동 확장, 기복증, 급성 골절, 결핵]
+summary: 흉부 X선에서 주요 이상소견을 검출하고 위치와 소견별 점수를 표시하는 판독 보조 소프트웨어. 결핵 선별 용도로 WHO 평가 대상에 포함됨.
+intended_use:
+  text: 흉부 단순촬영(X-ray) 영상에서 이상부위를 검출하여 판독의의 진단결정을 보조하는데 사용하는 소프트웨어
+  basis: 식약처 의료기기 대장 기재 사용목적 (제허20-896호)
+  source: mailink-import
+users: 영상의학과 전문의 및 흉부 X선 판독 의사
+population: "@확인필요"
+key_features:
+  - 이상 소견 위치 표시(히트맵·윤곽)와 소견별 abnormality score
+  - 정상 영상 분류(Triage 품목은 흉수·기흉 트리아지로 별도 FDA 허가)
+  - 결핵 선별용 점수 (WHO 2025 정책 평가에서 Insight CXR v3.1 기준 충족)
+website: https://www.lunit.io/en/products/cxr
+technical:
+  input: DICOM 정면 흉부 X선 (PACS 자동 수신, FDA K211733 기준)
+  output: 소견별 abnormality score(0~100)와 위치 표시 (이관 자료 기준)
+  integration: PACS 연동 (FDA K211733 기준)
+  deployment: "@확인필요"
+  processing_time: "@미확인"
+  requirements: "@미공개"
+  limitations: CXR4 전용 독립 검증 논문은 이관 자료 조사 시점(2026-12-14)까지 확인되지 않음
+versions:
+  - {label: "CXR3 v3.1.x", status: current, note: "이관 자료 기준 배포 중"}
+  - {label: "CXR4 v4.0.1", status: current, note: "2025-05 CE MDR 발표 (제조사)"}
+  - {label: "v3.1.5.3", status: evaluated, note: "WHO 2025 정책 평가 버전"}
+  - {label: "v2.0.2.0", status: previous, note: "응급실 RCT(Hwang 2023) 사용 버전"}
+market:
+  launch: "@확인필요"
+  adoption: "@확인필요"
+  business_model: "@미공개"
+  differentiators: 결핵 선별(WHO 평가 충족)과 다중소견 검출을 한 제품군에서 제공. 독립 연구와 무작위 대조시험 근거가 다수 공개됨.
+  competitors: [qure-qxr, delft-cad4tb, annalise-enterprise-cxr, vuno-med-chest-xray]
+strengths:
+  - 국내외 독립 연구, 무작위 대조시험(건강검진 결절 RCT, 응급실 RCT) 근거가 공개됨
+  - WHO 2021·2025 결핵 CAD 평가 모두에 포함됨
+limitations:
+  - 공개 연구 상당수가 이전 버전(v2~v3) 기준이며, 현재 버전(CXR4) 근거는 제한적임
+  - 응급실 RCT(v2.0.2.0)에서 판독 민감도 개선이 유의하지 않았음
+  - Global Fund 결핵 CAD 조달 목록 v8(2026-09-30)에는 기재되지 않음
+claims:
+  - {text: "CXR4는 12종 흉부 이상소견 검출 (급성 골절 포함)", type: 제조사 주장, source: "https://www.asiae.co.kr/en/article/2025052808125947984"}
+  - {text: "2019년 최초 CE, 2022년 11월 MDR CE·UKCA 획득", type: 언론 보도, source: "https://healthexec.com/node/155936"}
+verify_todo:
+  - CXR3·CXR4가 기존 허가의 변경허가인지 식약처 대장 원문 확인
+  - CXR4 CE MDR 인증서 번호·등급 확인
+  - 혁신의료기술 고시 원문(고시 번호·일자) 확인
+sources: ["https://www.lunit.io/en/products/cxr"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 부분검증}
+history:
+  - {date: 2026-12-15, change: "최초 등록 (mailink-ai-spec 이관 + FDA·WHO 원문 대조)", reason: 신규 구축, source: "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K211733.pdf"}

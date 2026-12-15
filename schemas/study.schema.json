@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Study",
+  "type": "object",
+  "required": ["id", "title", "pub_type", "verification"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^(S|M|R)[0-9A-Za-z-]+$"},
+    "title": {"type": "string"},
+    "year": {"type": ["integer", "null"]},
+    "pub_type": {"enum": ["peer_reviewed", "conference", "preprint", "regulatory", "guideline", "vendor", "trial_registry"]},
+    "design": {"type": "array", "items": {"enum": ["prospective", "retrospective", "rct", "diagnostic_accuracy", "reader_study", "real_world", "systematic_review", "meta_analysis"]}},
+    "validation": {"type": "array", "items": {"enum": ["internal", "external", "independent", "real_world"]}},
+    "independence": {"enum": ["independent", "vendor_funded", "vendor_conducted", "unknown"]},
+    "setting": {"type": "object", "properties": {"centers": {"enum": ["single", "multi", "unknown"]}, "scope": {"enum": ["domestic", "foreign", "multinational"]}}},
+    "population": {"type": "object", "properties": {"n_patients": {"type": "integer"}, "n_images": {"type": "integer"}}},
+    "products": {"type": "array", "items": {"type": "object", "required": ["id", "linkage"], "properties": {"linkage": {"enum": ["confirmed", "likely", "unconfirmed"]}}}},
+    "metrics": {"type": "array", "items": {"type": "object", "required": ["name"], "properties": {"name": {"enum": ["AUROC", "Sensitivity", "Specificity", "PPV", "NPV", "Accuracy", "F1", "ReadingTime", "AidedPerformance", "ClinicalOutcome", "Other"]}}}},
+    "verification": {"type": "object", "required": ["basis", "fulltext_checked"]}
+  }
+}

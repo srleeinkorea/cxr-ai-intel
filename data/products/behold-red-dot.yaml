@@ -1,0 +1,22 @@
+id: behold-red-dot
+name: Behold.ai red dot
+vendor: 비홀드닷에이아이
+vendor_en: Behold.ai Technologies
+country: 영국
+categories: [응급 트리아지, 정상 판별·자율 판독]
+findings: [기흉, 정상 판별]
+summary: 성인 흉부 X선 기흉 의심 증례를 워크리스트 우선순위로 알리는 트리아지 소프트웨어. 정상 영상 자율 분류 연구가 공개됨.
+intended_use: {text: "성인 흉부 X선의 기흉 의심 소견을 분석해 PACS 워크리스트 우선순위화에 쓰는 증례 단위 출력 제공. 기흉 배제나 단독 임상 결정에 쓰지 않음", basis: "FDA K191556 Indications for Use", source: "https://www.accessdata.fda.gov/cdrh_docs/pdf19/K191556.pdf"}
+users: "의료진"
+population: "성인"
+key_features: [기흉 트리아지, 고신뢰 정상(HCN) 분류 연구]
+website: "@확인필요"
+technical: {input: "성인 흉부 X선", output: "증례 단위 트리아지 출력", integration: "PACS/워크스테이션", deployment: "@확인필요", processing_time: "@미확인", requirements: "@미공개", limitations: "특정 부위 표시 기능 없음 (FDA)"}
+versions: [{label: "red dot", status: current, note: "FDA K191556 (2020-02-28)"}]
+market: {launch: "@확인필요", adoption: "@확인필요", business_model: "@미공개", differentiators: "정상 영상 자율 분류를 영국 NHS 실제 경로에서 평가", competitors: [oxipit-chesteye, lunit-insight-cxr]}
+strengths: ["FDA 시험 888건 AUROC 0.975", "영국 4개 NHS 기관 3,887건에서 15%를 고신뢰 정상으로 분류(정밀도 97.7%, Clin Radiol 2021)"]
+limitations: ["Dyer 2021의 제품명은 초록에 미기재 — 원문 확인 필요", "CE 상태 미확인"]
+verify_todo: ["CE·UKCA 인증 상태", "Dyer 2021 저자 소속과 제품 일치"]
+sources: ["https://www.accessdata.fda.gov/cdrh_docs/pdf19/K191556.pdf"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 부분검증}
+history: [{date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://www.accessdata.fda.gov/cdrh_docs/pdf19/K191556.pdf"}]

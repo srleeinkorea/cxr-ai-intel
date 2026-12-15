@@ -1,0 +1,26 @@
+id: infervision-inferread-dr-chest
+name: InferRead DR Chest
+vendor: 인퍼비전
+vendor_en: Infervision
+country: 중국
+categories: [결핵 선별, 다중소견 검출]
+findings: [결핵, 골절, 흉수, 기흉]
+summary: 흉부 X선 결핵 선별과 일부 이상소견 검출 소프트웨어. WHO 2025 정책 평가에서 v1.0.1.1이 기준을 충족함.
+intended_use: {text: "@확인필요", basis: 공개 IFU 미확인}
+users: "@확인필요"
+population: "@확인필요"
+key_features: [결핵 이상 점수, "결핵·골절·흉수·기흉 검출 (판매 사이트 기재)"]
+website: https://global.infervision.com
+technical: {input: 디지털 흉부 X선, output: "@확인필요", integration: "@확인필요", deployment: "@확인필요", processing_time: "@미확인", requirements: "@미공개", limitations: "@확인필요"}
+versions:
+  - {label: "v1.0.1.1", status: evaluated, note: "WHO 2025 정책 평가 버전"}
+  - {label: "InferRead DR v2", status: previous, note: "Qin 2021 평가 버전"}
+market: {launch: "@확인필요", adoption: "@확인필요", business_model: "@미공개", differentiators: "Global Fund 목록 v8 기재, WHO 2025 기준 충족", competitors: [qure-qxr, delft-cad4tb, jf-cxr]}
+strengths: [WHO 2025 결핵 CAD 기준 충족, Global Fund 조달 목록 v8 기재]
+limitations: ["Qin 2021에서 90% 민감도 시 WHO TPP 특이도(70%)에 미달", "FDA 흉부 X선 품목은 openFDA에서 확인되지 않음 (CT 품목만 확인)"]
+claims:
+  - {text: "EU MDD Class IIa, 중국 시판", type: 2차 자료, source: "https://beudamed.com/devices/f1ebce3e-5894-4791-86a9-ddf8656fc755"}
+verify_todo: [NMPA 허가 번호, EU MDR 전환 여부]
+sources: ["https://global.infervision.com"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 부분검증}
+history: [{date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://www.who.int/publications/i/item/9789240110373"}]

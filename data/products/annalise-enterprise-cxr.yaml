@@ -1,0 +1,51 @@
+id: annalise-enterprise-cxr
+name: Annalise Enterprise CXR
+vendor: 애널리스닷에이아이
+vendor_en: Annalise.ai (harrison.ai)
+country: 호주
+categories: [다중소견 검출, 응급 트리아지]
+findings: [기흉, 긴장성 기흉, 흉수, 기복증, 척추 압박골절, 폐결절, 경화]
+summary: 흉부 X선에서 최대 124개 소견을 검출한다고 밝힌 포괄형 판독 보조 제품. FDA에서는 기흉·흉수·기복증·척추 압박골절 트리아지로 허가됨.
+intended_use:
+  text: 흉수, 기복증, 기흉, 긴장성 기흉, 척추 압박골절이 의심되는 검사를 분류·우선순위화하는 트리아지 장치. 단독 진단 결정에 쓰지 않음 (22세 이상)
+  basis: FDA K250831 Indications for Use
+  source: "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250831.pdf"
+users: 흉부 X선 판독 자격이 있는 임상의
+population: 22세 이상 (FDA K250831) / 16세 이상 (RCR 레지스트리, CE 기준)
+key_features:
+  - 포괄형 다중소견 검출 (제조사 기준 최대 124개 소견)
+  - FDA 트리아지 5개 소견 (기흉, 긴장성 기흉, 흉수, 기복증, 척추 압박골절)
+website: https://annalise.ai
+technical:
+  input: CR·DX 흉부 X선
+  output: 검사 단위 트리아지 알림 (FDA) / 소견 목록 (CE 제품)
+  integration: 오더·영상관리 시스템 워크리스트 (FDA K250831)
+  deployment: "@확인필요"
+  processing_time: 20초 미만 (제조사 발표)
+  requirements: "@미공개"
+  limitations: 흉수는 흉막 비후·반흔 시 특이도 저하 가능, 엎드린 자세 성능 차이 가능 (FDA K250831)
+versions:
+  - {label: "Annalise Enterprise (K250831)", status: current, note: "FDA 2025-04-23"}
+  - {label: "Annalise CXR v1.2", status: previous, note: "Gipson 2022 외상 연구 버전"}
+market:
+  launch: "@확인필요"
+  adoption: "EU, 영국, 호주, 인도 등에서 사용 가능 (판매 채널 정보, 2차 자료)"
+  business_model: "@미공개"
+  differentiators: 단일 모델로 다수 소견 검출, FDA 최초로 긴장성 기흉을 구분한 트리아지 제품이라고 제조사가 발표
+  competitors: [lunit-insight-cxr, oxipit-chesteye, qure-qxr]
+strengths:
+  - 20인 판독자 MRMC 연구(Lancet Digit Health 2021)와 전향 실사용 연구(BMJ Open 2021) 공개
+  - 미국 다기관 독립 시험(JAMA Netw Open 2022) 공개
+limitations:
+  - "핵심 MRMC 연구는 제조사 연구비 지원 (Funding: Annalise.ai)"
+  - 124개 소견 전체가 FDA 허가 범위는 아님
+claims:
+  - {text: "최대 124개 흉부 X선 소견을 20초 미만에 검출", type: 제조사 주장, source: "https://www.businesswire.com/news/home/20230808902939/en"}
+  - {text: "CE MDR Class IIb", type: 2차 자료, source: "https://rcr.ac.uk/our-services/artificial-intelligence-ai/ai-registry/annalise-enterprise-cxr"}
+verify_todo:
+  - TGA(호주) 등재 번호와 등급
+  - 국내 식약처 허가 여부
+sources: ["https://annalise.ai"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 부분검증}
+history:
+  - {date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250831.pdf"}

@@ -1,0 +1,50 @@
+id: oxipit-chesteye
+name: Oxipit ChestEye / ChestLink
+vendor: 옥시핏
+vendor_en: Oxipit (Sectra 인수)
+country: 리투아니아
+categories: [다중소견 검출, 정상 판별·자율 판독, 결핵 선별]
+findings: [정상 판별, 다중 이상소견, 결핵]
+summary: ChestEye는 흉부 X선 판독 보조, ChestLink는 정상 영상을 판독의 검토 없이 자율 보고하는 제품. ChestLink는 2022년 자율형 흉부 X선 AI로 CE Class IIb를 받음.
+intended_use:
+  text: ChestLink는 이상이 없다고 높은 신뢰도로 판단한 영상에 정상 보고서를 생성하고, 그 외 영상은 판독의에게 넘김
+  basis: 전문 언론 보도 (IFU 전문 비공개)
+  source: "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/article/15630635/oxipit-secures-ce-mark-for-autonomous-imaging-ai"
+users: 영상의학과
+population: 성인 PA 흉부 X선 (Plesner 2023 평가 조건)
+key_features:
+  - 고신뢰 정상(high-confidence normal) 자율 보고
+  - 이상 가능 영상은 판독의 검토로 전달
+website: https://oxipit.ai
+technical:
+  input: 흉부 X선
+  output: 정상 자율 보고 또는 판독의 검토 요청 / 다중소견 표시 (ChestEye)
+  integration: "@확인필요"
+  deployment: "@확인필요"
+  processing_time: "@미확인"
+  requirements: "@미공개"
+  limitations: IFU 전문이 공개되지 않음 (Hardian Health 논평)
+versions:
+  - {label: "ChestLink", status: current, note: "CE Class IIb 2022-03"}
+  - {label: "ChestEye", status: current, note: "CE 2019 (보도)"}
+market:
+  launch: "@확인필요"
+  adoption: CE 인증 전 1년간 여러 시범 기관에서 50만 건 이상 처리 (보도)
+  business_model: "@미공개"
+  differentiators: 정상 영상 자율 판독(판독의 미검토) 규제 승인
+  competitors: [behold-red-dot, lunit-insight-cxr, annalise-enterprise-cxr]
+strengths:
+  - 덴마크 4개 병원 외부 평가(Radiology 2023)에서 이상 영상 민감도 99.1% 보고
+limitations:
+  - 같은 연구에서 자율 보고 가능 비율은 전체 PA 영상의 7.8%였음
+  - FDA 510(k)는 openFDA 검색에서 확인되지 않음 (2026-12-15)
+claims:
+  - {text: "정상 영상 식별 민감도 99.9%", type: 제조사 주장, source: "https://amplifiermarketplace.sectra.com/?p=88"}
+  - {text: "Sectra가 Oxipit 인수 완료", type: 언론 보도, source: "https://www.auntminnie.com/clinical-news/digital-x-ray/article/15822285/sectra-sectra-completes-acquisition-of-ai-firm-oxipit"}
+verify_todo:
+  - CE 인증서 번호·인증기관
+  - Plesner 2023 평가 제품이 ChestLink인지 원문 확인 (초록에는 '상용 AI 도구'로만 기재)
+sources: ["https://oxipit.ai"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 부분검증}
+history:
+  - {date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/article/15630635/oxipit-secures-ce-mark-for-autonomous-imaging-ai"}

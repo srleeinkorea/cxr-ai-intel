@@ -1,0 +1,163 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Product",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "vendor",
+    "country",
+    "categories",
+    "summary",
+    "meta"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "vendor": {
+      "type": "string"
+    },
+    "vendor_en": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "다중소견 검출",
+          "결핵 선별",
+          "응급 트리아지",
+          "폐결절 검출",
+          "정상 판별·자율 판독",
+          "튜브·라인 위치",
+          "정량 측정"
+        ]
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "summary": {
+      "type": "string"
+    },
+    "intended_use": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "basis": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        }
+      }
+    },
+    "technical": {
+      "type": "object"
+    },
+    "versions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "label",
+          "status"
+        ],
+        "properties": {
+          "status": {
+            "enum": [
+              "current",
+              "previous",
+              "evaluated"
+            ]
+          }
+        }
+      }
+    },
+    "market": {
+      "type": "object"
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "text",
+          "type",
+          "source"
+        ]
+      }
+    },
+    "meta": {
+      "type": "object",
+      "required": [
+        "registered",
+        "last_checked",
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "검증완료",
+            "부분검증",
+            "미검증"
+          ]
+        }
+      }
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "date",
+          "change"
+        ]
+      }
+    },
+    "strengths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "key_features": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "verify_todo": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

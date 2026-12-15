@@ -1,0 +1,7 @@
+# 데이터 변경 이력. type: 신규 / 수정 / 삭제 / 검증. before/after는 수정 시에만
+entries:
+  - {date: 2026-12-15, type: 신규, target: "전체", summary: "플랫폼 최초 구축: 제품 24, 인허가 63, 핵심 연구 36, 이관 연구 80, 학술지 43", reason: 신규 구축, source: "openFDA, PubMed, WHO 2025 정책 문서, Global Fund 목록 v8"}
+  - {date: 2026-12-15, type: 검증, target: "regulatory:FDA", summary: "FDA 510(k) 32건 사용목적·성능을 요약서 PDF 원문과 대조", reason: 원문 확인, source: "https://www.accessdata.fda.gov/"}
+  - {date: 2026-12-15, type: 수정, target: "product:lunit-insight-cxr", field: "Global Fund 조달 목록", before: "(이관 자료에 정보 없음)", after: "목록 v8(2026-09-30) 미기재", reason: "Global Fund 목록 원문 확인", source: "https://www.theglobalfund.org/media/cmvnnpol/psm_xray-cad-tb-screening_list_en.pdf"}
+  - {date: 2026-12-15, type: 수정, target: "study:S001", field: "연구 국가", before: "베트남", after: "(미기재)", reason: "초록에 국가가 명시되지 않아 삭제", source: "https://pubmed.ncbi.nlm.nih.gov/34903808/"}
+  - {date: 2026-12-15, type: 신규, target: "journals", summary: "학술지 IF(JIF 2024) 기재, Radiology·Radiology AI는 JIF 2025 병기", reason: "사용자 요청 (IF 병기)", source: "UKZN 배포 JCR 목록, RSNA 발표"}

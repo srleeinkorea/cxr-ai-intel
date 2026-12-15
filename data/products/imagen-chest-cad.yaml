@@ -1,0 +1,22 @@
+id: imagen-chest-cad
+name: Imagen Chest-CAD
+vendor: 이매젠
+vendor_en: Imagen Technologies
+country: 미국
+categories: [다중소견 검출, 폐결절 검출]
+findings: [폐, 흉막, 종격동·폐문, 뼈, 기구]
+summary: 흉부 X선의 의심 관심영역을 범주별로 표시하는 CADe (Chest-CAD). 폐결절 전용 Lung-CAD도 FDA 허가됨.
+intended_use: {text: "@확인필요", basis: "FDA K210666 요약서 (Indications 자동 추출 실패 — 원문 확인 필요)", source: "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K210666.pdf"}
+users: "판독 의사"
+population: "@확인필요"
+key_features: [범주별 관심영역 표시]
+website: "@확인필요"
+technical: {input: "흉부 X선", output: "관심영역·범주", integration: "@확인필요", deployment: "@확인필요", processing_time: "@미확인", requirements: "@미공개", limitations: "@확인필요"}
+versions: [{label: "Chest-CAD", status: current, note: "FDA K210666 (2021-07-20)"}, {label: "Lung-CAD", status: current, note: "FDA K223811 (2023-09-13), K230085 (2023-10-03)"}]
+market: {launch: "@확인필요", adoption: "@확인필요", business_model: "@미공개", differentiators: "@확인필요", competitors: [gleamer-chestview, deeptek-genki]}
+strengths: ["FDA 판독자 시험 24명×238건 공개", "단독 성능 AUC 0.976"]
+limitations: ["공개 독립 연구 미확인"]
+verify_todo: ["Chest-CAD 사용목적 원문", "Lung-CAD 상세"]
+sources: ["https://www.accessdata.fda.gov/cdrh_docs/pdf21/K210666.pdf"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 부분검증}
+history: [{date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://www.accessdata.fda.gov/cdrh_docs/pdf21/K210666.pdf"}]

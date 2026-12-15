@@ -1,0 +1,21 @@
+terms:
+  - {term: AUROC, ko: ROC 곡선하면적, def: "민감도와 1−특이도의 관계를 모든 임계값에서 요약한 값. 1에 가까울수록 판별력이 높음. 유병률·참조표준·대상이 다르면 연구 간 직접 비교가 어려움"}
+  - {term: pAUC, ko: 부분 ROC 곡선하면적, def: "특정 특이도 구간(WHO 결핵 CAD 평가는 40–60%)의 ROC 면적을 정규화한 값"}
+  - {term: Sensitivity, ko: 민감도, def: "실제 양성 중 양성으로 판정한 비율"}
+  - {term: Specificity, ko: 특이도, def: "실제 음성 중 음성으로 판정한 비율"}
+  - {term: PPV, ko: 양성예측도, def: "양성 판정 중 실제 양성 비율. 유병률에 크게 좌우됨"}
+  - {term: NPV, ko: 음성예측도, def: "음성 판정 중 실제 음성 비율. 유병률에 크게 좌우됨"}
+  - {term: JAFROC, ko: 잭나이프 대안 자유반응 ROC, def: "병변 위치까지 고려한 판독 성능 지표(FOM). 판독자 연구에서 주로 사용"}
+  - {term: wAFROC, ko: 가중 AFROC, def: "환자 단위로 가중한 AFROC 성능 지표"}
+  - {term: MRMC, ko: 다판독자 다증례 연구, def: "여러 판독자가 같은 증례를 AI 보조 유무로 판독해 차이를 비교하는 설계"}
+  - {term: CADe, ko: 컴퓨터 보조 검출, def: "의심 부위를 표시해 판독을 돕는 소프트웨어 (FDA 21 CFR 892.2070 등)"}
+  - {term: CADt, ko: 컴퓨터 보조 트리아지·알림, def: "의심 소견이 있는 검사를 워크리스트에서 우선순위화. 진단 정보를 주지 않음 (FDA 21 CFR 892.2080, 제품코드 QFM)"}
+  - {term: "510(k)", ko: 시판 전 신고, def: "기존 합법 판매 기기(predicate)와 실질적 동등성을 입증하는 FDA 절차"}
+  - {term: CE MDR, ko: 유럽 의료기기 규정, def: "EU Regulation 2017/745. 소프트웨어는 위험도에 따라 Class I~III"}
+  - {term: TPP, ko: 목표 제품 프로파일, def: "WHO 결핵 분류 검사 TPP: 민감도 ≥90%, 특이도 ≥70%"}
+  - {term: Xpert, ko: Xpert MTB/RIF, def: "결핵균 핵산증폭검사. 결핵 CAD 연구의 미생물학적 참조표준으로 흔히 사용"}
+  - {term: HCN, ko: 고신뢰 정상, def: "AI가 높은 신뢰도로 정상이라고 판단한 영상 (High Confidence Normal)"}
+  - {term: 참조표준, ko: Reference standard, def: "정답으로 삼은 기준. CT, 미생물 검사, 전문의 합의 등. 기준에 따라 성능이 크게 달라짐"}
+  - {term: 외부 검증, ko: External validation, def: "개발에 쓰지 않은 기관·집단의 데이터로 성능을 평가"}
+  - {term: 독립 연구, ko: Independent study, def: "제조사가 수행하거나 자금을 대지 않은 연구 (이 플랫폼 분류 기준)"}
+  - {term: 혁신의료기술, ko: Innovative health technology, def: "국내 신의료기술평가 제도 중 하나. 의료기기 허가와 별개로 관리"}

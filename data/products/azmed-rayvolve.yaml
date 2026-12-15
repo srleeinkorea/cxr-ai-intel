@@ -1,0 +1,22 @@
+id: azmed-rayvolve
+name: AZmed Rayvolve (흉부)
+vendor: 에이지메드
+vendor_en: AZmed
+country: 프랑스
+categories: [응급 트리아지, 폐결절 검출]
+findings: [기흉, 흉수, 폐결절 6~30mm]
+summary: 흉부 X선 기흉·흉수 트리아지(Rayvolve PTX-PE)와 폐결절 검출(Rayvolve LN) 제품.
+intended_use: {text: "Rayvolve LN: 18세 이상 정면(AP/PA) 흉부 X선에서 6~30mm 의심 폐결절을 표시하는 2차 판독 보조 CADe", basis: "FDA K243831 Indications for Use", source: "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243831.pdf"}
+users: "영상의학과 전문의"
+population: "18세 이상"
+key_features: [기흉·흉수 트리아지, 폐결절 표시]
+website: "https://www.azmed.co"
+technical: {input: "정면 흉부 X선 (DICOM)", output: "트리아지 헤더 / 결절 표시", integration: "DICOM Node 서버", deployment: "@확인필요", processing_time: "약 19.4~19.6초 (FDA K243808 시험)", requirements: "@미공개", limitations: "보조 정보이며 원본 영상 대체 아님"}
+versions: [{label: "Rayvolve PTX-PE", status: current, note: "FDA K243808 (2025-03-21)"}, {label: "Rayvolve LN", status: current, note: "FDA K243831 (2025-03-26)"}]
+market: {launch: "@확인필요", adoption: "@확인필요", business_model: "@미공개", differentiators: "골절 AI 기업의 흉부 확장", competitors: [qure-qxr, samsung-alnd, milvue-smartchest]}
+strengths: ["Rayvolve LN 판독자 AUC 0.8071→0.8583 (FDA)"]
+limitations: ["Rayvolve LN 단독 AUC 0.8408로 트리아지 품목보다 낮음", "공개 독립 연구 미확인"]
+verify_todo: ["CE 인증 범위"]
+sources: ["https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243831.pdf"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 부분검증}
+history: [{date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://www.accessdata.fda.gov/cdrh_docs/pdf24/K243831.pdf"}]

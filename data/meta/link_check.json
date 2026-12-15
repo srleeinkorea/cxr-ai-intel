@@ -1,0 +1,59 @@
+{
+ "checked": "2026-12-15",
+ "total": 181,
+ "ok": 174,
+ "blocked": [
+  {
+   "url": "https://annalise.ai",
+   "status": 403,
+   "refs": [
+    "product:annalise-enterprise-cxr"
+   ]
+  },
+  {
+   "url": "https://www.auntminnie.com/clinical-news/digital-x-ray/article/15822285/sectra-sectra-completes-acquisition-of-ai-firm-oxipit",
+   "status": 403,
+   "refs": [
+    "product:oxipit-chesteye"
+   ]
+  },
+  {
+   "url": "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/article/15630635/oxipit-secures-ce-mark-for-autonomous-imaging-ai",
+   "status": 403,
+   "refs": [
+    "product:oxipit-chesteye",
+    "regulatory:CE-chestlink"
+   ]
+  },
+  {
+   "url": "https://www.mobihealthnews.com/news/asia/ce-mark-india-made-ai-screening-tb-toddlers",
+   "status": 403,
+   "refs": [
+    "product:qure-qxr",
+    "regulatory:CE-qxr-peds"
+   ]
+  },
+  {
+   "url": "https://doaj.org/article/f6c380f1a88b4eea8dc933d343769728",
+   "status": 403,
+   "refs": [
+    "study:M002"
+   ]
+  },
+  {
+   "url": "https://www.clinicalradiologyonline.net/article/S0009-9260(22)00492-5/pdf",
+   "status": 403,
+   "refs": [
+    "study:M004"
+   ]
+  },
+  {
+   "url": "https://ajronline.org/doi/10.2214/AJR.21.26682",
+   "status": 403,
+   "refs": [
+    "study:M072"
+   ]
+  }
+ ],
+ "broken": []
+}

@@ -1,0 +1,22 @@
+id: milvue-smartchest
+name: Milvue SmartChest
+vendor: 밀뷰
+vendor_en: Milvue
+country: 프랑스
+categories: [응급 트리아지]
+findings: [흉수, 기흉]
+summary: 정면 흉부 X선에서 흉수·기흉 의심 증례를 워크리스트 우선순위로 알리는 트리아지 소프트웨어.
+intended_use: {text: "18세 이상(전환기 청소년 18~21세 포함) PA·AP 정면 흉부 X선에서 흉수·기흉 의심을 분석해 PACS 워크리스트 우선순위화. 수동 알림", basis: "FDA K232410 Indications for Use", source: "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K232410.pdf"}
+users: "판독 의료진"
+population: "18세 이상"
+key_features: [흉수·기흉 트리아지]
+website: "https://www.milvue.com"
+technical: {input: "PA·AP 정면 흉부 X선", output: "증례 단위 알림", integration: "PACS 또는 DICOM 저장 플랫폼", deployment: "@확인필요", processing_time: "@미확인", requirements: "@미공개", limitations: "수동 알림, 특정 부위 표시 없음"}
+versions: [{label: "SmartChest", status: current, note: "FDA K232410 (2024-05-10)"}]
+market: {launch: "@확인필요", adoption: "@확인필요", business_model: "@미공개", differentiators: "@확인필요", competitors: [qure-qxr, vuno-med-chest-xray, azmed-rayvolve]}
+strengths: ["FDA 시험 기흉 AUC 0.989, 흉수 0.975"]
+limitations: ["공개 독립 연구 미확인"]
+verify_todo: ["CE 인증 상태"]
+sources: ["https://www.accessdata.fda.gov/cdrh_docs/pdf23/K232410.pdf"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 부분검증}
+history: [{date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://www.accessdata.fda.gov/cdrh_docs/pdf23/K232410.pdf"}]

@@ -1,0 +1,2130 @@
+# mailink-ai-spec(2026-12-14) 흉부 X선 연구 이관본 — scripts/import_mailink.py 로 생성. 직접 수정하지 말고 검증이 끝난 연구는 studies.yaml로 옮김
+# 이관 80건, studies.yaml과 중복되어 제외 14건
+studies:
+- id: M001
+  title: 건강검진 코호트 흉부 X-ray 이상 소견 검출 다기관 평가
+  year: 2021
+  journal: plos-one
+  venue_raw: PLoS ONE
+  pub_type: peer_reviewed
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7894861
+  design:
+  - retrospective
+  design_text: 다기관 후향 · 독립 연구팀
+  validation:
+  - independent
+  - external
+  independence: independent
+  setting:
+    centers: multi
+  products:
+  - id: lunit-insight-cxr
+    version: 2021 출판
+    linkage: likely
+  summary_brief: CT 기준 AUC 0.771 (민감도 69.6%, 특이도 74.0%), X-ray 기준 AUC 0.872
+  summary_detail: 건강검진 흉부 X-ray를 다기관 독립 연구팀이 평가했습니다. CT를 정답 기준으로 하면 AUC 0.771(민감도 69.6%, 특이도 74.0%), X-ray 판독을 기준으로 하면 AUC 0.872였습니다.
+  analyst_note: 정답 기준에 따라 성능이 크게 달라집니다. X-ray에서 보이지 않는 병변까지 포함하면 성능이 낮아집니다. 후향 연구입니다.
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M002
+  title: AI 기반 흉부 X-ray 1차 판독 전향 검증 (러시아)
+  year: 2023
+  venue_raw: 학술지 (DOAJ)
+  pub_type: peer_reviewed
+  url: https://doaj.org/article/f6c380f1a88b4eea8dc933d343769728
+  design:
+  - prospective
+  design_text: 전향
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 4,752건
+  products:
+  - id: lunit-insight-cxr
+    version: v3.1
+    linkage: likely
+  summary_brief: AUC 0.84, 민감도 77%, 특이도 81% (후향 평가보다 낮음)
+  summary_detail: 러시아(모스크바)에서 실제 진료 중 4,752건에 AI를 1차 판독자로 적용했습니다. AUC 0.84, 민감도 77%, 특이도 81%로, 같은 제품의 후향 평가보다 낮았습니다.
+  analyst_note: 이전 버전(v3.1) 기준이라 현재 연동 버전에 그대로 적용하기 어렵습니다. 한 지역 자료입니다.
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M003
+  title: 폐결절 검출 AI 제품 비교 (Radboud)
+  year: 2024
+  journal: radiology
+  venue_raw: Radiology
+  pub_type: vendor
+  url: https://prnewswire.com/news-releases/lunit-insight-cxr-excels-in-lung-nodule-detection---exceptional-performance-in-head-to-head-study-published-in-radiology-302036747.html
+  design:
+  - reader_study
+  design_text: 다제품·판독의 비교
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: lunit-insight-cxr
+    version: 2024 출판, 데이터는 CXR4 출시 전
+    linkage: likely
+  summary_brief: AUC 0.93, 민감도 89%, 특이도 80% (판독의 평균 AUC 0.81)
+  summary_detail: 여러 회사의 폐결절 AI를 같은 자료로 비교했습니다. 루닛은 AUC 0.93(민감도 89%, 특이도 80%)으로, 판독의 평균 AUC 0.81보다 높았습니다.
+  analyst_note: 후향 판독 실험이라 실제 진료 효과와는 다릅니다. 폐결절 한 가지 소견만 평가했습니다.
+  vendor_reported: true
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M004
+  title: Validation study of machine-learning chest radiograph software in primary and emergency medicine
+  year: 2022
+  journal: clin-radiol
+  venue_raw: Clinical Radiology
+  pub_type: peer_reviewed
+  url: https://www.clinicalradiologyonline.net/article/S0009-9260(22)00492-5/pdf
+  design_text: 독립 외부 검증, 흉부영상 전문의 2인 기준
+  validation:
+  - external
+  - independent
+  independence: independent
+  setting:
+    centers: unknown
+  population_text: 1,960건 (1차 진료 992 · 응급실 968)
+  products:
+  - id: lunit-insight-cxr
+    version: v3.1.2.0
+    linkage: likely
+  summary_brief: 10개 소견별 AUROC 보고 (v3.1.2.0)
+  summary_detail: 영국 1차 진료 992건과 응급실 968건, 총 1,960건으로 흉부영상 전문의 2명의 판정을 기준으로 외부 검증했습니다. 10개 소견별 AUROC를 보고했습니다(v3.1.2.0).
+  analyst_note: 소견마다 증례 수가 적은 항목이 있어 신뢰구간이 넓을 수 있습니다. 이전 버전 기준입니다.
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M005
+  title: Impact of AI-assisted CXR analysis in detecting incidental lung nodules and lung cancers in non-respiratory outpatient clinics
+  year: 2024
+  venue_raw: Frontiers / PMC
+  pub_type: peer_reviewed
+  url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11335519/
+  design:
+  - real_world
+  design_text: 실사용 단일기관 연구
+  validation:
+  - real_world
+  independence: unknown
+  setting:
+    centers: single
+  products:
+  - id: lunit-insight-cxr
+    version: 2024 출판
+    linkage: likely
+  summary_brief: 비호흡기 외래에서 우연 결절·폐암 발견에 AI 기여
+  summary_detail: 호흡기 증상이 없는 외래 환자의 흉부 X-ray에서 AI가 우연히 폐결절과 폐암을 찾아낸 사례를 분석했습니다.
+  analyst_note: 단일기관이고 대조군이 없어 AI 때문에 더 발견됐는지(효과 크기)를 알 수 없습니다.
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M006
+  title: 'Artificial intelligence-assisted chest radiograph interpretation in Role 2 military field hospital settings: a controlled experimental study'
+  year: 2025
+  venue_raw: Trauma Surgery and Acute Care Open
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/artificial-intelligence-assisted-chest-radiograph-interpretation-in-role-2-military-field-hospital-settings-a-controlled-experimental-study/
+  design_text: 설계 확인 필요 (제목만으로 분류 불가)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M007
+  title: Artificial Intelligence Analysis of Chest Radiographs for Predicting Major Adverse Events in Patients Visiting the Emergency Department With Acute Cardiopulmonary Symptoms
+  year: 2025
+  journal: kjr
+  venue_raw: Korean Journal of Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/artificial-intelligence-analysis-of-chest-radiographs-for-predicting-major-adverse-events-in-patients-visiting-the-emergency-department-with-acute-cardiopulmonary-symptoms/
+  design:
+  - retrospective
+  design_text: 임상시험 2차 분석(후향 적용) · 한국 응급실
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 환자 3576명
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 주요 심폐 사건 예측 AUC AI 0.795 vs KTAS 0.610
+  summary_detail: 급성 심폐 증상으로 응급실에 온 환자 3576명의 흉부 X선을 Lunit INSIGHT CXR(v3.1.4.1)로 분석했습니다. 이 중 32.1%가 입원·재방문·사망 등 주요 사건을 겪었습니다. AI 분석의 사건 예측 정확도(AUC 0.795)가 기존 응급 중증도 분류(KTAS, 0.610)보다 높았습니다. AI가 응급실 환자
+    분류를 개선할 수 있다는 결론입니다.
+  analyst_note: 이전 임상시험의 2차·후향 분석으로 단일 국가 응급실 대상. 예측 결과가 실제 진료 개선으로 이어지는지는 미검증.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M008
+  title: 'Deep learning for pediatric chest x-ray diagnosis: Repurposing a commercial tool developed for adults'
+  year: 2025
+  journal: plos-one
+  venue_raw: PLOS ONE
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/deep-learning-for-pediatric-chest-x-ray-diagnosis-repurposing-a-commercial-tool-developed-for-adults/
+  design:
+  - retrospective
+  - real_world
+  design_text: 후향 · 단일기관 실제 임상 데이터 · 소아 적용 검증
+  validation:
+  - real_world
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 2~14세 소아 흉부 X선 958건
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 성인 임계값 AUC 0.94, 7~14세 AUC 0.96(민감도 87.5%·특이도 82.3%)
+  summary_detail: 성인용으로 만든 Lunit INSIGHT CXR를 2~14세 어린이 흉부 X선 958건에 적용했습니다. 20.9%에 의미 있는 이상 소견이 있었습니다. 성인용 기준값으로도 AUC 0.94로 좋은 성능을 보였고, 7~14세에서는 AUC 0.96, 민감도 87.5%, 특이도 82.3%로 더 좋았으며 소아 맞춤 기준값을 쓰면 더 향상됐습니다.
+  analyst_note: 후향·단일기관이며 판독의 1명 기준 참조표준. 어린 소아(2~7세)에서 성능이 낮음.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M009
+  title: Comparing the accuracy of computer-aided detection (CAD) software and radiologists from multiple countries for tuberculosis detection in chest X-Rays
+  year: 2025
+  journal: sci-rep
+  venue_raw: Scientific Reports
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/comparing-the-accuracy-of-computer-aided-detection-cad-software-and-radiologists-from-multiple-countries-for-tuberculosis-detection-in-chest-x-rays/
+  design:
+  - retrospective
+  - reader_study
+  design_text: 후향 · 판독자 비교 연구 · 남아공 결핵 유병률 조사 데이터 · 4개국 판독의
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 흉부 X선 774건, CAD 12종, 판독의 11명
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 판독의 민감도 67.1~78.7%, 특이도 75.8~84.3%; 최상위 CAD가 인도 외 모든 판독의보다 우수
+  summary_detail: 결핵 진단용 CAD 소프트웨어 12종과 나이지리아·인도·영국·미국 영상의학과 의사 11명의 결핵 판독 정확도를 미생물학적 검사 기준으로 비교했습니다. 의사 민감도는 영국 78.7%가 가장 높고 인도 67.1%가 가장 낮았으며, 특이도는 75.8%(나이지리아)~84.3%(미국)였습니다. 특이도를 맞췄을 때 최상위 CAD는 인도 의사를
+    제외한 모두보다 우수했고 CE 인증 CAD는 대체로 의사와 같거나 나았습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 단일 데이터셋의 후향 비교.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M010
+  title: The use of artificial intelligence to aid the diagnosis of lung cancer - A retrospective-cohort study
+  year: 2025
+  journal: radiography
+  venue_raw: Radiography
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/the-use-of-artificial-intelligence-to-aid-the-diagnosis-of-lung-cancer-a-retrospective-cohort-study/
+  design:
+  - retrospective
+  design_text: 후향 코호트 · 단일기관 · 영국
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 흉부 X선 320건(폐암 105명, 대조 103명)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 영상 단위 민감도 57.6%, 환자 단위 90.0%, 위양성률 19%, 진단 시점 중앙 193일 단축 가능
+  summary_detail: 상용 AI로 흉부 X선 320건을 분석해 폐암 검출 능력을 평가했습니다. 폐암 환자 105명 중 기존 판독은 61%, AI는 90%를 찾아냈고, 영상 단위 민감도는 57.6%였습니다. 진단 12개월 이전 X선에서도 AI가 23%에서 결절을 찾았는데 대부분 기존 판독에서는 놓친 것이었습니다. 이 경우 진단을 중앙값 193일 앞당길
+    수 있었으며, 정상 대조군에서 위양성률은 19%였습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 후향·단일기관·소규모.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M011
+  title: 'Impact of Deep Learning-Based Computer-Aided Detection and Electronic Notification System for Pneumothorax on Time to Treatment: Clinical Implementation'
+  year: 2024
+  journal: jacr
+  venue_raw: Journal of the American College of Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/impact-of-deep-learning-based-computer-aided-detection-and-electronic-notification-system-for-pneumothorax-on-time-to-treatment-clinical-implementation/
+  design:
+  - retrospective
+  - real_world
+  design_text: 후향 · 단일기관(818병상 종합병원) · 실제 임상 도입 전후 이중차분 분석
+  validation:
+  - real_world
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 흉부 X선 603,028건, 환자 140,841명 (기흉 유병률 2.0%)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: AI+전자알림군에서 산소치료 시작까지 시간 143.8분 단축(P=.035), 흉관삽입·흉부외과 협진 시간은 유의차 없음
+  summary_detail: 흉부 X선에서 기흉을 찾아주는 AI와, 의심 시 영상의와 주치의에게 동시에 알려주는 알림 시스템을 함께 쓴 효과를 실제 병원에서 살펴본 연구입니다. 흉부 X선 603,028건(환자 140,841명, 기흉 2.0%)을 분석한 결과, 알림까지 받은 의사군은 AI만 쓴 군보다 산소 공급을 143.8분 더 빨리 시작했습니다(95% CI
+    -277.8~-9.9). 반면 흡인·흉관삽입(14.4분)이나 흉부외과 협진(86.3분)까지 걸린 시간은 유의한 차이가 없었습니다.
+  analyst_note: 후향·단일기관 관찰연구로 그룹 배정이 무작위가 아니며, 효과는 산소치료에 한정됨. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M012
+  title: Optimizing adult-oriented artificial intelligence for pediatric chest radiographs by adjusting operating points
+  year: 2024
+  journal: sci-rep
+  venue_raw: Scientific Reports
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/optimizing-adult-oriented-artificial-intelligence-for-pediatric-chest-radiographs-by-adjusting-operating-points/
+  design:
+  - retrospective
+  design_text: 후향 · 단일기관 · 소아 운영점 최적화
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 19세 미만 흉부 X선 7357건(시험 4727, 탐색 2630)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 최적 운영점 기흉 11%·경화 14%·결절 15%·흉수 6%, 2세 미만 등에서 기흉 3% 적용 시 민감도 개선
+  summary_detail: 성인용 흉부 X선 AI를 소아 사진에 쓸 때 판정 기준값을 어떻게 조정해야 하는지 연구했습니다. 기본값 15% 대신 기흉 11%, 경화 14%, 결절 15%, 흉수 6%가 최적이었습니다. 2세 미만, 이동식 촬영, 전후방 촬영에서는 기흉 기준을 3%로 낮추면 민감도가 좋아졌습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 소아 영상의학과 의사 1인 판독이 기준이며 구체적 성능 수치가 초록에 없음.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M013
+  title: 'AI-assisted detection for chest X-rays (AID-CXR): a multi-reader multi-case study protocol'
+  year: 2024
+  journal: bmj-open
+  venue_raw: BMJ Open
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/ai-assisted-detection-for-chest-x-rays-aid-cxr-a-multi-reader-multi-case-study-protocol/
+  design:
+  - reader_study
+  design_text: 연구 프로토콜 · 영국 2개 병원 · 다판독자 다증례(MRMC) 판독자 연구 계획
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 흉부 X선 500건(후향 수집)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 결과 없음 — 10개 소견 AUROC 및 AI 보조 유무에 따른 판독 정확도·속도·자신감 비교를 계획
+  summary_detail: 영상의학과 의사가 아닌 다양한 의료진이 흉부 X선을 판독할 때 Lunit INSIGHT CXR이 도움이 되는지 확인하려는 연구 계획서입니다. 영국 두 병원의 흉부 X선 500건을 흉부영상 전문의가 정답을 정하고, 결절·경화·기흉 등 10개 소견에 대한 AI 성능과 AI 사용 전후 판독자의 정확도·속도·자신감을 비교할 예정입니다.
+    2024년 12월 종료 예정이며 아직 결과는 없습니다.
+  analyst_note: 프로토콜 논문이라 성능 결과가 없어 근거로 쓸 수 없음. 후향 영상 기반 판독자 연구로 실제 임상 효과는 반영하지 못함.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M014
+  title: 'Real-World evaluation of an AI triaging system for chest X-rays: A prospective clinical study'
+  year: 2024
+  journal: eur-j-radiol
+  venue_raw: European Journal of Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/real-world-evaluation-of-an-ai-triaging-system-for-chest-x-rays-a-prospective-clinical-study/
+  design:
+  - prospective
+  - reader_study
+  design_text: 전향 임상 연구 (판독의 43명)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: ⚠ 제품은 Lunit INSIGHT CXR Triage (연동 CXR과 다른 품목). 정상 분류 민감도 89% · 특이도 93% · AUC 0.91
+  summary_detail: 판독의 43명 환경에서 정상 X-ray를 자동으로 분류하는 기능을 전향적으로 평가했습니다. 정상 분류 민감도 89%·특이도 93%(AUC 0.91), 비긴급 민감도 93%·특이도 91%(AUC 0.92), 긴급 민감도 82%·특이도 99%였습니다.
+  analyst_note: 평가 제품이 Lunit INSIGHT CXR Triage로, 연동 중인 CXR과 다른 품목입니다. 연동 제품의 근거로 직접 쓰면 안 됩니다.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M015
+  title: Detection of other pathologies when utilising computer-assisted digital solutions for TB screening
+  year: 2024
+  journal: ijtld-open
+  venue_raw: International Journal of Tuberculosis and Lung Disease (Open)
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/detection-of-other-pathologies-when-utilising-computer-assisted-digital-solutions-for-tb-screening/
+  design:
+  - retrospective
+  design_text: 후향 · CAD 3종 비교 · 전문가 판독 기준
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 흉부 X선 517건
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 비결핵 이상 검출 민감도 INSIGHT CXR 97%, qXR 94%, DrAID 87%
+  summary_detail: 결핵 선별용 CAD 3종이 결핵 외의 다른 흉부 질환도 이상으로 잡아내는지 517건으로 평가했습니다. 이상 판정 민감도는 INSIGHT CXR 97%, qXR 94%, DrAID 87%였습니다. 폐암·심부전 같은 중요한 질환은 대체로 검출했지만 다른 이상의 검출 성능은 제각각이었습니다.
+  analyst_note: 전문가 1인의 판독 기준이며 소규모. 개별 질환별 성능은 편차가 커 해석에 주의.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M016
+  title: Factors for increasing positive predictive value of pneumothorax detection on chest radiographs using artificial intelligence
+  year: 2024
+  journal: sci-rep
+  venue_raw: Scientific Reports
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/factors-for-increasing-positive-predictive-value-of-pneumothorax-detection-on-chest-radiographs-using-artificial-intelligence/
+  design:
+  - retrospective
+  design_text: 후향 · 단일기관 추정 · AI 양성 판정 기흉 사례의 양성예측도 분석
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 흉부 X선 87,658건 중 AI 기흉 양성 308건(환자 283명, 기흉 331건)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 기흉 AI 양성예측도 41.1%(진양성 136:위양성 195), PA 촬영(OR 29.8)·높은 이상점수 등이 PPV 상승 요인
+  summary_detail: 상용 AI가 기흉이라고 표시한 흉부 X선 중 실제 기흉이 얼마나 되는지 본 연구입니다. 87,658건 중 AI가 기흉으로 판정한 308건을 보니 실제 기흉 비율(양성예측도)은 41.1%였습니다. 서서 찍은 PA 촬영(OR 29.8), 높은 AI 이상점수(OR 1.08), 큰 기흉, 같은 쪽 무기폐(OR 3.5)·소량 흉수(OR
+    5.3)가 있을 때 정확도가 높았습니다.
+  analyst_note: 후향 연구로 AI 양성 사례만 분석해 민감도·위음성은 평가 불가. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M017
+  title: Performance of AI to exclude normal chest radiographs to reduce radiologists’ workload
+  year: 2024
+  journal: eur-radiol
+  venue_raw: European Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/performance-of-ai-to-exclude-normal-chest-radiographs-to-reduce-radiologists-workload/
+  design:
+  - retrospective
+  design_text: 후향 · 2개 기관 · 연속 증례
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 흉부 X선 1670건
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 정상 판별 AUC 0.92, 보수적 운영점 민감도 53%·긴급소견 NPV 98%, 업무 15% 감소
+  summary_detail: 상용 AI가 정상 흉부 X선을 골라내 판독 업무를 줄일 수 있는지 1670건으로 평가했습니다. 정상 판별 AUC는 0.92였고, 기본 기준에서 정상의 92%, 보수적 기준에서 53%를 정상으로 골라냈습니다. 보수적 기준에서 긴급·위급 소견에 대한 NPV는 98%였으며 판독 업무를 15% 줄일 수 있었습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 2016년 2주간 자료의 후향 분석이며 이동식·소아 촬영 제외.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M018
+  title: Retrospectively assessing evaluation and management of artificial-intelligence detected nodules on uninterpreted chest radiographs in the era of radiologists shortage
+  year: 2024
+  journal: eur-j-radiol
+  venue_raw: European Journal of Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/retrospectively-assessing-evaluation-and-management-of-artificial-intelligence-detected-nodules-on-uninterpreted-chest-radiographs-in-the-era-of-radiologists-shortage/
+  design:
+  - retrospective
+  design_text: 후향 · 단일기관 추정 · 미판독 흉부 X선의 AI 결절에 대한 비영상의학과 의사 대응 평가
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 환자 683명
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 임상의가 AI 결절을 언급하지 않은 경우 35%, 그중 10%가 추가검사 필요; 기록이 전혀 없던 43.5% 중 11.3% 추가검사 필요
+  summary_detail: 영상의학과 의사 부족으로 공식 판독이 없는 흉부 X선에서 AI가 결절을 찾았을 때, 다른 과 의사들이 어떻게 대응했는지 본 연구입니다. 683명 중 임상의는 56.5%에만 의견을 남겼고, 진짜 결절을 16.5%에서 찾았지만 4.5%는 가짜 결절을 진짜로 판단했습니다. AI 결절을 언급하지 않은 35% 중 10%, 기록이 없던 43.5%
+    중 11.3%는 추가 검사가 필요했습니다. AI만으로는 공식 판독을 대체하기 부족하다는 결론입니다.
+  analyst_note: 후향·단일 환경 연구로 AI 자체 성능보다 업무 흐름 문제를 다룸. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M019
+  title: Deep Learning for Detection of Pneumothorax and Pleural Effusion on Chest Radiographs Validation Against Computed Tomography, Impact on Resident Reading Time, and Interreader Concordance
+  year: 2023
+  journal: j-thorac-imaging
+  venue_raw: Journal of Thoracic Imaging
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/deep-learning-for-detection-of-pneumothorax-and-pleural-effusion-on-chest-radiographs-validation-against-computed-tomography-impact-on-resident-reading-time-and-interreader-concordance/
+  design:
+  - retrospective
+  - reader_study
+  design_text: 후향 · CT를 기준으로 한 판독자 연구(2년차 전공의 3명, 3개월 휴약 후 AI 보조 재판독)
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 대조 96명, 흉수 165명, 기흉 101명
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 흉수 AI AUROC 0.82 vs 전공의 0.86으로 비열등; 판독시간 단축 가능
+  summary_detail: Lunit INSIGHT CXR이 흉부 X선에서 흉수와 기흉을 얼마나 잘 찾는지, 24시간 내 찍은 CT를 정답으로 삼아 평가한 연구입니다. 흉수에서 AI의 AUROC는 0.82로 전공의 0.86과 비교해 뒤지지 않았고(비열등), 기흉에서도 2년차 전공의 수준과 비슷했습니다. AI 보조 시 판독 시간과 판독 오류를 줄일 수 있다고
+    결론지었습니다.
+  analyst_note: 후향·소규모이고 비교 대상이 전공의 3명뿐이며, CT 시행 환자로 선택 편향 가능. 초록 일부 수치가 잘림.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M020
+  title: Deep Learning-Based Computer-Aided Detection System for Preoperative Chest Radiographs to Predict Postoperative Pneumonia
+  year: 2023
+  journal: acad-radiol
+  venue_raw: Academic Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/deep-learning-based-computer-aided-detection-system-for-preoperative-chest-radiographs-to-predict-postoperative-pneumonia/
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M021
+  title: Performance in prognostic capacity and efficiency of the Thoracic Care Suite GE AI tool applied to chest radiography of patients with COVID-19 pneumonia
+  year: 2023
+  journal: radiologia
+  venue_raw: Radiologia
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/performance-in-prognostic-capacity-and-efficiency-of-the-thoracic-care-suite-ge-ai-tool-applied-to-chest-radiography-of-patients-with-covid-19-pneumonia/
+  design:
+  - retrospective
+  design_text: 후향 · 단일기관 추정 · COVID-19 폐렴 외래환자 예후 예측
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 환자 114명
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 하루 0.5 폐야 이상 진행 시 환기 보조 필요 위험 4배 증가; AI 결과 분석에 26초 소요
+  summary_detail: GE Thoracic Care Suite(Lunit INSIGHT CXR 탑재)로 COVID-19 폐렴 환자의 연속 흉부 X선을 분석해 호흡 보조 필요성을 예측할 수 있는지 본 연구입니다. 114명 중 15명(13.2%)이 환기 보조가 필요했고, AI가 측정한 폐렴 범위가 하루 0.5 폐야 이상 늘어나면 위험이 4배 높았습니다.
+    AI 결과 확인에는 영상의 시간 26초면 충분했습니다.
+  analyst_note: 후향·소규모(114명) 연구이며 COVID-19 특정 집단에 한정됨, 버전 미기재.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M022
+  title: 'Artificial Intelligence for Assessment of Endotracheal Tube Position on Chest Radiographs: Validation in Patients From Two Institutions'
+  year: 2023
+  journal: ajr
+  venue_raw: American Journal of Roentgenology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/artificial-intelligence-for-assessment-of-endotracheal-tube-position-on-chest-radiographs-validation-in-patients-from-two-institutions/
+  design:
+  - retrospective
+  design_text: 후향 · 2개 기관 · 3개 표본 외부 검증
+  validation:
+  - external
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 표본 A 539건(505명), B 637건(302명), C 546건(83명)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 기관 삽관 위치 부적절 민감도 72.5~83.7%·특이도 92.0~100%; 위험 위치 민감도 100%·특이도 96.7~100%
+  summary_detail: 흉부 X선에서 AI가 기관내관의 유무와 위치를 제대로 판단하는지 두 기관 데이터로 확인한 연구입니다. 기관내관 존재 여부는 민감도 99.2~100%, 특이도 94.5~98.7%로 잘 찾았습니다. 위치가 부적절한 경우 민감도 72.5~83.7%, 특이도 92.0~100%였고, 기관분기부 2cm 이내의 위험한 위치는 민감도 100%,
+    특이도 96.7~100%로 검출했습니다.
+  analyst_note: 후향 연구이며 일반적 부적절 위치 민감도는 72.5%까지 낮음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M023
+  title: 'Diagnostic accuracy of three computer-aided detection systems for detecting pulmonary tuberculosis on chest radiography when used for screening: Analysis of an international, multicenter migrants
+    screening study.'
+  year: 2023
+  journal: plos-gph
+  venue_raw: PLOS Global Public Health
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/diagnostic-accuracy-of-three-computer-aided-detection-systems-for-detecting-pulmonary-tuberculosis-on-chest-radiography-when-used-for-screening-analysis-of-an-international-multicenter-migrants-scre/
+  design:
+  - retrospective
+  design_text: 후향 · 국제 다기관(IOM 미국행 이민자 검진 DB) · CAD 3종 독립 비교
+  validation:
+  - independent
+  - external
+  independence: independent
+  setting:
+    centers: multi
+  population_text: 2,812명(미생물 검사 기준 1,769명)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 미생물 기준 AUC Lunit 0.85 > qXR 0.75 > CAD4TB 0.71; 방사선 기준 AUC CAD4TB·Lunit 0.87, qXR 0.81
+  summary_detail: 이민자 결핵 검진 흉부 X선에서 AI 3종(CAD4TB v6, Lunit INSIGHT v4.9.0, qXR v2)의 결핵 검출 정확도를 비교한 연구입니다. 균 검사 기준으로 Lunit의 AUC가 0.85로 가장 높았고(qXR 0.75, CAD4TB 0.71), 특이도 70%에서 민감도 81.4%, 민감도 90%에서 특이도 54.5%였습니다.
+    영상 판독 기준으로는 CAD4TB와 Lunit이 0.87로 같았고 qXR은 0.81이었습니다. 세 AI 모두 전문 영상의(민감도 98.3%, 특이도 13.7%)와 비슷한 정확도를 보였습니다.
+  analyst_note: 후향 데이터이며 저위험·정상 X선은 균 검사를 하지 않아 기준 편향 가능. 이민자 집단에 한정된 결과.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M024
+  title: Effect of Human-AI Interaction on Detection of Malignant Lung Nodules on Chest Radiographs
+  year: 2023
+  journal: radiology
+  venue_raw: Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/effect-of-human-ai-interaction-on-detection-of-malignant-lung-nodules-on-chest-radiographs/
+  design:
+  - retrospective
+  - reader_study
+  design_text: 후향 · 판독자 연구(판독자 30명, 고·저정확도 AI 2종 비교)
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 흉부 X선 120건(폐암 60, 대조 60)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 고정확도 AI 사용 시 AUC 0.77→0.82, AUFROC 0.71→0.79 (저정확도 AI는 0.75→0.75, 0.70→0.72)
+  summary_detail: AI 성능과 판독자 특성이 AI 보조 판독 시 폐암 결절 발견에 어떤 영향을 주는지 본 연구입니다. 흉부영상의 20명과 전공의 10명이 120건을 판독했는데, 정확도 높은 AI를 쓴 그룹은 AUC가 0.77에서 0.82로 올랐지만 정확도 낮은 AI 그룹은 0.75로 변화가 없었습니다. 고정확도 AI 그룹은 AI 제안에 따라 판단을
+    바꾸는 비율도 67%로 저정확도 그룹(59%)보다 높았고, 판독자 개인 특성은 결과와 관련이 없었습니다.
+  analyst_note: 후향·소규모 판독자 연구로 실제 임상 환경과 다름. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M025
+  title: Clinical Implication and Prognostic Value of Artificial-Intelligence-Based Results of Chest Radiographs for Assessing Clinical Outcomes of COVID-19 Patients
+  year: 2023
+  journal: diagnostics
+  venue_raw: Diagnostics
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/clinical-implication-and-prognostic-value-of-artificial-intelligence-based-results-of-chest-radiographs-for-assessing-clinical-outcomes-of-covid-19-patients/
+  design:
+  - retrospective
+  design_text: 후향 · 단일기관 추정 · COVID-19 입원환자 예후 분석
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 환자 228명
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 초기 경화 점수와 마지막 SpO2 연관(추정치 -0.018, p=0.024); 경화 점수 조기 변화가 악화와 연관(OR 1.017)
+  summary_detail: COVID-19 입원 환자의 흉부 X선을 상용 AI로 분석한 경화·흉수 점수가 치료 결과를 예측하는지 본 연구입니다. 228명 분석 결과 경화 점수는 염증 수치(ESR, CRP) 변화와 관련됐고, 초기 점수는 마지막 산소포화도와 연관됐습니다(p=0.024). 입원 중 경화 점수는 총 산소 공급 기간과도 관련됐고, 초기 점수 변화
+    정도는 상태 악화와 연관됐습니다(OR 1.017).
+  analyst_note: 후향·단일 집단·소규모 연구로 COVID-19 환자에 한정. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M026
+  title: 'Artificial intelligence-based computer aided detection (AI-CAD) in the fight against tuberculosis: Effects of moving health technologies in global health'
+  year: 2023
+  journal: soc-sci-med
+  venue_raw: Social Science & Medicine
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/artificial-intelligence-based-computer-aided-detection-ai-cad-in-the-fight-against-tuberculosis-effects-of-moving-health-technologies-in-global-health/
+  design_text: 리뷰·총설(사회과학적 분석, 행위자-연결망 이론)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: AI-CAD가 결핵 퇴치를 순수 기술 문제로 축소해 사회적 결정요인을 소홀히 할 위험을 지적
+  summary_detail: 결핵 검진용 AI 판독 소프트웨어(AI-CAD)가 국제보건에서 어떤 사회·정치적 의미를 갖는지 분석한 사회과학 논문입니다. WHO가 2021년 사용을 권고한 이후 기술 개발·규제·시장 경쟁 등 여러 측면을 살펴보았습니다. 저자들은 AI-CAD가 결핵 대응을 기술 문제로만 좁히고 사회적 요인을 놓치게 할 위험이 있다고 경고합니다.
+  analyst_note: 사회과학적 총설로 성능 데이터가 없는 1차 근거가 아님. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M027
+  title: The rise of artificial intelligence reading of chest X-rays for enhanced TB diagnosis and elimination
+  year: 2023
+  journal: ijtld
+  venue_raw: The International Journal of Tuberculosis and Lung Disease
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/the-rise-of-artificial-intelligence-reading-of-chest-x-rays-for-enhanced-tb-diagnosis-and-elimination/
+  design_text: 설계 확인 필요 (제목만으로 분류 불가)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M028
+  title: The impact of artificial intelligence on the reading times of radiologists for chest radiographs
+  year: 2023
+  journal: npj-dm
+  venue_raw: npj Digital Medicine
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/the-impact-of-artificial-intelligence-on-the-reading-times-of-radiologists-for-chest-radiographs/
+  design:
+  - prospective
+  design_text: 전향 · 관찰연구 · 단일기관 추정(영상의 11명, AI 사용/미사용 기간 비교)
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 흉부 X선 18,680건
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: AI 사용 시 전체 판독시간 13.3초 vs 14.8초(p<0.001); 이상 소견 있을 땐 18.6초 vs 18.4초로 차이 없음
+  summary_detail: 흉부 X선 판독 시 AI 결과를 볼 수 있을 때 영상의학과 의사의 판독 시간이 달라지는지 본 전향 연구입니다. 영상의 11명이 판독한 18,680건에서 AI를 쓰면 평균 판독시간이 14.8초에서 13.3초로 줄었습니다. AI가 이상 없다고 한 경우 13.1초에서 10.8초로 단축됐지만, 이상을 찾은 경우에는 18.6초 대 18.4초로
+    차이가 없었고, 이상 점수가 높을수록 판독 시간이 더 늘었습니다.
+  analyst_note: 판독자 11명의 단일 환경 연구로 일반화에 한계. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M029
+  title: 'Methods of Visualizing the Results of an Artificial-Intelligence- Based Computer-Aided Detection System for Chest Radiographs: Effect on the Diagnostic Performance of Radiologists'
+  year: 2023
+  journal: diagnostics
+  venue_raw: Diagnostics
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/methods-of-visualizing-the-results-of-an-artificial-intelligence-based-computer-aided-detection-system-for-chest-radiographs-effect-on-the-diagnostic-performance-of-radiologists/
+  design:
+  - retrospective
+  - reader_study
+  design_text: 후향 · 판독자 연구(수련 영상의 5명, 시각화 방식 3종 비교)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 윤곽선+히트맵 결합 방식이 윤곽선 방식보다 민감도(p=0.007)·정확도(p=0.037) 높음
+  summary_detail: 같은 AI라도 결과를 화면에 보여주는 방식(윤곽선, 히트맵, 둘의 결합)에 따라 의사의 판독 정확도가 달라지는지 본 연구입니다. 급성 호흡기 증상 환자의 흉부 X선을 수련 영상의 5명이 판독한 결과, 결합 방식이 윤곽선 방식보다 민감도(p=0.007)와 정확도(p=0.037)가 높았습니다. 병변 검출률도 히트맵(p=0.043)과
+    결합 방식(p=0.004)이 윤곽선 방식보다 높았습니다.
+  analyst_note: 소규모 판독자(수련의 5명) 후향 연구이며 증례 수가 초록에 없음. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M030
+  title: Incidentally found resectable lung cancer with the usage of artificial intelligence on chest radiographs
+  year: 2023
+  journal: plos-one
+  venue_raw: PLOS ONE
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/incidentally-found-resectable-lung-cancer-with-the-usage-of-artificial-intelligence-on-chest-radiographs/
+  design_text: 설계 확인 필요 (제목만으로 분류 불가)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M031
+  title: Hospital-wide survey of clinical experience with artificial intelligence applied to daily chest radiographs
+  year: 2023
+  journal: plos-one
+  venue_raw: PLOS ONE
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/hospital-wide-survey-of-clinical-experience-with-artificial-intelligence-applied-to-daily-chest-radiographs/
+  design:
+  - prospective
+  design_text: 전향 · 단일기관 · 의사 대상 설문조사
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 응답 의사 123명
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: AI 사용률 영상의 82.5% vs 임상의 45.9%(p=0.008); AI 참고 후 판독 변경 임상의 21%·영상의 16%
+  summary_detail: 한 병원 의사들이 흉부 X선 AI(버전 2·3)를 실제 쓰면서 어떻게 느꼈는지 조사한 설문 연구입니다. 123명이 응답했으며 AI 사용 비율은 영상의학과 의사 82.5%, 임상의 45.9%였습니다. 응급실에서 가장 유용하고 기흉이 가장 가치 있는 소견으로 꼽혔으며, 임상의 21%·영상의 16%가 AI를 보고 판독을 바꿨고 신뢰도는
+    64.9%·66.5%였습니다. 사용 후 AI에 더 긍정적이 되었습니다.
+  analyst_note: 단일기관 주관적 설문으로 진단 성능 근거가 아님. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M032
+  title: 'Evaluation of chest X-ray with automated interpretation algorithms for mass tuberculosis screening in prisons: A cross-sectional study'
+  year: 2023
+  journal: lancet-rh-am
+  venue_raw: The Lancet Regional Health - Americas
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/evaluation-of-chest-x-ray-with-automated-interpretation-algorithms-for-mass-tuberculosis-screening-in-prisons-a-cross-sectional-study/
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M033
+  title: Economic analysis of different throughput scenarios and implementation strategies of computer-aided detection software as a screening and triage test for pulmonary TB
+  year: 2022
+  journal: plos-one
+  venue_raw: PLOS ONE
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/economic-analysis-of-different-throughput-scenarios-and-implementation-strategies-of-computer-aided-detection-software-as-a-screening-and-triage-test-for-pulmonary-tb/
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M034
+  title: Successful Implementation of an Artificial Intelligence-Based Computer-Aided Detection System for Chest Radiography in Daily Clinical Practice
+  year: 2022
+  journal: kjr
+  venue_raw: Korean Journal of Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/successful-implementation-of-an-artificial-intelligence-based-computer-aided-detection-system-for-chest-radiography-in-daily-clinical-practice/
+  design:
+  - retrospective
+  - reader_study
+  design_text: 후향 시뮬레이션 · 한국 3개 건진센터 · 판독자 연구 포함
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 성인 5887명(판독 하위표본 480명)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 정상 영상 42.9% 제거, 이상 영상 오제거 3.5%(명확 이상 1.8%)
+  summary_detail: 건강검진 흉부 X선 5887건에서 Lunit INSIGHT CXR3(v3.5.8.8)로 정상 사진을 판독 목록에서 빼는 상황을 시뮬레이션했습니다. 정상 사진의 42.9%를 제거할 수 있었고, 이상 사진은 3.5%(명확한 이상은 1.8%)가 잘못 제거됐습니다. 480명 하위표본에서는 정상의 41.6%를 이상 소견 누락 없이 제거했고
+    일부 판독의의 특이도가 올라갔습니다.
+  analyst_note: 후향 시뮬레이션이며 건강검진 저유병 집단에 한정. 실제 운영에서의 안전성은 미검증.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M035
+  title: Diagnostic accuracy of a commercially available, deep learning-based chest X-ray interpretation software for detecting culture-confirmed pulmonary tuberculosis
+  year: 2022
+  journal: ijid
+  venue_raw: International Journal of Infectious Diseases
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/diagnostic-accuracy-of-a-commercially-available-deep-learning-based-chest-x-ray-interpretation-software-for-detecting-culture-confirmed-pulmonary-tuberculosis/
+  design:
+  - prospective
+  design_text: 전향 연구 데이터 분석 · 파키스탄 카라치 · 배양 기준
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 참여자 2190명(배양 확진 결핵 269명)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: '임계값 30에서 민감도 87.7%·특이도 64.3%(15: 88.1%/57.9%, 45: 86.6%/69.9%)'
+  summary_detail: 증상이 있는 성인과 결핵 환자 가족 2190명에서 LUNIT INSIGHT(v3.1.0.0)의 결핵 검출 정확도를 배양검사 기준으로 평가했습니다. 12%가 결핵이었고, 점수 30 기준으로 민감도 87.7%, 특이도 64.3%였습니다. 15와 45 기준도 민감도는 비슷했지만 특이도는 57.9%, 69.9%였습니다. 도말음성 결핵에서
+    민감도가 낮았고 고령·결핵 과거력·저체중에서 특이도가 낮았습니다.
+  analyst_note: 단일 지역·도말양성 비중이 높은 집단이라 일반화에 제한. 제조사 권장 임계값의 민감도가 제한적.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M036
+  title: Association of Artificial Intelligence–Aided Chest Radiograph Interpretation With Reader Performance and Efficiency
+  year: 2022
+  journal: jama-netw-open
+  venue_raw: JAMA Network Open
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/association-of-artificial-intelligence-aided-chest-radiograph-interpretation-with-reader-performance-and-efficiency/
+  design:
+  - rct
+  - reader_study
+  design_text: 다기관 판독자 연구 · 무작위 교차 설계 · 미국 보스턴 2개 병원
+  independence: unknown
+  setting:
+    centers: multi
+  population_text: 흉부 X선 497건, 판독의 6명
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: AI 보조 시 모든 소견에서 민감도 향상(세부 수치는 초록에서 잘림)
+  summary_detail: 미국 두 대학병원의 흉부 X선 497건을 영상의학과 의사 6명이 AI 있이·없이 4주 간격으로 판독했습니다. 대상 소견은 폐렴·결절·기흉·흉수였고 497건 중 351건에 소견이 있었습니다. AI는 판독의보다 모든 소견에서 높은 민감도와 관련이 있었고, 판독 시간도 함께 기록해 효율을 평가했습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 판독자 6명의 소규모 실험 환경 연구로 실제 진료 효과는 아님.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M037
+  title: Diagnostic performance of artificial intelligence approved for adults for the interpretation of pediatric chest radiographs
+  year: 2022
+  journal: sci-rep
+  venue_raw: Scientific Reports
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/diagnostic-performance-of-artificial-intelligence-approved-for-adults-for-the-interpretation-of-pediatric-chest-radiographs/
+  design:
+  - retrospective
+  design_text: 후향 · 단일기관 · 소아 적용 검증
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 소아 흉부 X선 2273건
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 민감도 67.2%·특이도 91.1%·정확도 87.5%; 심비대·2세 이하 제외 시 86.4%/97.9%/96.9%
+  summary_detail: 성인용 AI를 18세 이하 소아 흉부 X선 2273건에 적용했습니다. 민감도 67.2%, 특이도 91.1%, PPV 57.7%, NPV 93.9%, 정확도 87.5%였습니다. 나이가 어릴수록 오류가 많았고, 심비대와 2세 이하를 제외하면 민감도 86.4%, 특이도 97.9%, PPV 79.7%, NPV 98.7%, 정확도 96.9%로
+    높아졌습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 후향·단일기관이며 영유아 성능은 낮음.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M038
+  title: Artificial intelligence system for identification of false-negative interpretations in chest radiographs
+  year: 2022
+  journal: eur-radiol
+  venue_raw: European Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/artificial-intelligence-system-for-identification-of-false-negative-interpretations-in-chest-radiographs/
+  design:
+  - retrospective
+  design_text: 후향 · 단일기관 · 연속 증례
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 정상 판독 흉부 X선 4208건(3778명)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: AI 단독 검출률 2.4%·오의뢰율 14.0%, 조언자 시나리오 검출률 1.2%·오의뢰율 0.97%
+  summary_detail: 의사가 정상으로 판독한 흉부 X선 4208건에 AI를 적용해 놓친 이상을 찾을 수 있는지 봤습니다. AI는 전체의 2.4%에서 놓친 이상을 찾았지만 14.0%는 잘못 의뢰했습니다. AI 결과를 보고 의사가 다시 판독하자 1.2%를 새로 찾으면서 잘못된 의뢰는 0.97%로 줄었습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 후향·단일기관 1개월 자료.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M039
+  title: 'Deep Learning for Detecting Pneumothorax on Chest Radiographs after Needle Biopsy: Clinical Implementation'
+  year: 2022
+  journal: radiology
+  venue_raw: Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/deep-learning-for-detecting-pneumothorax-on-chest-radiographs-after-needle-biopsy-clinical-implementation/
+  design:
+  - retrospective
+  design_text: 후향 코호트 · 단일기관 · 도입 전후 비교
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 흉부 X선 1352건(각 군 676건)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: CAD 적용군 민감도 85.4% vs 67.1%, NPV 96.8% vs 91.3%, 정확도 96.8% vs 92.3%
+  summary_detail: 폐 조직검사 후 기흉 확인용 흉부 X선 판독에 CAD를 도입하기 전후를 비교했습니다. 도입 후 민감도는 67.1%에서 85.4%로, NPV는 91.3%에서 96.8%로, 정확도는 92.3%에서 96.8%로 높아졌습니다. 배액관 삽입이 필요한 환자 비율은 도입 전 5.0%, 도입 후 2.4%였습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 단일기관 전후 비교라 시기 차이에 따른 교란 가능.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M040
+  title: 'Diagnostic effect of artificial intelligence solution for referable thoracic abnormalities on chest radiography: a multicenter respiratory outpatient diagnostic cohort study'
+  year: 2022
+  journal: eur-radiol
+  venue_raw: European Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/diagnostic-effect-of-artificial-intelligence-solution-for-referable-thoracic-abnormalities-on-chest-radiography-a-multicenter-respiratory-outpatient-diagnostic-cohort-study/
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M041
+  title: 'Effect of deep learning-based assistive technology use on chest radiograph interpretation by emergency department physicians: a prospective interventional simulation-based study'
+  year: 2022
+  journal: bmc-mi
+  venue_raw: BMC Medical Informatics and Decision Making
+  pub_type: peer_reviewed
+  doi: 10.1186/s12911-021-01679-4
+  url: https://doi.org/10.1186/s12911-021-01679-4
+  design:
+  - prospective
+  design_text: 전향 중재 시뮬레이션 연구 (응급의 7명)
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 388건 (이상 259건)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: AI 사용 시 판독 성능 AUROC 0.801 차이 보고(P<0.001), 판독자 일치도 κ 0.902. 초록에 제품명 없음
+  summary_detail: 응급의학과 의사 7명이 388건(이상 259건)을 AI 사용 전후로 판독했습니다. AI 사용 시 판독 성능(AUROC 0.801 차이 보고, P<0.001)과 민감도·정확도가 높아졌고, 판독자 간 일치도는 κ 0.902였습니다.
+  analyst_note: 판독자 7명의 시뮬레이션이라 일반화가 어렵습니다. 초록에 제품명이 없어 루닛 제품인지 원문 확인이 필요합니다.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M042
+  title: 'Value of a deep learning-based algorithm for detecting Lung-RADS category 4 nodules on chest radiographs in a health checkup population: estimation of the sample size for a randomized controlled
+    tria'
+  year: 2022
+  journal: eur-radiol
+  venue_raw: European Radiology
+  pub_type: peer_reviewed
+  doi: 10.1007/s00330-021-08162-8
+  url: https://doi.org/10.1007/s00330-021-08162-8
+  design:
+  - rct
+  - retrospective
+  - reader_study
+  design_text: 후향 판독자 연구 + RCT 표본수 산출 (판독의 4명)
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 흉부 X-ray 169장 (Lung-RADS 4 결절 118명)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 판독의 민감도 38.8% → 45.1% (P<0.001), 특이도 94.1% → 92.2% (P=0.22). 초록에 제품명 없음
+  summary_detail: CT에서 Lung-RADS 4 결절이 확인된 118명과 정상 51명의 X-ray 169장을 판독의 4명이 AI 전후로 판독했습니다. 민감도 38.8%→45.1%(P<0.001), 특이도 94.1%→92.2%(P=0.22)였고, 이를 RCT로 증명하려면 군당 4만 명 이상이 필요하다고 계산했습니다.
+  analyst_note: 후향·소규모 판독자 연구입니다. 초록에 제품명이 없어 루닛 제품인지 원문 확인이 필요합니다.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M043
+  title: Independent evaluation of 12 artifcial intelligence solutions for the detection of tuberculosis
+  year: 2021
+  journal: sci-rep
+  venue_raw: Scientific Reports
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/independent-evaluation-of-12-artifcial-intelligence-solutions-for-the-detection-of-tuberculosis/
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M044
+  title: 'Deep learning computer-aided detection system for pneumonia in febrile neutropenia patients: a diagnostic cohort study'
+  year: 2021
+  journal: bmc-pulm
+  venue_raw: BMC Pulmonary Medicine
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/deep-learning-computer-aided-detection-system-for-pneumonia-in-febrile-neutropenia-patients-a-diagnostic-cohort-study/
+  design:
+  - retrospective
+  - reader_study
+  design_text: 후향 진단 코호트 · 단일 3차병원 · 판독자 연구
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 흉부 X선 525건(413명)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: CAD 단독 AUC 0.895·민감도 88.3%·특이도 68.3%, 판독의 민감도 75.4%→79.4%
+  summary_detail: 열성 호중구감소증 환자 흉부 X선 525건에서 폐렴 검출 AI를 평가했습니다. 24.4%가 폐렴이었습니다. AI 단독 성능은 AUC 0.895, 민감도 88.3%, 특이도 68.3%였고, 영상의학과 의사 5명의 민감도는 AI 도움으로 75.4%에서 79.4%로 올랐으며 특이도는 75.4%에서 76.8%로 비슷했습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 후향·단일기관·특정 환자군.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M045
+  title: Deep Learning for Detection of Pulmonary Metastasis on Chest Radiographs
+  year: 2021
+  journal: radiology
+  venue_raw: Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/deep-learning-for-detection-of-pulmonary-metastasis-on-chest-radiographs/
+  design:
+  - retrospective
+  design_text: 후향 진단 코호트 · 단일기관 · 도입 전후 비교(성향점수 매칭)
+  independence: unknown
+  setting:
+    centers: single
+  population_text: CAD군 2916건(1521명), 기존군 5681건(3456명)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 신규 전이 검출률 0.86% vs 0.32%, 오의뢰율 0.34% vs 0.25%(비열등)
+  summary_detail: 암 환자 흉부 X선 판독에 결절 CAD를 도입한 전후를 비교했습니다. 새로 보이는 폐 전이의 검출률은 도입 후 0.86%로 도입 전 0.32%보다 높았습니다. 잘못된 의뢰 비율은 0.34%로 도입 전 0.25%와 비교해 열등하지 않았습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 단일기관 전후 비교의 후향 연구.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M046
+  title: 'COVID-19 pneumonia on chest X-rays: Performance of a deep learning-based computer-aided detection system'
+  year: 2021
+  journal: plos-one
+  venue_raw: PLOS ONE
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/covid-19-pneumonia-on-chest-x-rays-performance-of-a-deep-learning-based-computer-aided-detection-system/
+  design:
+  - retrospective
+  - reader_study
+  design_text: 후향 · 다기관(5개 기관) · 판독자 연구
+  independence: unknown
+  setting:
+    centers: multi
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: CAD AUC 0.714(RT-PCR)·0.790(CT), 흉부영상의학과 의사 0.701·0.784, 비영상의학과 의사 0.584→0.664
+  summary_detail: 코로나19 환자와 비환자의 흉부 X선에서 상용 CAD의 폐렴 판독 성능을 평가했습니다. CAD의 AUC는 PCR 기준 0.714, CT 기준 0.790으로 흉부영상의학과 의사(0.701, 0.784)와 비슷했고 비영상의학과 의사(0.584, 0.650)보다 높았습니다. CAD 도움을 받은 비영상의학과 의사는 0.664, 0.738로
+    향상됐고 판독자 간 일치도도 0.209에서 0.322로 좋아졌습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 환자군과 대조군 출처 기관이 달라 선택 편향 가능.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M047
+  title: 'AI-based improvement in lung cancer detection on chest radiographs: results of a multi-reader study in NLST dataset'
+  year: 2021
+  journal: eur-radiol
+  venue_raw: European Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/ai-based-improvement-in-lung-cancer-detection-on-chest-radiographs-results-of-a-multi-reader-study-in-nlst-dataset/
+  design:
+  - reader_study
+  design_text: 판독자 연구 · 미국 NLST 데이터
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 영상 519건(폐암 98명, 비폐암 196명), 판독자 8명
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 전공의 민감도 0.61→0.72, 전문의 위양성 0.24→0.17/영상
+  summary_detail: 미국 폐암검진 시험 영상으로 판독자 8명이 AI 도움 유무에 따라 폐암 검출이 달라지는지 봤습니다. AI 도움으로 전공의 민감도는 0.61에서 0.72로 올랐고, 전문의는 민감도 0.76으로 같았지만 영상당 위양성이 0.24에서 0.17로 줄었습니다. 전공의는 폐암 환자에서 CT 권고를 더 많이 했고(54.7%→70.2%), 전문의는
+    불필요한 CT 권고가 줄었습니다(16.4%→11.7%).
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 선별된 증례의 실험적 판독 환경.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M048
+  title: 'Evaluation of a deep learning-based computer-aided detection algorithm on chest radiographs: Case-control study'
+  year: 2021
+  venue_raw: Medicine
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/evaluation-of-a-deep-learning-based-computer-aided-detection-algorithm-on-chest-radiographs-case-control-study/
+  design:
+  - reader_study
+  design_text: 환자-대조군 · 판독자 연구
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 대상자 244명
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: AI AUC 결절 0.9883·경화 1.000·기흉 0.9997, 의사 AUC 0.8679→0.9112
+  summary_detail: 흉부 X선의 결절·경화·기흉 3가지 소견을 찾는 AI를 244명 영상으로 평가했습니다. AI의 AUC는 결절 0.9883, 경화 1.000, 기흉 0.9997이었습니다. 의사들의 영상 분류 AUC는 AI 도움 없이 0.8679, 도움 받아 0.9112였고 병변 위치 찾기 점수도 0.8426에서 0.9112로 향상됐습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 이상 비율 60%의 환자-대조군 설계로 실제 유병률과 다름.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M049
+  title: 'Performance of a deep-learning algorithm for referable thoracic abnormalities on chest radiographs: A multicenter study of a health screening cohort'
+  year: 2021
+  journal: plos-one
+  venue_raw: PLOS ONE
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/performance-of-a-deep-learning-algorithm-for-referable-thoracic-abnormalities-on-chest-radiographs-a-multicenter-study-of-a-health-screening-cohort/
+  design:
+  - retrospective
+  design_text: 후향 · 한국 3개 기관 건강검진 코호트 · CT 기준
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 5887명
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: CT 기준 의뢰 필요 이상 10.5%; 기준 정의에 따라 성능 차이(세부 수치는 초록에서 잘림)
+  summary_detail: 건강검진에서 흉부 X선과 CT를 모두 찍은 5887명에서 Lunit Insight CXR의 의뢰 필요 이상 검출 성능을 평가했습니다. CT 기준 10.5%에 의뢰가 필요한 이상이 있었고 AI 대상 병변은 4.0%였습니다. AI는 단독으로 보통~양호한 성능을 보였으며, 정답 기준을 어떻게 정하느냐에 따라 성능이 달랐습니다.
+  analyst_note: 후향 연구이며 건강검진 저유병 집단에 한정. 초록에 주요 성능 수치가 잘려 원문 확인 필요.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M050
+  title: Extravalidation and reproducibility results of a commercial deep learning-based automatic detection algorithm for pulmonary nodules on chest radiographs at tertiary hospital
+  year: 2021
+  journal: jmiro
+  venue_raw: Journal of Medical Imaging and Radiation Oncology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/extravalidation-and-reproducibility-results-of-a-commercial-deep-learning-based-automatic-detection-algorithm-for-pulmonary-nodules-on-chest-radiographs-at-tertiary-hospital/
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M051
+  title: Development and validation of a deep learning algorithm detecting 10 common abnormalities on chest radiographs
+  year: 2020
+  journal: erj
+  venue_raw: European Respiratory Journal
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/development-and-validation-of-a-deep-learning-algorithm-detecting-10-common-abnormalities-on-chest-radiographs/
+  design:
+  - reader_study
+  design_text: 개발 및 외부 검증 · 판독자 연구
+  validation:
+  - external
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 학습 146717건(108053명), 외부 검증 200건·673건(PadChest)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: AUC 0.895~1.00(CT 확인)·0.913~0.997(PadChest), 위급 소견 정분류 95.0% vs 판독의 84.4%
+  summary_detail: 흉부 X선 10가지 흔한 이상을 찾는 AI(DLAD-10)를 개발하고 검증했습니다. AUC는 CT 확인 데이터에서 0.895~1.00, 공개 데이터 PadChest에서 0.913~0.997이었습니다. 위급 소견을 AI는 95.0% 맞혀 판독의(84.4%)보다 우수했고, 응급실 시뮬레이션에서 AI 도움 시 위급 소견 검출이 29.2%에서
+    70.8%로, 긴급 소견은 78.2%에서 82.7%로 늘었습니다. 위급 소견 보고 시간도 3371초에서 640.5초로 줄었습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 시뮬레이션 판독 환경이며 실제 임상 도입 효과는 아님.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M052
+  title: 'Deep-learning algorithms for the interpretation of chest radiographs to aid in the triage of COVID-19 patients: A multicenter retrospective study'
+  year: 2020
+  journal: plos-one
+  venue_raw: PLOS ONE
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/deep-learning-algorithms-for-the-interpretation-of-chest-radiographs-to-aid-in-the-triage-of-covid-19-patients-a-multicenter-retrospective-study/
+  design:
+  - retrospective
+  design_text: 후향 · 다기관(한국 응급실 5곳·생활치료센터 1곳)
+  independence: unknown
+  setting:
+    centers: multi
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 코로나19 폐렴 검출 민감도 95.6%·특이도 88.7%·AUC 0.921
+  summary_detail: PCR로 확진된 코로나19 성인 환자의 흉부 X선에서 공개된 딥러닝 알고리즘의 폐렴 검출 능력을 평가했습니다. 민감도 95.6%, 특이도 88.7%, AUC 0.921로 공식 판독 보고서와 비슷한 수준이었습니다. 환자 선별과 격리 결정에 도움이 될 수 있다는 결론입니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 확진자만 대상이라 감별 성능 해석에 제한.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M053
+  title: Implementation of a Deep Learning-Based Computer-Aided Detection System for the Interpretation of Chest Radiographs in Patients Suspected for COVID-19
+  year: 2020
+  journal: kjr
+  venue_raw: Korean Journal of Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/implementation-of-a-deep-learning-based-computer-aided-detection-system-for-the-interpretation-of-chest-radiographs-in-patients-suspected-for-covid-19/
+  design:
+  - retrospective
+  design_text: 후향 · 단일기관 · 실제 진료 도입 경험
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 환자 332명(CT 시행 119명)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: CAD 보조 판독 PCR 기준 민감도 68.8%·특이도 66.7%, CT 기준 81.5%·72.3%
+  summary_detail: 코로나19 의심 환자 흉부 X선 판독에 CAD를 실제 도입한 경험을 보고했습니다. 332명 중 16명(4.8%)이 확진됐고, CAD 도움을 받은 의사는 PCR 양성 환자를 민감도 68.8%, 특이도 66.7%로 찾았습니다. CT에서 폐렴이 있는 경우는 민감도 81.5%, 특이도 72.3%였고, X선 보고 시간(중앙 51분)이 PCR
+    결과(507분)보다 훨씬 빨랐습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 단일기관·확진자 16명으로 소규모이며 CAD 단독 성능은 미제시.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M054
+  title: 'Undetected Lung Cancer at Posteroanterior Chest Radiography: Potential Role of a Deep Learning–based Detection Algorithm'
+  year: 2020
+  journal: radiol-ct
+  venue_raw: 'Radiology: Cardiothoracic Imaging'
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/undetected-lung-cancer-at-posteroanterior-chest-radiography-potential-role-of-a-deep-learning-based-detection-algorithm/
+  design:
+  - retrospective
+  - reader_study
+  design_text: 후향 · 판독자 연구(흉부영상의학과 의사 4명)
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 흉부 X선 218건(놓친 폐암 168명·187병변, 정상 50건)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 알고리즘 AUROC 0.899 vs 판독의 0.634~0.663, 보조 시 판독의 0.685~0.724
+  summary_detail: 실제 진료에서 놓쳤던 폐암이 있는 흉부 X선 168건과 정상 50건으로 딥러닝 결절 검출 알고리즘을 평가했습니다. 알고리즘의 AUROC는 0.899, 위치 정확도 0.744로 판독의(0.634~0.663, 0.619~0.651)보다 높았습니다. 알고리즘 도움을 받자 판독의 AUROC가 0.685~0.724로 올랐고, 위양성률은
+    알고리즘 21.1%, 판독의 19.0%로 비슷했습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 놓친 폐암 위주로 선별된 데이터라 실제 유병률과 다름.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M055
+  title: Performance of a Deep-learning Algorithm Compared to Radiologic Interpretation for Lung Cancer Detection on Chest Radiographs in a Health Screening Population
+  year: 2020
+  journal: radiology
+  venue_raw: Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/performance-of-a-deep-learning-algorithm-compared-to-radiologic-interpretation-for-lung-cancer-detection-on-chest-radiographs-in-a-health-screening-population/
+  design:
+  - retrospective
+  design_text: 후향 · 외부 검증 · 한국 건강검진 집단
+  validation:
+  - external
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 흉부 X선 10285건(10202명, 폐암 10건)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: AUC 0.99, 민감도 90% vs 판독의 60%, 위양성률 3.1% vs 0.3%
+  summary_detail: 건강검진 흉부 X선 10285건으로 상용 딥러닝 알고리즘의 폐암 검출을 검증했습니다. AUC는 0.99였고 보이는 폐암 10건 중 9건(90%)을 찾아 판독의(60%)와 통계적으로 비슷했습니다. 다만 위양성률은 3.1%로 판독의 0.3%보다 높았습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 폐암 10건으로 매우 적어 민감도 추정이 불안정.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M056
+  title: 'Deep-learning Based Automated Detection Algorithm for Active Pulmonary Tuberculosis on Chest Radiographs: Diagnostic Performance in Systematic Screening of Asymptomatic Individuals'
+  year: 2020
+  journal: eur-radiol
+  venue_raw: European Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/deep-learning-based-automated-detection-algorithm-for-active-pulmonary-tuberculosis-on-chest-radiographs-diagnostic-performance-in-systematic-screening-of-asymptomatic-individuals/
+  design:
+  - retrospective
+  - systematic_review
+  design_text: 후향 · 외부 검증 · 무증상자 결핵 체계적 선별
+  validation:
+  - external
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: 무증상자 흉부 X선 19686건
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 활동성 결핵 5건 모두 검출, 특이도 0.959/0.997, NPV 1.000; 관련 이상 AUC 0.967
+  summary_detail: 무증상 젊은 성인 19686명의 결핵 선별 흉부 X선에 딥러닝 알고리즘을 적용했습니다. 활동성 결핵 5건(4명)을 모두 이상으로 분류했고 특이도는 0.959와 0.997, NPV는 1.000이었습니다. 영상에서 확인 가능한 관련 이상(28건)에 대해서는 AUC 0.967, 민감도 0.821/0.679였고 의사들과 비슷한 성능이었습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 결핵 환자가 4명뿐이라 민감도 추정이 불안정하며 젊은 무증상자 집단에 한정.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M057
+  title: Deep Learning–based Automatic Detection Algorithm for Reducing Overlooked Lung Cancers on Chest Radiographs
+  year: 2020
+  journal: radiology
+  venue_raw: Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/deep-learning-based-automatic-detection-algorithm-for-reducing-overlooked-lung-cancers-on-chest-radiographs/
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 루닛 게시 논문 목록에서 추가 — 초록 미검토, 제품 버전 미기재
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M058
+  title: 'Automated identification of chest radiographs with referable abnormality with deep learning: need for recalibration'
+  year: 2020
+  journal: eur-radiol
+  venue_raw: European Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/automated-identification-of-chest-radiographs-with-referable-abnormality-with-deep-learning-need-for-recalibration/
+  design:
+  - retrospective
+  design_text: 후향 · 단일기관 응급실 · 보정(calibration) 연구
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 환자 1135명
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 원래 모델 AUROC 0.949·평균 보정오차 0.069, 재보정 후 오차 0.015~0.036
+  summary_detail: 상용 딥러닝 모델이 이상 확률을 얼마나 정확히 내놓는지(보정) 응급실 흉부 X선 1135건으로 평가했습니다. 원래 모델은 이상 가능성을 과대평가하는 경향이 있었고(평균 보정오차 0.069, 최대 0.179) AUROC는 0.949였습니다. 8가지 재보정 방법으로 평균 오차가 0.015~0.036으로 줄었고 6가지 방법에서 판별력(AUROC
+    0.909~0.949)이 유지됐습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 단일기관 데이터로 재보정해 다른 기관 적용성은 미확인.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M059
+  title: Clinical Validation of a Deep Learning Algorithm for Detection of Pneumonia on Chest Radiographs in Emergency Department Patients with Acute Febrile Respiratory Illness
+  year: 2020
+  journal: j-clin-med
+  venue_raw: Journal of Clinical Medicine
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/clinical-validation-of-a-deep-learning-algorithm-for-detection-of-pneumonia-on-chest-radiographs-in-emergency-department-patients-with-acute-febrile-respiratory-illness/
+  design:
+  - retrospective
+  - reader_study
+  design_text: 후향 · 단일기관 응급실 · 판독자 연구
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 환자 377명(흉부 X선 387건)
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 폐렴 AUROC 0.861·민감도 58.3%·특이도 94.4%, 보이는 폐렴 AUROC 0.940
+  summary_detail: 급성 발열 호흡기 질환으로 응급실에 온 377명의 흉부 X선에서 상용 딥러닝 알고리즘의 폐렴 검출을 평가했습니다. 폐렴은 22.0%였고 AUROC 0.861, 민감도 58.3%, 특이도 94.4%, PPV 74.2%, NPV 89.1%였습니다. X선에서 보이는 폐렴만 보면 AUROC 0.940, 민감도 81.7%였고, 알고리즘이
+    응급의학과 의사(AUROC 0.788)보다 우수했으며 도움을 받은 의사의 판독 시간은 165분에서 101분으로 줄었습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 후향·단일기관·소규모.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M060
+  title: 'Deep learning algorithm for surveillance of pneumothorax after lung biopsy: a multicenter diagnostic cohort study'
+  year: 2020
+  journal: eur-radiol
+  venue_raw: European Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/deep-learning-algorithm-for-surveillance-of-pneumothorax-after-lung-biopsy-a-multicenter-diagnostic-cohort-study/
+  design:
+  - retrospective
+  - reader_study
+  design_text: 후향 · 다기관(3개 기관) 진단 코호트 · 판독자 연구
+  independence: unknown
+  setting:
+    centers: multi
+  population_text: 환자 1757명
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 기흉 AUROC 0.937·민감도 70.5%·특이도 97.7%, 실제 판독보다 민감도 높음(70.2% vs 55.5%)
+  summary_detail: 폐 조직검사 후 기흉 확인용 흉부 X선 1757건에 상용 딥러닝 알고리즘을 적용했습니다. 기흉은 17.5%에서 발생했고 그중 16.6%는 배액관이 필요했습니다. 알고리즘은 AUROC 0.937, 민감도 70.5%, 특이도 97.7%였으며 실제 판독 보고서(55.5%)보다 민감도가 높았습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 후향 연구이며 민감도 자체는 70% 수준.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M061
+  title: Test-retest reproducibility of a deep learning–based automatic detection algorithm for the chest radiograph
+  year: 2020
+  journal: eur-radiol
+  venue_raw: European Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/test-retest-reproducibility-of-a-deep-learning-based-automatic-detection-algorithm-for-the-chest-radiograph/
+  design:
+  - retrospective
+  design_text: 후향 · 단일기관 · 재현성 연구
+  independence: unknown
+  setting:
+    centers: single
+  population_text: 환자 169명
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 점수 차이 중앙 1~2%, ICC 0.83~0.90, 95% 일치한계 약 ±30%, 고특이 기준에서 8.9% 분류 불일치
+  summary_detail: 짧은 간격으로 찍은 두 장의 흉부 X선에서 AI 점수가 얼마나 일관되는지 169명으로 평가했습니다. 점수 차이 중앙값은 1~2%, 일치도(ICC)는 0.83~0.90으로 대체로 안정적이었습니다. 다만 개별 차이는 ±30%까지 날 수 있었고, 잘 안 보이는 결절에서 변동이 컸으며 고특이 기준(46%)에서는 8.9%가 두 사진 간
+    분류가 달라졌습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 절제된 결절 환자만 대상으로 한 단일기관 연구.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M062
+  title: Development and Validation of a Deep Learning–based Automatic Detection Algorithm for Active Pulmonary Tuberculosis on Chest Radiographs
+  year: 2018
+  journal: cid
+  venue_raw: Clinical Infectious Diseases
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/development-and-validation-of-a-deep-learning-based-automatic-detection-algorithm-for-active-pulmonary-tuberculosis-on-chest-radiographs/
+  design:
+  - reader_study
+  design_text: 개발 및 다기관 외부 검증(5개 기관) · 판독자 연구(의사 15명)
+  validation:
+  - external
+  independence: unknown
+  setting:
+    centers: multi
+  population_text: 개발 89834건, 외부 검증 1015건
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 영상 분류 AUC 중앙 0.979, 병변 위치 0.972, 의사군(0.814~0.932)보다 우수
+  summary_detail: 폐암·활동성 결핵·폐렴·기흉 등 주요 흉부 질환을 흉부 X선에서 정상과 구분하는 딥러닝 알고리즘을 개발했습니다. 5개 기관 1015건 외부 검증에서 영상 분류 AUC 중앙값 0.979, 병변 위치 찾기 0.972였습니다. 비영상의학과 의사, 영상의학과 전문의, 흉부영상의학과 의사 15명 모든 그룹(0.814~0.932)보다 성능이
+    높았습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 검증 데이터가 정상·이상 균형 선별이라 실제 유병률과 다름.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M063
+  title: Development and Validation of a Deep Learning–based Automatic Detection Algorithm for Malignant Pulmonary Nodules on Chest Radiographs
+  year: 2018
+  journal: radiology
+  venue_raw: Radiology
+  pub_type: peer_reviewed
+  url: https://www.lunit.io/ko/publication/development-and-validation-of-a-deep-learning-based-automatic-detection-algorithm-for-malignant-pulmonary-nodules-on-chest-radiographs/
+  design:
+  - reader_study
+  design_text: 개발 및 다기관 외부 검증(5개 기관) · 판독자 연구(의사 15명)
+  validation:
+  - external
+  independence: unknown
+  setting:
+    centers: multi
+  population_text: 개발 89834건, 외부 검증 1015건
+  products:
+  - id: lunit-insight-cxr
+    linkage: likely
+  summary_brief: 영상 분류 AUC 중앙 0.979, 병변 위치 0.972, 의사군(0.814~0.932)보다 우수
+  summary_detail: 폐암·활동성 결핵·폐렴·기흉 등 주요 흉부 질환을 흉부 X선에서 정상과 구분하는 딥러닝 알고리즘을 개발했습니다. 5개 기관 1015건 외부 검증에서 영상 분류 AUC 중앙값 0.979, 병변 위치 찾기 0.972였습니다. 비영상의학과 의사, 영상의학과 전문의, 흉부영상의학과 의사 15명 모든 그룹(0.814~0.932)보다 성능이
+    높았습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 검증 데이터가 정상·이상 균형 선별이라 실제 유병률과 다름.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M064
+  title: 'Deep Learning-Based Computer-Aided Detection System for Multiclass Multiple Lesions on Chest Radiographs: Observers’ Performance Study'
+  year: 2018
+  venue_raw: RSNA 2018
+  pub_type: conference
+  url: https://archive.rsna.org/2018/18020389.html
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: 뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M065
+  title: Deep Learning-Based Automatic Chest PA Screening System for Various Devices and Hospitals
+  year: 2018
+  venue_raw: RSNA 2018
+  pub_type: conference
+  url: https://archive.rsna.org/2018/18019967.html
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: 뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M066
+  title: Integrating Reinforcement Learning to Self Training for Pulmonary Nodule Segmentation in Chest X-rays
+  year: 2018
+  venue_raw: NeurIPS 2018 ML4H Workshop
+  pub_type: conference
+  url: https://arxiv.org/pdf/1811.08840
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: 뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M067
+  title: 'Short-term Reproducibility of Pulmonary Nodule and Mass Detection in Chest Radiographs: Comparison among Radiologists and Four Different Computer-Aided Detections with Convolutional Neural Net'
+  year: 2019
+  journal: sci-rep
+  venue_raw: Scientific Reports
+  pub_type: peer_reviewed
+  url: https://www.nature.com/articles/s41598-019-55373-7
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: 뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M068
+  title: Evaluation of the Performance of Deep Learning Models Trained on a Combination of Major Abnormal Patterns on Chest Radiographs for Major Chest Diseases at International Multi-Centers
+  year: 2019
+  venue_raw: RSNA 2019
+  pub_type: conference
+  url: https://archive.rsna.org/2019/19018810.html
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: 뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M069
+  title: 'Localizing Nodules in Chest Radiographs: Deep Learning-based Image Processing for Multi-Center, Multi-Device Validation'
+  year: 2020
+  venue_raw: RSNA 2020
+  pub_type: conference
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: 뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M070
+  title: A Deep Learning Framework for Interpretable Diagnoses of Pulmonary Diseases through Odds-Ratio Analysis in Radiographic Findings
+  year: 2020
+  venue_raw: RSNA 2020
+  pub_type: conference
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: 뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M071
+  title: 'Automatic Windowing Parameter Estimation For Chest Radiographs: A Deep Learning Approach'
+  year: 2021
+  venue_raw: RSNA 2021
+  pub_type: conference
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: 뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M072
+  title: Utility of a Deep Learning Algorithm for Detection of Reticular Opacity on Chest Radiography in Patients With Interstitial Lung Disease
+  year: 2021
+  journal: ajr
+  venue_raw: American Journal of Roentgenology
+  pub_type: peer_reviewed
+  doi: 10.2214/ajr.21.26682
+  url: https://ajronline.org/doi/10.2214/AJR.21.26682
+  design:
+  - retrospective
+  - reader_study
+  design_text: 후향 · 판독자 연구 · 2개 기관(2차 기관 검증 포함)
+  independence: unknown
+  setting:
+    centers: unknown
+  population_text: ILD 197명+대조 197명, 2차 기관 102건
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: DLA 민감도 98.0%·특이도 99.0%·정확도 98.5%, 판독자 단독 84.8%→DLA 보조 95.6%
+  summary_detail: 수술로 확진된 간질성 폐질환 환자 197명과 정상 대조 197명의 흉부 X선에서 그물모양 음영 검출 AI를 평가했습니다. AI는 민감도 98.0%, 특이도 99.0%, 정확도 98.5%였고, 판독자 6명은 단독 정확도 84.8%에서 AI 사용 시 95.6%로 향상됐습니다. 판독자 간 일치도도 0.517에서 0.870으로 높아졌고,
+    다른 기관 102건에서 AI 정확도는 100%였습니다.
+  analyst_note: 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요. 수술 확진 환자와 정상 대조군의 환자-대조 설계로 성능이 과대평가될 수 있음.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M073
+  title: 'PILLET-GAN: Pixel-Level Lesion Traversal Generative Adversarial Network for Pneumonia Localization'
+  year: 2022
+  venue_raw: MIDL 2022
+  pub_type: conference
+  url: https://proceedings.mlr.press/v172/kim22a/kim22a.pdf
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: 뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M074
+  title: Utilizing Synthetic Nodules for Improving Nodule Detection in Chest Radiographs
+  year: 2022
+  journal: j-digit-imaging
+  venue_raw: Journal of Digital Imaging
+  pub_type: peer_reviewed
+  doi: 10.1007/s10278-022-00608-9
+  url: https://link.springer.com/article/10.1007/s10278-022-00608-9
+  design_text: 알고리즘 개발 연구 · 내부·외부 데이터셋 검증
+  validation:
+  - external
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: 합성 결절로 학습 시 위양성을 낮게 유지하면서 재현율(민감도) 향상 (구체 수치 초록에 없음)
+  summary_detail: 흉부 X선에서 결절을 찾는 AI를 학습시키려면 이상 영상이 많이 필요하지만 구하기 어렵습니다. 연구진은 실제 같은 가짜(합성) 결절을 만들어 AI 학습에 쓰는 방법을 고안했습니다. 내부·외부 데이터에서 시험한 결과, 위양성은 적게 유지하면서 결절을 놓치지 않는 비율(재현율)이 높아졌습니다.
+  analyst_note: 기술 개발 논문으로 대상 수·성능 수치가 초록에 없고 임상적 유용성은 평가하지 않았습니다. 초록에 제품명이 없어 해당 제품 연구인지 원문 확인 필요.
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M075
+  title: 'ASSESSMENT OF THE EFFICACY OF USING A DEEP LEARNING-BASED MODEL TO SCREEN FOR HEART FAILURE ON CHEST RADIOGRAPHS IN EARLY DIAGNOSIS: PRELIMINARY STUDY'
+  year: 2024
+  venue_raw: RSNA 2024
+  pub_type: conference
+  url: https://vuno.co/publications/155
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: 뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M076
+  title: 'A Comparative Study of Deep Learning Models for Pneumonia Detection: CNN, VUNO, LUIT Models'
+  year: 2024
+  venue_raw: Journal of Radiation Industry
+  pub_type: peer_reviewed
+  url: https://vuno.co/publications/142
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: 뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M077
+  title: Comparison of the Accuracy of Artificial Intelligence Software for the Detection of Pneumothorax on Chest Radiographs
+  year: 2025
+  venue_raw: RSNA 2025
+  pub_type: conference
+  url: https://vuno.co/publications/200
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: 뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M078
+  title: 'Real-World Performance of AI-Based Chest X-Ray Analysis for Incidental Detection of Interstitial Lung Disease: A Retrospective Study'
+  year: 2025
+  venue_raw: KATRDIC 2025 (한국결핵및호흡기학회)
+  pub_type: conference
+  url: https://vuno.co/publications/194
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: 뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M079
+  title: Retrospective Longitudinal Study on the Utility of Serial Chest X-rays for Early AI-Based Screening of Idiopathic Pulmonary Fibrosis in a Triage Setting
+  year: 2026
+  venue_raw: ECR 2026
+  pub_type: conference
+  url: https://portal.myesr.org/esr/membership/publicposter/ef48d0f9-348e-443d-8a33-9f3f300e6f65/show
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: 뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+- id: M080
+  title: 'High-Suspicion Pulmonary Nodule Detection on Chest Radiographs: Single-Center Retrospective Performance and Additional Detection Analysis of an AI System'
+  year: 2026
+  venue_raw: ECR 2026
+  pub_type: conference
+  url: https://portal.myesr.org/esr/membership/publicposter/a4ffca32-60b0-4603-a549-1f33e3ffff43/show
+  design_text: 후향·검증 연구 (제목 기준 자동 분류)
+  independence: unknown
+  setting:
+    centers: unknown
+  products:
+  - id: vuno-med-chest-xray
+    linkage: likely
+  summary_brief: 뷰노 홈페이지 논문 목록에서 추가 — 초록 미검토
+  source_list: 제조사 논문 목록
+  status: completed
+  imported: true
+  verification:
+    basis: 이관(mailink-ai-spec)
+    fulltext_checked: false
+    checked: '2026-12-14'
+duplicates:
+- title: Comparison of different Lunit INSIGHT CXR software versions when reading chest radiographs for tuberculosis
+  product: lunit-insight-cxr
+  matched: S032
+- title: A systematic review and meta-analysis of artificial intelligence software for tuberculosis diagnosis using chest X-ray imaging
+  product: lunit-insight-cxr
+  matched: S019
+- title: 'Computer-aided detection of tuberculosis from chest radiographs in a tuberculosis prevalence survey in South Africa: external validation and modelled impacts of commercially available artificial
+    intelligence software'
+  product: lunit-insight-cxr
+  matched: S020
+- title: Comparison of Commercial AI Software Performance for Radiograph Lung Nodule Detection and Bone Age Prediction
+  product: lunit-insight-cxr
+  matched: S010
+- title: 'Conventional Versus Artificial Intelligence-Assisted Interpretation of Chest Radiographs in Patients With Acute Respiratory Symptoms in Emergency Department: A Pragmatic Randomized Clinical Trial'
+  product: lunit-insight-cxr
+  matched: S007
+- title: 'AI Improves Nodule Detection on Chest Radiographs in a Health Screening Population: A Randomized Controlled Trial'
+  product: lunit-insight-cxr
+  matched: S022
+- title: 'Artificial Intelligence-Based Identification of Normal Chest Radiographs: A Simulation Study in a Multicenter Health Screening Cohort'
+  product: lunit-insight-cxr
+  matched: S027
+- title: 'Chest X-ray Analysis With Deep Learning-Based Software as a Triage Test for Pulmonary Tuberculosis: An Individual Patient Data Meta-Analysis of Diagnostic Accuracy'
+  product: lunit-insight-cxr
+  matched: S009
+- title: Validation of a Deep Learning Algorithm for the Detection of Malignant Pulmonary Nodules in Chest Radiographs
+  product: lunit-insight-cxr
+  matched: S025
+- title: Deep Learning for Chest Radiograph Diagnosis in the Emergency Department
+  product: lunit-insight-cxr
+  matched: S026
+- title: 'Using artificial intelligence to read chest radiographs for tuberculosis detection: A multi-site evaluation of the diagnostic accuracy of three deep learning systems'
+  product: lunit-insight-cxr
+  matched: S016
+- title: Development and Validation of a Deep Learning–Based Automated Detection Algorithm for Major Thoracic Diseases on Chest Radiographs
+  product: lunit-insight-cxr
+  matched: S006
+- title: 'Deep Learning-based Detection System for Multiclass Lesions on Chest Radiographs: Comparison with Observer Readings'
+  product: vuno-med-chest-xray
+  matched: S017
+- title: 'Added Value of Deep Learning–based Detection System for Multiple Major Findings on Chest Radiographs: A Randomized Crossover Study'
+  product: vuno-med-chest-xray
+  matched: S018

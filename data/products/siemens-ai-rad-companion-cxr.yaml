@@ -1,0 +1,22 @@
+id: siemens-ai-rad-companion-cxr
+name: AI-Rad Companion Chest X-ray
+vendor: 지멘스 헬시니어스
+vendor_en: Siemens Healthineers
+country: 독일
+categories: [다중소견 검출]
+findings: [폐 병변, 흉수, 기흉, 경화, 무기폐]
+summary: 흉부 X선에서 폐 병변, 흉수, 기흉, 경화, 무기폐를 표시하는 동시판독 보조 소프트웨어 (제조사 설명).
+intended_use: {text: "동시판독(concurrent read) 모드로 감별진단을 지원 (제조사 웹페이지)", basis: 제조사 웹페이지, source: "https://www.siemens-healthineers.com/en-sg/digital-health-solutions/digital-solutions-overview/clinical-decision-support/ai-rad-companion/chest-xray"}
+users: 영상의학과 전문의
+population: "@확인필요"
+key_features: [5개 소견 표시, AI-Rad Companion 플랫폼 일부]
+website: https://www.siemens-healthineers.com/digital-health-solutions/ai-rad-companion
+technical: {input: "@확인필요", output: "@확인필요", integration: "@확인필요", deployment: "@확인필요", processing_time: "@미확인", requirements: "@미공개", limitations: "@확인필요"}
+versions: [{label: "AI-Rad Companion Chest X-ray", status: current, note: "버전 미확인"}]
+market: {launch: "@확인필요", adoption: "@확인필요", business_model: "@미공개", differentiators: 장비 제조사 AI 플랫폼 통합, competitors: [lunit-insight-cxr, annalise-enterprise-cxr]}
+strengths: ["9인 판독자 연구(JAMA Netw Open 2021)에서 결절 검출 정확도 6.4% 향상"]
+limitations: ["FDA 510(k)는 openFDA의 AI-Rad Companion 품목 중 흉부 X선 품목이 확인되지 않음 (2026-12-15)", "국가별 판매 여부가 다름 (제조사 고지)"]
+verify_todo: [CE 인증 여부·등급]
+sources: ["https://www.siemens-healthineers.com/en-sg/digital-health-solutions/digital-solutions-overview/clinical-decision-support/ai-rad-companion/chest-xray"]
+meta: {registered: 2026-12-15, last_checked: 2026-12-15, last_modified: 2026-12-15, status: 미검증}
+history: [{date: 2026-12-15, change: 최초 등록, reason: 신규 구축, source: "https://pubmed.ncbi.nlm.nih.gov/34964851/"}]
