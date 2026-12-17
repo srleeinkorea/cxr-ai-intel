@@ -1,6 +1,6 @@
 # 출처 목록 (자동 생성)
 
-> `scripts/build.py`가 생성함. 생성일 2026-12-15. 사이트의 '출처 목록' 화면과 같은 내용
+> `scripts/build.py`가 생성함. 생성일 2026-12-16. 사이트의 '출처 목록' 화면과 같은 내용
 
 ## 2차 DB (3)
 
@@ -16,11 +16,10 @@
 - [WHO consolidated guidelines on tuberculosis: module 2: screening](https://www.who.int/publications/i/item/9789240022676) — WHO
 - [stoptb.org/partners/partner_profile2.asp?PID=142659](https://stoptb.org/partners/partner_profile2.asp?PID=142659) · 참조: product:jf-cxr, regulatory:CE-jf, regulatory:NMPA-jf
 
-## 보도자료 (3)
+## 보도자료 (2)
 
 - [businesswire.com/news/home/20230222005474/en](https://www.businesswire.com/news/home/20230222005474/en) · 참조: regulatory:CE-qxr-mdr
 - [businesswire.com/news/home/20230808902939/en](https://www.businesswire.com/news/home/20230808902939/en) · 참조: product:annalise-enterprise-cxr
-- [prnewswire.com/news-releases/lunit-insight-cxr-excels-in-lung-nodule-detection---exception](https://prnewswire.com/news-releases/lunit-insight-cxr-excels-in-lung-nodule-detection---exceptional-performance-in-head-to-head-study-published-in-radiology-302036747.html) · 참조: study:M003
 
 ## 언론 (1)
 
@@ -73,7 +72,7 @@
 - [accessdata.fda.gov/cdrh_docs/pdf25/K253502.pdf](https://www.accessdata.fda.gov/cdrh_docs/pdf25/K253502.pdf) · 참조: regulatory:K253502, study:R-K253502
 - [openFDA Device 510(k) API](https://api.fda.gov/device/510k.json) — U.S. FDA · 참조: product:ge-critical-care-suite, product:qure-qxr
 
-## 제조사·기타 (81)
+## 제조사·기타 (78)
 
 - [amplifiermarketplace.sectra.com/?p=88](https://amplifiermarketplace.sectra.com/?p=88) · 참조: product:oxipit-chesteye
 - [annalise.ai](https://annalise.ai) · 참조: product:annalise-enterprise-cxr
@@ -111,7 +110,6 @@
 - [lunit.io/ko/publication/detection-of-other-pathologies-when-utilising-computer-assisted-di](https://www.lunit.io/ko/publication/detection-of-other-pathologies-when-utilising-computer-assisted-digital-solutions-for-tb-screening/) · 참조: study:M015
 - [lunit.io/ko/publication/development-and-validation-of-a-deep-learning-algorithm-detecting-](https://www.lunit.io/ko/publication/development-and-validation-of-a-deep-learning-algorithm-detecting-10-common-abnormalities-on-chest-radiographs/) · 참조: study:M051
 - [lunit.io/ko/publication/development-and-validation-of-a-deep-learning-based-automatic-dete](https://www.lunit.io/ko/publication/development-and-validation-of-a-deep-learning-based-automatic-detection-algorithm-for-active-pulmonary-tuberculosis-on-chest-radiographs/) · 참조: study:M062
-- [lunit.io/ko/publication/development-and-validation-of-a-deep-learning-based-automatic-dete](https://www.lunit.io/ko/publication/development-and-validation-of-a-deep-learning-based-automatic-detection-algorithm-for-malignant-pulmonary-nodules-on-chest-radiographs/) · 참조: study:M063
 - [lunit.io/ko/publication/diagnostic-accuracy-of-a-commercially-available-deep-learning-base](https://www.lunit.io/ko/publication/diagnostic-accuracy-of-a-commercially-available-deep-learning-based-chest-x-ray-interpretation-software-for-detecting-culture-confirmed-pulmonary-tuberculosis/) · 참조: study:M035
 - [lunit.io/ko/publication/diagnostic-accuracy-of-three-computer-aided-detection-systems-for-](https://www.lunit.io/ko/publication/diagnostic-accuracy-of-three-computer-aided-detection-systems-for-detecting-pulmonary-tuberculosis-on-chest-radiography-when-used-for-screening-analysis-of-an-international-multicenter-migrants-scre/) · 참조: study:M023
 - [lunit.io/ko/publication/diagnostic-effect-of-artificial-intelligence-solution-for-referabl](https://www.lunit.io/ko/publication/diagnostic-effect-of-artificial-intelligence-solution-for-referable-thoracic-abnormalities-on-chest-radiography-a-multicenter-respiratory-outpatient-diagnostic-cohort-study/) · 참조: study:M040
@@ -126,12 +124,10 @@
 - [lunit.io/ko/publication/impact-of-deep-learning-based-computer-aided-detection-and-electro](https://www.lunit.io/ko/publication/impact-of-deep-learning-based-computer-aided-detection-and-electronic-notification-system-for-pneumothorax-on-time-to-treatment-clinical-implementation/) · 참조: study:M011
 - [lunit.io/ko/publication/implementation-of-a-deep-learning-based-computer-aided-detection-s](https://www.lunit.io/ko/publication/implementation-of-a-deep-learning-based-computer-aided-detection-system-for-the-interpretation-of-chest-radiographs-in-patients-suspected-for-covid-19/) · 참조: study:M053
 - [lunit.io/ko/publication/incidentally-found-resectable-lung-cancer-with-the-usage-of-artifi](https://www.lunit.io/ko/publication/incidentally-found-resectable-lung-cancer-with-the-usage-of-artificial-intelligence-on-chest-radiographs/) · 참조: study:M030
-- [lunit.io/ko/publication/independent-evaluation-of-12-artifcial-intelligence-solutions-for-](https://www.lunit.io/ko/publication/independent-evaluation-of-12-artifcial-intelligence-solutions-for-the-detection-of-tuberculosis/) · 참조: study:M043
 - [lunit.io/ko/publication/methods-of-visualizing-the-results-of-an-artificial-intelligence-b](https://www.lunit.io/ko/publication/methods-of-visualizing-the-results-of-an-artificial-intelligence-based-computer-aided-detection-system-for-chest-radiographs-effect-on-the-diagnostic-performance-of-radiologists/) · 참조: study:M029
 - [lunit.io/ko/publication/optimizing-adult-oriented-artificial-intelligence-for-pediatric-ch](https://www.lunit.io/ko/publication/optimizing-adult-oriented-artificial-intelligence-for-pediatric-chest-radiographs-by-adjusting-operating-points/) · 참조: study:M012
 - [lunit.io/ko/publication/performance-in-prognostic-capacity-and-efficiency-of-the-thoracic-](https://www.lunit.io/ko/publication/performance-in-prognostic-capacity-and-efficiency-of-the-thoracic-care-suite-ge-ai-tool-applied-to-chest-radiography-of-patients-with-covid-19-pneumonia/) · 참조: study:M021
 - [lunit.io/ko/publication/performance-of-a-deep-learning-algorithm-compared-to-radiologic-in](https://www.lunit.io/ko/publication/performance-of-a-deep-learning-algorithm-compared-to-radiologic-interpretation-for-lung-cancer-detection-on-chest-radiographs-in-a-health-screening-population/) · 참조: study:M055
-- [lunit.io/ko/publication/performance-of-a-deep-learning-algorithm-for-referable-thoracic-ab](https://www.lunit.io/ko/publication/performance-of-a-deep-learning-algorithm-for-referable-thoracic-abnormalities-on-chest-radiographs-a-multicenter-study-of-a-health-screening-cohort/) · 참조: study:M049
 - [lunit.io/ko/publication/performance-of-ai-to-exclude-normal-chest-radiographs-to-reduce-ra](https://www.lunit.io/ko/publication/performance-of-ai-to-exclude-normal-chest-radiographs-to-reduce-radiologists-workload/) · 참조: study:M017
 - [lunit.io/ko/publication/real-world-evaluation-of-an-ai-triaging-system-for-chest-x-rays-a-](https://www.lunit.io/ko/publication/real-world-evaluation-of-an-ai-triaging-system-for-chest-x-rays-a-prospective-clinical-study/) · 참조: study:M014
 - [lunit.io/ko/publication/retrospectively-assessing-evaluation-and-management-of-artificial-](https://www.lunit.io/ko/publication/retrospectively-assessing-evaluation-and-management-of-artificial-intelligence-detected-nodules-on-uninterpreted-chest-radiographs-in-the-era-of-radiologists-shortage/) · 참조: study:M018

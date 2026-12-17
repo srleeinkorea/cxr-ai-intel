@@ -5,3 +5,5 @@ entries:
   - {date: 2026-12-15, type: 수정, target: "product:lunit-insight-cxr", field: "Global Fund 조달 목록", before: "(이관 자료에 정보 없음)", after: "목록 v8(2026-09-30) 미기재", reason: "Global Fund 목록 원문 확인", source: "https://www.theglobalfund.org/media/cmvnnpol/psm_xray-cad-tb-screening_list_en.pdf"}
   - {date: 2026-12-15, type: 수정, target: "study:S001", field: "연구 국가", before: "베트남", after: "(미기재)", reason: "초록에 국가가 명시되지 않아 삭제", source: "https://pubmed.ncbi.nlm.nih.gov/34903808/"}
   - {date: 2026-12-15, type: 신규, target: "journals", summary: "학술지 IF(JIF 2024) 기재, Radiology·Radiology AI는 JIF 2025 병기", reason: "사용자 요청 (IF 병기)", source: "UKZN 배포 JCR 목록, RSNA 발표"}
+  - {date: 2026-12-16, type: 삭제, target: "study:M049,M003,M043,M063", summary: "이관 연구 중 중복 4건 제외 (M049=M001, M003=S010, M043=S001, M063=S005)", reason: "PubMed PMID 대조로 같은 논문 확인", source: "docs/verification/mailink-pubmed-check.md"}
+  - {date: 2026-12-16, type: 수정, target: "study:M062", field: "요약·연구설계·대상·연도", before: "다른 논문(주요 흉부질환 DLAD) 요약이 잘못 들어감, 2018", after: "활동성 폐결핵 DLAD 논문 초록 기준으로 재작성, 2019(게재 호)", reason: "PubMed 초록 대조", source: "https://pubmed.ncbi.nlm.nih.gov/30418527/"}

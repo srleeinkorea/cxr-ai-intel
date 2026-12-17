@@ -60,7 +60,6 @@ _근거: 식약처 의료기기 대장 기재 사용목적 (제허20-896호)_
 - [B] Diagnostic Accuracy of Chest X-ray Computer-Aided Detection Software for Detection of Prevalent and Incident Tuberculosis in Household Contacts — Clin Infect Dis (IF 7.3), 2025 · 연결: confirmed
 - [미평가] 건강검진 코호트 흉부 X-ray 이상 소견 검출 다기관 평가 — PLoS One (IF 2.6), 2021 · 연결: likely
 - [미평가] AI 기반 흉부 X-ray 1차 판독 전향 검증 (러시아) — 학술지 (DOAJ), 2023 · 연결: likely
-- [미평가] 폐결절 검출 AI 제품 비교 (Radboud) — Radiology (IF 15.2), 2024 · 연결: likely
 - [미평가] Validation study of machine-learning chest radiograph software in primary and emergency medicine — Clin Radiol (IF 1.9), 2022 · 연결: likely
 - [미평가] Impact of AI-assisted CXR analysis in detecting incidental lung nodules and lung cancers in non-respiratory outpatient clinics — Frontiers / PMC, 2024 · 연결: likely
 - [미평가] Artificial intelligence-assisted chest radiograph interpretation in Role 2 military field hospital settings: a controlled experimental study — Trauma Surgery and Acute Care Open, 2025 · 연결: likely
@@ -100,13 +99,11 @@ _근거: 식약처 의료기기 대장 기재 사용목적 (제허20-896호)_
 - [미평가] Diagnostic effect of artificial intelligence solution for referable thoracic abnormalities on chest radiography: a multicenter respiratory outpatient diagnostic cohort study — Eur Radiol (IF 4.7), 2022 · 연결: likely
 - [미평가] Effect of deep learning-based assistive technology use on chest radiograph interpretation by emergency department physicians: a prospective interventional simulation-based study — BMC Med Inform Decis Mak (IF 3.8), 2022 · 연결: likely
 - [미평가] Value of a deep learning-based algorithm for detecting Lung-RADS category 4 nodules on chest radiographs in a health checkup population: estimation of the sample size for a randomized controlled tria — Eur Radiol (IF 4.7), 2022 · 연결: likely
-- [미평가] Independent evaluation of 12 artifcial intelligence solutions for the detection of tuberculosis — Sci Rep (IF 3.9), 2021 · 연결: likely
 - [미평가] Deep learning computer-aided detection system for pneumonia in febrile neutropenia patients: a diagnostic cohort study — BMC Pulm Med (IF 2.8), 2021 · 연결: likely
 - [미평가] Deep Learning for Detection of Pulmonary Metastasis on Chest Radiographs — Radiology (IF 15.2), 2021 · 연결: likely
 - [미평가] COVID-19 pneumonia on chest X-rays: Performance of a deep learning-based computer-aided detection system — PLoS One (IF 2.6), 2021 · 연결: likely
 - [미평가] AI-based improvement in lung cancer detection on chest radiographs: results of a multi-reader study in NLST dataset — Eur Radiol (IF 4.7), 2021 · 연결: likely
 - [미평가] Evaluation of a deep learning-based computer-aided detection algorithm on chest radiographs: Case-control study — Medicine, 2021 · 연결: likely
-- [미평가] Performance of a deep-learning algorithm for referable thoracic abnormalities on chest radiographs: A multicenter study of a health screening cohort — PLoS One (IF 2.6), 2021 · 연결: likely
 - [미평가] Extravalidation and reproducibility results of a commercial deep learning-based automatic detection algorithm for pulmonary nodules on chest radiographs at tertiary hospital — J Med Imaging Radiat Oncol, 2021 · 연결: likely
 - [미평가] Development and validation of a deep learning algorithm detecting 10 common abnormalities on chest radiographs — Eur Respir J (IF 21.0), 2020 · 연결: likely
 - [미평가] Deep-learning algorithms for the interpretation of chest radiographs to aid in the triage of COVID-19 patients: A multicenter retrospective study — PLoS One (IF 2.6), 2020 · 연결: likely
@@ -119,7 +116,6 @@ _근거: 식약처 의료기기 대장 기재 사용목적 (제허20-896호)_
 - [미평가] Clinical Validation of a Deep Learning Algorithm for Detection of Pneumonia on Chest Radiographs in Emergency Department Patients with Acute Febrile Respiratory Illness — J Clin Med (IF 2.9), 2020 · 연결: likely
 - [미평가] Deep learning algorithm for surveillance of pneumothorax after lung biopsy: a multicenter diagnostic cohort study — Eur Radiol (IF 4.7), 2020 · 연결: likely
 - [미평가] Test-retest reproducibility of a deep learning–based automatic detection algorithm for the chest radiograph — Eur Radiol (IF 4.7), 2020 · 연결: likely
-- [미평가] Development and Validation of a Deep Learning–based Automatic Detection Algorithm for Active Pulmonary Tuberculosis on Chest Radiographs — Clin Infect Dis (IF 7.3), 2018 · 연결: likely
-- [미평가] Development and Validation of a Deep Learning–based Automatic Detection Algorithm for Malignant Pulmonary Nodules on Chest Radiographs — Radiology (IF 15.2), 2018 · 연결: likely
+- [미평가] Development and Validation of a Deep Learning–based Automatic Detection Algorithm for Active Pulmonary Tuberculosis on Chest Radiographs — Clin Infect Dis (IF 7.3), 2019 · 연결: likely
 - [C] FDA 510(k) K211733 성능 시험 요약 — Lunit INSIGHT CXR Triage — regulatory, 2021 · 연결: confirmed
 - [B] Use of computer-aided detection software for tuberculosis screening: WHO policy statement — guideline, 2025 · 연결: confirmed

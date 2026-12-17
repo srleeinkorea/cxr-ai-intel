@@ -98,6 +98,20 @@ def load_all():
         d = load_yaml(f)
         imported += d.get('studies', [])
         dups += d.get('duplicates', [])
+    corr_f = p('data', 'research', 'mailink_corrections.yaml')
+    if os.path.exists(corr_f):
+        corr = load_yaml(corr_f) or {}
+        by_id = {s['id']: s for s in imported}
+        for sid in list(corr.get('drop') or {}) + list(corr.get('patch') or {}):
+            if sid not in by_id:
+                raise SystemExit(f'mailink_corrections: {sid} 없음')
+        for sid, fields in (corr.get('patch') or {}).items():
+            by_id[sid].update(fields)
+        for sid, info in (corr.get('drop') or {}).items():
+            s = by_id[sid]
+            dups.append({'title': s['title'], 'product': (s.get('products') or [{}])[0].get('id'),
+                         'matched': info['matched'], 'note': info.get('reason')})
+        imported = [s for s in imported if s['id'] not in (corr.get('drop') or {})]
     for s in studies + imported:
         s.setdefault('products', [])
         validate(s, schema('study'), f'study:{s.get("id")}')

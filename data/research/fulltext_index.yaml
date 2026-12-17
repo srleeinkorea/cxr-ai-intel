@@ -1,0 +1,1659 @@
+# 원문 색인 — scripts/fulltext_index.py 로 생성(Europe PMC). 직접 수정하지 말 것
+# 생성일 2026-12-16, 연구 112건
+index:
+  S001:
+    pmid: '34903808'
+    doi: 10.1038/s41598-021-03265-0
+    pmcid: PMC8668935
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.1038/s41598-021-03265-0
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC8668935
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC8668935?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Sci Rep
+    pub_year: '2021'
+  S002:
+    pmid: '36880947'
+    doi: 10.1148/radiol.222268
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://pure.au.dk/portal/en/publications/584ed712-5b37-4f61-a8f5-6b6c0a24afd6
+      style: html
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.1148/radiol.222268
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Radiology
+    pub_year: '2023'
+  S003:
+    pmid: '37750768'
+    doi: 10.1148/radiol.231236
+    open_access: false
+    in_pmc: false
+    links:
+    - url: http://www.scopus.com/inward/record.url?scp=85174232403&partnerID=8YFLogxK
+      style: html
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.1148/radiol.231236
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Radiology
+    pub_year: '2023'
+  S004:
+    pmid: '34219054'
+    doi: 10.1016/s2589-7500(21)00106-0
+    open_access: false
+    in_pmc: false
+    license: cc by
+    links:
+    - url: https://doi.org/10.1016/S2589-7500(21)00106-0
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Lancet Digit Health
+    pub_year: '2021'
+  S005:
+    pmid: '30251934'
+    doi: 10.1148/radiol.2018180237
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://pubs.rsna.org/doi/pdf/10.1148/radiol.2018180237
+      style: pdf
+      access: Free
+      site: Unpaywall
+    - url: https://doi.org/10.1148/radiol.2018180237
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Radiology
+    pub_year: '2019'
+  S006:
+    pmid: '30901052'
+    doi: 10.1001/jamanetworkopen.2019.1095
+    pmcid: PMC6583308
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.1001/jamanetworkopen.2019.1095
+      style: doi
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.1001/jamanetworkopen.2019.1095
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC6583308
+      style: html
+      access: Open access
+      site: Europe_PMC
+    journal: JAMA Netw Open
+    pub_year: '2019'
+  S007:
+    pmid: '36788769'
+    doi: 10.3348/kjr.2022.0651
+    pmcid: PMC9971841
+    open_access: true
+    in_pmc: true
+    license: cc by-nc
+    links:
+    - url: https://doi.org/10.3348/kjr.2022.0651
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC9971841
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC9971841?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Korean J Radiol
+    pub_year: '2023'
+  S008:
+    pmid: '32218458'
+  S009:
+    pmid: '34286831'
+  S010:
+    pmid: '38193833'
+    doi: 10.1148/radiol.230981
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1148/radiol.230981
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Radiology
+    pub_year: '2024'
+  S011:
+    pmid: '33637309'
+    doi: 10.1016/j.crad.2021.01.015
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1016/j.crad.2021.01.015
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Clin Radiol
+    pub_year: '2021'
+  S012:
+    pmid: '36359565'
+    doi: 10.3390/diagnostics12112724
+    pmcid: PMC9689183
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://www.mdpi.com/2075-4418/12/11/2724/pdf?version=1667970710
+      style: pdf
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.3390/diagnostics12112724
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC9689183
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC9689183?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Diagnostics (Basel)
+    pub_year: '2022'
+  S013:
+    pmid: '34964851'
+    doi: 10.1001/jamanetworkopen.2021.41096
+    pmcid: PMC8717119
+    open_access: true
+    in_pmc: true
+    license: cc by-nc-nd
+    links:
+    - url: https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2787587/homayounieh_2021_oi_211152_1640104710.55243.pdf
+      style: pdf
+      access: Free
+      site: Unpaywall
+    - url: https://doi.org/10.1001/jamanetworkopen.2021.41096
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC8717119
+      style: html
+      access: Open access
+      site: Europe_PMC
+    journal: JAMA Netw Open
+    pub_year: '2021'
+  S014:
+    pmid: '31714194'
+    doi: 10.1148/radiol.2019182465
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://pubs.rsna.org/doi/pdf/10.1148/radiol.2019182465
+      style: pdf
+      access: Free
+      site: Unpaywall
+    - url: https://doi.org/10.1148/radiol.2019182465
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Radiology
+    pub_year: '2020'
+  S015:
+    pmid: '34930738'
+    doi: 10.1136/bmjopen-2021-052902
+    pmcid: PMC8689166
+    open_access: true
+    in_pmc: true
+    license: cc by-nc
+    links:
+    - url: https://bmjopen.bmj.com/content/bmjopen/11/12/e052902.full.pdf
+      style: pdf
+      access: Open access
+      site: Unpaywall
+    - url: https://bmjopen.bmj.com/content/bmjopen/11/12/e052902.full.pdf
+      style: pdf
+      access: Open access
+      site: Unpaywall
+    - url: https://bmjopen.bmj.com/content/bmjopen/11/12/e052902.full.pdf
+      style: pdf
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.1136/bmjopen-2021-052902
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC8689166
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC8689166?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: BMJ Open
+    pub_year: '2021'
+  S016:
+    pmid: '31628424'
+    doi: 10.1038/s41598-019-51503-3
+    pmcid: PMC6802077
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://www.nature.com/articles/s41598-019-51503-3.pdf
+      style: pdf
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.1038/s41598-019-51503-3
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC6802077
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC6802077?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Sci Rep
+    pub_year: '2019'
+  S017:
+    pmid: '31748854'
+    doi: 10.1007/s00330-019-06532-x
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1007/s00330-019-06532-x
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Eur Radiol
+    pub_year: '2020'
+  S018:
+    pmid: '33754828'
+  S019:
+    pmid: '40529749'
+    doi: 10.21037/jtd-2025-604
+    pmcid: PMC12170011
+    open_access: true
+    in_pmc: true
+    license: cc by-nc-nd
+    links:
+    - url: https://doi.org/10.21037/jtd-2025-604
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC12170011
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC12170011?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: J Thorac Dis
+    pub_year: '2025'
+  S020:
+    pmid: '39033067'
+    doi: 10.1016/s2589-7500(24)00118-3
+    pmcid: PMC11339183
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.1016/S2589-7500(24)00118-3
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC11339183
+      style: html
+      access: Open access
+      site: Europe_PMC
+    journal: Lancet Digit Health
+    pub_year: '2024'
+  S021:
+    pmid: '34446265'
+    doi: 10.1016/s2589-7500(21)00116-3
+    open_access: false
+    in_pmc: false
+    license: cc by-nc-nd
+    links:
+    - url: http://www.thelancet.com/article/S2589750021001163/pdf
+      style: pdf
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.1016/S2589-7500(21)00116-3
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Lancet Digit Health
+    pub_year: '2021'
+  S022:
+    pmid: '36749213'
+    doi: 10.1148/radiol.221894
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1148/radiol.221894
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Radiology
+    pub_year: '2023'
+  S023:
+    pmid: '38085079'
+    doi: 10.1148/radiol.230860
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1148/radiol.230860
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Radiology
+    pub_year: '2023'
+  S024:
+    pmid: '31937802'
+    doi: 10.1038/s41598-019-56589-3
+    pmcid: PMC6959311
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://www.nature.com/articles/s41598-019-56589-3.pdf
+      style: pdf
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.1038/s41598-019-56589-3
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC6959311
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC6959311?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Sci Rep
+    pub_year: '2020'
+  S025:
+    pmid: '32970157'
+    doi: 10.1001/jamanetworkopen.2020.17135
+    pmcid: PMC7516603
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2770952/yoo_2020_oi_200625_1600294872.81041.pdf
+      style: pdf
+      access: Free
+      site: Unpaywall
+    - url: https://doi.org/10.1001/jamanetworkopen.2020.17135
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC7516603
+      style: html
+      access: Open access
+      site: Europe_PMC
+    journal: JAMA Netw Open
+    pub_year: '2020'
+  S026:
+    pmid: '31638490'
+    doi: 10.1148/radiol.2019191225
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1148/radiol.2019191225
+      style: doi
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.1148/radiol.2019191225
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Radiology
+    pub_year: '2019'
+  S027:
+    pmid: '36175002'
+    doi: 10.3348/kjr.2022.0189
+    pmcid: PMC9523233
+    open_access: true
+    in_pmc: true
+    license: cc by-nc
+    links:
+    - url: https://doi.org/10.3348/kjr.2022.0189
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC9523233
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC9523233?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Korean J Radiol
+    pub_year: '2022'
+  S028:
+    pmid: '35271382'
+    doi: 10.1259/bjr.20210979
+    pmcid: PMC10996416
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.1259/bjr.20210979
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC10996416
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC10996416?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Br J Radiol
+    pub_year: '2022'
+  S029:
+    pmid: '38466390'
+    doi: 10.1007/s00330-024-10676-w
+    pmcid: PMC11364654
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://link.springer.com/content/pdf/10.1007/s00330-024-10676-w.pdf
+      style: pdf
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.1007/s00330-024-10676-w
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC11364654
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC11364654?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Eur Radiol
+    pub_year: '2024'
+  S030:
+    pmid: '43081024'
+    doi: 10.1183/23120541.00215-2026
+    pmcid: PMC13794295
+    open_access: true
+    in_pmc: true
+    license: cc by-nc
+    links:
+    - url: https://doi.org/10.1183/23120541.00215-2026
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC13794295
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC13794295?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: ERJ Open Res
+    pub_year: '2026'
+  S031:
+    pmid: '42866391'
+    doi: 10.1136/bmjph-2026-005566
+    pmcid: PMC13656142
+    open_access: true
+    in_pmc: true
+    license: cc by-nc
+    links:
+    - url: https://doi.org/10.1136/bmjph-2026-005566
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC13656142
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC13656142?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: BMJ Public Health
+    pub_year: '2026'
+  S032:
+    pmid: '40233023'
+    doi: 10.1371/journal.pdig.0000813
+    pmcid: PMC11999130
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.1371/journal.pdig.0000813
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC11999130
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC11999130?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: PLOS Digit Health
+    pub_year: '2025'
+  S033:
+    pmid: '39692469'
+    doi: 10.1093/cid/ciae528
+    pmcid: PMC11912973
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.1093/cid/ciae528
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC11912973
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC11912973?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Clin Infect Dis
+    pub_year: '2025'
+  S034:
+    pmid: '39299617'
+    doi: 10.1016/j.jacr.2024.08.026
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1016/j.jacr.2024.08.026
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: J Am Coll Radiol
+    pub_year: '2025'
+  S035:
+    pmid: '36520432'
+    doi: 10.1001/jamanetworkopen.2022.47172
+    pmcid: PMC9856508
+    open_access: true
+    in_pmc: true
+    license: cc by-nc-nd
+    links:
+    - url: https://doi.org/10.1001/jamanetworkopen.2022.47172
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC9856508
+      style: html
+      access: Open access
+      site: Europe_PMC
+    journal: JAMA Netw Open
+    pub_year: '2022'
+  S036:
+    pmid: '40180796'
+    doi: 10.1016/j.diii.2025.03.007
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1016/j.diii.2025.03.007
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Diagn Interv Imaging
+    pub_year: '2025'
+  M001:
+    pmid: '33606779'
+    doi: 10.1371/journal.pone.0246472
+    pmcid: PMC7894861
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.1371/journal.pone.0246472
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC7894861
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC7894861?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: PLoS One
+    pub_year: '2021'
+  M002:
+    source_url: https://doaj.org/article/f6c380f1a88b4eea8dc933d343769728
+    note: PubMed 미수록 — 원 페이지(학회·제조사 등)에서 확인
+  M004:
+    pmid: '36171164'
+  M005:
+    pmid: '39170040'
+    doi: 10.3389/fmed.2024.1449537
+    pmcid: PMC11335519
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.3389/fmed.2024.1449537
+      style: doi
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.3389/fmed.2024.1449537
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC11335519
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC11335519?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Front Med (Lausanne)
+    pub_year: '2024'
+  M006:
+    pmid: '41113659'
+    doi: 10.1136/tsaco-2024-001700
+    pmcid: PMC12530378
+    open_access: true
+    in_pmc: true
+    license: cc by-nc
+    links:
+    - url: https://doi.org/10.1136/tsaco-2024-001700
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC12530378
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC12530378?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Trauma Surg Acute Care Open
+    pub_year: '2025'
+  M007:
+    pmid: '40873378'
+    doi: 10.3348/kjr.2025.0237
+    pmcid: PMC12394822
+    open_access: true
+    in_pmc: true
+    license: cc by-nc
+    links:
+    - url: https://doi.org/10.3348/kjr.2025.0237
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC12394822
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC12394822?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Korean J Radiol
+    pub_year: '2025'
+  M008:
+    pmid: '40705715'
+    doi: 10.1371/journal.pone.0328295
+    pmcid: PMC12289065
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.1371/journal.pone.0328295
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC12289065
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC12289065?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: PLoS One
+    pub_year: '2025'
+  M009:
+    pmid: '40594615'
+    doi: 10.1038/s41598-025-06164-w
+    pmcid: PMC12215708
+    open_access: true
+    in_pmc: true
+    license: cc by-nc-nd
+    links:
+    - url: https://doi.org/10.1038/s41598-025-06164-w
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC12215708
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC12215708?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Sci Rep
+    pub_year: '2025'
+  M010:
+    pmid: '39890480'
+    doi: 10.1016/j.radi.2025.01.011
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1016/j.radi.2025.01.011
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Radiography (Lond)
+    pub_year: '2025'
+  M011:
+    pmid: '39566875'
+    doi: 10.1016/j.jacr.2024.11.009
+    open_access: false
+    in_pmc: false
+    license: cc by-nc-nd
+    links:
+    - url: https://doi.org/10.1016/j.jacr.2024.11.009
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: J Am Coll Radiol
+    pub_year: '2025'
+  M012:
+    pmid: '39732934'
+  M013:
+    pmid: '39806695'
+  M014:
+    pmid: '39405809'
+    doi: 10.1016/j.ejrad.2024.111783
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1016/j.ejrad.2024.111783
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Eur J Radiol
+    pub_year: '2024'
+  M015:
+    pmid: '39679206'
+    doi: 10.5588/ijtldopen.24.0428
+    pmcid: PMC11636493
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.5588/ijtldopen.24.0428
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC11636493
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC11636493?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: IJTLD Open
+    pub_year: '2024'
+  M016:
+    pmid: '39179744'
+    doi: 10.1038/s41598-024-70780-1
+    pmcid: PMC11343866
+    open_access: true
+    in_pmc: true
+    license: cc by-nc-nd
+    links:
+    - url: https://doi.org/10.1038/s41598-024-70780-1
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC11343866
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC11343866?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Sci Rep
+    pub_year: '2024'
+  M017:
+    pmid: '38758252'
+    doi: 10.1007/s00330-024-10794-5
+    pmcid: PMC11519193
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.1007/s00330-024-10794-5
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC11519193
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC11519193?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Eur Radiol
+    pub_year: '2024'
+  M018:
+    pmid: '38042019'
+    doi: 10.1016/j.ejrad.2023.111241
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1016/j.ejrad.2023.111241
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Eur J Radiol
+    pub_year: '2024'
+  M019:
+    pmid: '37884394'
+    doi: 10.1097/rti.0000000000000746
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1097/RTI.0000000000000746
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: J Thorac Imaging
+    pub_year: '2024'
+  M020:
+    pmid: '36931951'
+    doi: 10.1016/j.acra.2023.02.016
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1016/j.acra.2023.02.016
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Acad Radiol
+    pub_year: '2023'
+  M021:
+    pmid: '38049250'
+    doi: 10.1016/j.rxeng.2022.11.007
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1016/j.rxeng.2022.11.007
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Radiologia (Engl Ed)
+    pub_year: '2023'
+  M022:
+    pmid: '37703195'
+    doi: 10.2214/ajr.23.29769
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.2214/AJR.23.29769
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: AJR Am J Roentgenol
+    pub_year: '2024'
+  M023:
+    pmid: '37450425'
+    doi: 10.1371/journal.pgph.0000402
+    pmcid: PMC10348531
+    open_access: true
+    in_pmc: true
+    license: cc0
+    links:
+    - url: https://doi.org/10.1371/journal.pgph.0000402
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC10348531
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC10348531?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: PLOS Glob Public Health
+    pub_year: '2023'
+  M024:
+    pmid: '37367443'
+  M025:
+    pmid: '37370985'
+    doi: 10.3390/diagnostics13122090
+    pmcid: PMC10297159
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.3390/diagnostics13122090
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC10297159
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC10297159?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Diagnostics (Basel)
+    pub_year: '2023'
+  M026:
+    pmid: '37207379'
+    doi: 10.1016/j.socscimed.2023.115949
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1016/j.socscimed.2023.115949
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Soc Sci Med
+    pub_year: '2023'
+  M027:
+    pmid: '37143227'
+    doi: 10.5588/ijtld.22.0687
+    pmcid: PMC10171486
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.5588/ijtld.22.0687
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC10171486
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC10171486?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Int J Tuberc Lung Dis
+    pub_year: '2023'
+  M028:
+    pmid: '37120423'
+    doi: 10.1038/s41746-023-00829-4
+    pmcid: PMC10148851
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.1038/s41746-023-00829-4
+      style: doi
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.1038/s41746-023-00829-4
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC10148851
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC10148851?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: NPJ Digit Med
+    pub_year: '2023'
+  M029:
+    pmid: '36980397'
+    doi: 10.3390/diagnostics13061089
+    pmcid: PMC10046978
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://www.mdpi.com/2075-4418/13/6/1089/pdf?version=1678759468
+      style: pdf
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.3390/diagnostics13061089
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC10046978
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC10046978?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Diagnostics (Basel)
+    pub_year: '2023'
+  M030:
+    pmid: '36897865'
+    doi: 10.1371/journal.pone.0281690
+    pmcid: PMC10004566
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0281690&type=printable
+      style: pdf
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.1371/journal.pone.0281690
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC10004566
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC10004566?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: PLoS One
+    pub_year: '2023'
+  M031:
+    pmid: '36862644'
+    doi: 10.1371/journal.pone.0282123
+    pmcid: PMC9980810
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.1371/journal.pone.0282123
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC9980810
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC9980810?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: PLoS One
+    pub_year: '2023'
+  M032:
+    pmid: '36776567'
+  M033:
+    pmid: '36584194'
+    doi: 10.1371/journal.pone.0277393
+    pmcid: PMC9803287
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0277393&type=printable
+      style: pdf
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.1371/journal.pone.0277393
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC9803287
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC9803287?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: PLoS One
+    pub_year: '2022'
+  M034:
+    pmid: '35762186'
+    doi: 10.3348/kjr.2022.0193
+    pmcid: PMC9434734
+    open_access: true
+    in_pmc: true
+    license: cc by-nc
+    links:
+    - url: https://doi.org/10.3348/kjr.2022.0193
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC9434734
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC9434734?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Korean J Radiol
+    pub_year: '2022'
+  M035:
+    pmid: '35597555'
+    doi: 10.1016/j.ijid.2022.05.037
+    open_access: false
+    in_pmc: false
+    license: cc by-nc-nd
+    links:
+    - url: http://www.ijidonline.com/article/S1201971222002983/pdf
+      style: pdf
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.1016/j.ijid.2022.05.037
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Int J Infect Dis
+    pub_year: '2022'
+  M036:
+    pmid: '36044215'
+    doi: 10.1001/jamanetworkopen.2022.29289
+    pmcid: PMC9434361
+    open_access: true
+    in_pmc: true
+    license: cc by-nc-nd
+    links:
+    - url: https://doi.org/10.1001/jamanetworkopen.2022.29289
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC9434361
+      style: html
+      access: Open access
+      site: Europe_PMC
+    journal: JAMA Netw Open
+    pub_year: '2022'
+  M037:
+    pmid: '35715623'
+  M038:
+    pmid: '35195744'
+  M039:
+    pmid: '35076301'
+    doi: 10.1148/radiol.211706
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1148/radiol.211706
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Radiology
+    pub_year: '2022'
+  M040:
+    pmid: '34973101'
+    doi: 10.1007/s00330-021-08397-5
+    pmcid: PMC9038825
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.1007/s00330-021-08397-5
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC9038825
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC9038825?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Eur Radiol
+    pub_year: '2022'
+  M041:
+    pmid: '34749731'
+    doi: 10.1186/s12911-021-01679-4
+    pmcid: PMC8573755
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.1186/s12911-021-01679-4
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC8573755
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC8573755?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: BMC Med Inform Decis Mak
+    pub_year: '2021'
+  M042:
+    pmid: '34264351'
+    doi: 10.1007/s00330-021-08162-8
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1007/s00330-021-08162-8
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Eur Radiol
+    pub_year: '2022'
+  M044:
+    pmid: '34876075'
+  M045:
+    pmid: '34463551'
+  M046:
+    pmid: '34097708'
+  M047:
+    pmid: '34089072'
+    doi: 10.1007/s00330-021-08074-7
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1007/s00330-021-08074-7
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Eur Radiol
+    pub_year: '2021'
+  M048:
+    pmid: '33879750'
+    doi: 10.1097/md.0000000000025663
+    pmcid: PMC8078463
+    open_access: true
+    in_pmc: true
+    license: cc by-nc
+    links:
+    - url: https://doi.org/10.1097/MD.0000000000025663
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC8078463
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC8078463?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Medicine (Baltimore)
+    pub_year: '2021'
+  M050:
+    pmid: '33090731'
+    doi: 10.1111/1754-9485.13105
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1111/1754-9485.13105
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: J Med Imaging Radiat Oncol
+    pub_year: '2021'
+  M051:
+    pmid: '33243843'
+    doi: 10.1183/13993003.03061-2020
+    pmcid: PMC8134811
+    open_access: true
+    in_pmc: true
+    license: cc by-nc
+    links:
+    - url: https://doi.org/10.1183/13993003.03061-2020
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC8134811
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC8134811?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Eur Respir J
+    pub_year: '2021'
+  M052:
+    pmid: '33232368'
+    doi: 10.1371/journal.pone.0242759
+    pmcid: PMC7685476
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.1371/journal.pone.0242759
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC7685476
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC7685476?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: PLoS One
+    pub_year: '2020'
+  M053:
+    pmid: '32729263'
+    doi: 10.3348/kjr.2020.0536
+    pmcid: PMC7458860
+    open_access: true
+    in_pmc: true
+    license: cc by-nc
+    links:
+    - url: https://doi.org/10.3348/kjr.2020.0536
+      style: doi
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.3348/kjr.2020.0536
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC7458860
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC7458860?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Korean J Radiol
+    pub_year: '2020'
+  M054:
+    pmid: '33778635'
+    doi: 10.1148/ryct.2020190222
+    pmcid: PMC7977930
+    open_access: false
+    in_pmc: true
+    links:
+    - url: https://www.ncbi.nlm.nih.gov/pmc/articles/7977930
+      style: html
+      access: Free
+      site: Unpaywall
+    - url: https://doi.org/10.1148/ryct.2020190222
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC7977930
+      style: html
+      access: Free
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC7977930?pdf=render
+      style: pdf
+      access: Free
+      site: Europe_PMC
+    - url: https://doi.org/10.1148/ryct.2020190222
+      style: doi
+      access: Free
+      site: DOI
+    journal: Radiol Cardiothorac Imaging
+    pub_year: '2020'
+  M055:
+    pmid: '32960729'
+    doi: 10.1148/radiol.2020201240
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1148/radiol.2020201240
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Radiology
+    pub_year: '2020'
+  M056:
+    pmid: '32857202'
+    doi: 10.1007/s00330-020-07219-4
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1007/s00330-020-07219-4
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Eur Radiol
+    pub_year: '2021'
+  M057:
+    pmid: '32692300'
+    doi: 10.1148/radiol.2020200165
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://pubs.rsna.org/doi/pdf/10.1148/radiol.2020200165
+      style: pdf
+      access: Free
+      site: Unpaywall
+    - url: https://doi.org/10.1148/radiol.2020200165
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Radiology
+    pub_year: '2020'
+  M058:
+    pmid: '32661584'
+    doi: 10.1007/s00330-020-07062-7
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1007/s00330-020-07062-7
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Eur Radiol
+    pub_year: '2020'
+  M059:
+    pmid: '32599874'
+    doi: 10.3390/jcm9061981
+    pmcid: PMC7356293
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://www.mdpi.com/2077-0383/9/6/1981/pdf?version=1593236568
+      style: pdf
+      access: Open access
+      site: Unpaywall
+    - url: https://doi.org/10.3390/jcm9061981
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC7356293
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC7356293?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: J Clin Med
+    pub_year: '2020'
+  M060:
+    pmid: '32162001'
+    doi: 10.1007/s00330-020-06771-3
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1007/s00330-020-06771-3
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Eur Radiol
+    pub_year: '2020'
+  M061:
+    pmid: '31900698'
+    doi: 10.1007/s00330-019-06589-8
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.1007/s00330-019-06589-8
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: Eur Radiol
+    pub_year: '2020'
+  M062:
+    pmid: '30418527'
+    doi: 10.1093/cid/ciy967
+    pmcid: PMC6695514
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.1093/cid/ciy967
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC6695514
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC6695514?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Clin Infect Dis
+    pub_year: '2019'
+  M064:
+    source_url: https://archive.rsna.org/2018/18020389.html
+    note: PubMed 미수록 — 원 페이지(학회·제조사 등)에서 확인
+  M065:
+    source_url: https://archive.rsna.org/2018/18019967.html
+    note: PubMed 미수록 — 원 페이지(학회·제조사 등)에서 확인
+  M066:
+    source_url: https://arxiv.org/pdf/1811.08840
+    note: PubMed 미수록 — 원 페이지(학회·제조사 등)에서 확인
+  M067:
+    pmid: '31822774'
+    doi: 10.1038/s41598-019-55373-7
+    pmcid: PMC6904482
+    open_access: true
+    in_pmc: true
+    license: cc by
+    links:
+    - url: https://doi.org/10.1038/s41598-019-55373-7
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC6904482
+      style: html
+      access: Open access
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC6904482?pdf=render
+      style: pdf
+      access: Open access
+      site: Europe_PMC
+    journal: Sci Rep
+    pub_year: '2019'
+  M068:
+    source_url: https://archive.rsna.org/2019/19018810.html
+    note: PubMed 미수록 — 원 페이지(학회·제조사 등)에서 확인
+  M069:
+    note: PubMed 미수록 — 원 페이지(학회·제조사 등)에서 확인
+  M070:
+    note: PubMed 미수록 — 원 페이지(학회·제조사 등)에서 확인
+  M071:
+    note: PubMed 미수록 — 원 페이지(학회·제조사 등)에서 확인
+  M072:
+    pmid: '34668769'
+    doi: 10.2214/ajr.21.26682
+    open_access: false
+    in_pmc: false
+    links:
+    - url: https://doi.org/10.2214/AJR.21.26682
+      style: doi
+      access: Subscription required
+      site: DOI
+    journal: AJR Am J Roentgenol
+    pub_year: '2022'
+  M073:
+    source_url: https://proceedings.mlr.press/v172/kim22a/kim22a.pdf
+    note: PubMed 미수록 — 원 페이지(학회·제조사 등)에서 확인
+  M074:
+    pmid: '35304676'
+    doi: 10.1007/s10278-022-00608-9
+    pmcid: PMC9485384
+    open_access: false
+    in_pmc: true
+    links:
+    - url: https://doi.org/10.1007/s10278-022-00608-9
+      style: doi
+      access: Subscription required
+      site: DOI
+    - url: https://europepmc.org/articles/PMC9485384
+      style: html
+      access: Free
+      site: Europe_PMC
+    - url: https://europepmc.org/articles/PMC9485384?pdf=render
+      style: pdf
+      access: Free
+      site: Europe_PMC
+    - url: https://doi.org/10.1007/s10278-022-00608-9
+      style: doi
+      access: Free
+      site: DOI
+    journal: J Digit Imaging
+    pub_year: '2022'
+  M075:
+    source_url: https://vuno.co/publications/155
+    note: PubMed 미수록 — 원 페이지(학회·제조사 등)에서 확인
+  M076:
+    source_url: https://vuno.co/publications/142
+    note: PubMed 미수록 — 원 페이지(학회·제조사 등)에서 확인
+  M077:
+    source_url: https://vuno.co/publications/200
+    note: PubMed 미수록 — 원 페이지(학회·제조사 등)에서 확인
+  M078:
+    source_url: https://vuno.co/publications/194
+    note: PubMed 미수록 — 원 페이지(학회·제조사 등)에서 확인
+  M079:
+    source_url: https://portal.myesr.org/esr/membership/publicposter/ef48d0f9-348e-443d-8a33-9f3f300e6f65/show
+    note: PubMed 미수록 — 원 페이지(학회·제조사 등)에서 확인
+  M080:
+    source_url: https://portal.myesr.org/esr/membership/publicposter/a4ffca32-60b0-4603-a549-1f33e3ffff43/show
+    note: PubMed 미수록 — 원 페이지(학회·제조사 등)에서 확인
